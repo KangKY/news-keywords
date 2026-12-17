@@ -1,0 +1,59 @@
+name: 뉴스 알림
+
+on:
+  schedule:
+    - cron: "7,37 * * * *" # 정각은 GitHub이 붐벼 지연이 커서 피한다
+  workflow_dispatch:
+    inputs:
+      command:
+        description: "run: 지금 수집해서 알림 / test: 시험 메시지만"
+        type: choice
+        options: [run, test]
+        default: run
+
+permissions:
+  contents: write # state 브랜치 저장용
+
+concurrency:
+  group: news-alert # 겹쳐 실행되면 같은 알림이 두 번 나갈 수 있다
+  cancel-in-progress: false
+
+jobs:
+  alert:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install --quiet -r requirements.txt
+      - name: 시험 메시지
+        if: inputs.command == 'test'
+        run: python -m newsalert test
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      - name: 상태 불러오기
+        id: pull
+        if: inputs.command != 'test'
+        run: bash scripts/state.sh pull
+      - name: 수집
+        if: inputs.command != 'test'
+        run: python -m newsalert collect
+      # 보내기 전에 편지함을 저장한다. 저장에 실패하면 보내지 않는다(다음 실행에서 중복되므로)
+      - name: 보낼 메시지 저장
+        id: checkpoint
+        if: inputs.command != 'test'
+        run: bash scripts/state.sh push
+      # 수집이 실패해도 지난번에 못 보낸 메시지는 보낸다
+      - name: 보내기
+        if: ${{ !cancelled() && steps.pull.outcome == 'success' && steps.checkpoint.outcome != 'failure' }}
+        run: python -m newsalert send
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      - name: 결과 저장
+        if: ${{ always() && steps.pull.outcome == 'success' && steps.checkpoint.outcome != 'failure' }}
+        run: bash scripts/state.sh push

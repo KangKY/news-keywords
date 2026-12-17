@@ -1,0 +1,152 @@
+# ─────────────────────────────────────────────────────────────
+# 뉴스 알림 설정. 이 파일만 고치면 됩니다.
+#
+#  - 영어 대소문자, 단수/복수(shortage/shortages), 한글 띄어쓰기(공급부족/공급 부족)는
+#    자동으로 같이 잡습니다. HBM이라고 쓰면 HBM4, HBM3E도 잡습니다.
+#  - 단어 사이의 * 는 "세 단어까지 끼어도 됨"입니다 (가격 * 하락 → "가격이 12% 하락").
+#  - instant: true  → 제목에 신호어와 품목어가 함께 있으면 바로 알림
+#    instant: false → 아침 묶음 알림에만
+#  - 알림이 많으면 해당 줄을 false로, 적으면 true로 바꾸세요.
+# ─────────────────────────────────────────────────────────────
+
+settings:
+  max_instant_per_day: 20   # 하루 즉시 알림 상한. 넘으면 아침 묶음 알림으로
+  max_instant_per_run: 8    # 한 번(30분)에 보내는 상한. 나머지는 다음 실행 때
+  digest_hour: 8            # 묶음 알림 시각(한국 시간)
+  digest_max_strong: 25     # 묶음 알림: 제목에 신호어+품목어가 다 있는 사건 수
+  digest_max_weak: 10       # 묶음 알림: 둘 중 하나만 있는 사건 수
+
+# 신호어. search: true 이면 ko, en 각각 앞의 두 단어를 구글 검색어로 씁니다.
+# 제목 판정에는 모든 단어를 씁니다.
+signals:
+  - name: 공급 부족
+    instant: true
+    search: true
+    ko: [쇼티지, 공급 부족, 공급난, 품귀, 수급난, 부족]
+    en: [shortage, supply crunch, tight supply, supply shortfall, undersupply]
+  - name: 품절
+    instant: true
+    search: true
+    ko: [품절, 완판]
+    en: [sold out, sells out, out of stock, fully booked]
+  - name: 감산
+    instant: true
+    search: true
+    ko: [감산, 생산 축소, 가동 중단]
+    en: [production cut, output cut, cut production, cuts production, cut output, cuts output, cut * production, cut * output, production halt]
+  - name: 과잉
+    instant: true
+    search: true
+    ko: [과잉, 재고 급증]
+    en: [oversupply, glut, inventory buildup, overcapacity]
+  - name: 가격 인상
+    instant: false
+    search: true
+    ko: [가격 인상, 판가 인상, 단가 인상, 가격 * 인상, 가격 상승, 가격 * 상승]
+    en: [price hike, price increase, raises prices, raise prices]
+  - name: 가격 하락
+    instant: false
+    search: false
+    ko: [가격 하락, 값 하락, 가격 급락, 가격 * 하락, 값 * 하락, 현물가 * 하락]
+    en: [price decline, price drop, prices fall, prices falling, prices * fall, prices * decline]
+  - name: 급증
+    instant: false
+    search: false
+    ko: [급증, 폭증]
+    en: [surge, surging, spike, soar, soaring]
+
+# 품목어. stocks(관련 종목)는 참고용 예시이니 직접 확인하고 고쳐 쓰세요.
+# 구글 검색에는 품목마다 ko, en 각각 앞의 두 단어만 쓰니 대표 단어를 앞에 두세요(제목 판정에는 전부 사용).
+# search: signal → 신호어와 묶어 검색(기사가 많은 품목)
+# search: item   → 품목어만으로 검색하고 신호어는 제목에서 확인(기사가 적은 아랫단 품목)
+groups:
+  - name: 메모리
+    instant: true
+    search: signal
+    items:
+      - {name: HBM, ko: [HBM, 고대역폭메모리], en: [HBM, high bandwidth memory], stocks: [SK하이닉스, 삼성전자, 한미반도체]}
+      - {name: DRAM, ko: [D램, 디램, DRAM, DDR5, DDR4, LPDDR5, LPDDR5X, GDDR], en: [DRAM, DDR5, DDR4, LPDDR5, LPDDR5X, GDDR], stocks: [SK하이닉스, 삼성전자]}
+      - {name: NAND, ko: [낸드, eSSD, 기업용 SSD], en: [NAND, enterprise SSD, eSSD], stocks: [삼성전자, SK하이닉스]}
+      - {name: 메모리 전반, ko: [메모리], en: [memory chip, memory shortage, memory supply, memory maker, memory price], stocks: [SK하이닉스, 삼성전자]}
+
+  - name: 비메모리·패키징
+    instant: true
+    search: signal
+    items:
+      - {name: 파운드리, ko: [파운드리], en: [chip foundry, semiconductor foundry, foundry capacity, foundry market], stocks: [삼성전자, DB하이텍]}
+      - {name: 첨단 패키징, ko: [첨단 패키징, CoWoS], en: [CoWoS, advanced packaging]}
+      - {name: AI 칩, ko: [GPU, AI 가속기, AI 반도체], en: [GPU, AI chip, AI accelerator]}
+      - {name: 전력반도체, ko: [전력반도체, MOSFET], en: [power semiconductor, silicon carbide, MOSFET]}
+      - {name: CPU, ko: [CPU], en: [CPU]}
+
+  - name: 장비
+    instant: true
+    search: item
+    items:
+      - {name: 노광, ko: [EUV, 노광장비, 노광기], en: [EUV, lithography], stocks: [에스앤에스텍, 에프에스티]}
+      - {name: 식각·증착, ko: [식각장비, 증착장비, 식각], en: [etching equipment, deposition equipment], stocks: [주성엔지니어링, 원익IPS]}
+      - {name: 본딩, ko: [TC본더, 하이브리드 본딩], en: [TC bonder, hybrid bonding], stocks: [한미반도체]}
+      - {name: 장비 전반·국산화, ko: [반도체 장비, 장비 국산화, 소부장 국산화], en: [chipmaking equipment, wafer fab equipment]}
+
+  - name: 기판
+    instant: true
+    search: item
+    items:
+      - {name: ABF 기판, ko: [ABF, FC-BGA, FCBGA, 패키지 기판], en: [ABF, FC-BGA, package substrate], stocks: [삼성전기, 대덕전자, LG이노텍]}
+      - {name: CCL, ko: [CCL, 동박적층판], en: [CCL, copper clad laminate], stocks: [두산]}
+      - {name: T-glass, ko: [T글라스, T-glass, 유리섬유], en: [T-glass, glass cloth]}
+      - {name: 마이크로드릴, ko: [마이크로드릴, PCB 드릴], en: [micro drill, PCB drill], stocks: [네오티스]}
+      - {name: 유리기판, ko: [유리기판], en: [glass substrate], stocks: [SKC, 필옵틱스]}
+      - {name: PCB, ko: [PCB, 다층기판], en: [PCB, printed circuit board], stocks: [이수페타시스, 대덕전자]}
+
+  - name: 부품·파츠
+    instant: true
+    search: item
+    items:
+      - {name: MLCC, ko: [MLCC, 적층세라믹], en: [MLCC, multilayer ceramic capacitor], stocks: [삼성전기, 삼화콘덴서]}
+      - {name: 테스트 소켓, ko: [테스트 소켓, 프로브카드], en: [test socket, probe card], stocks: [리노공업, ISC]}
+      - {name: 소모성 파츠, ko: [쿼츠웨어, SiC 링, 포커스링], en: [quartzware, SiC ring], stocks: [원익QnC, 티씨케이, 하나머티리얼즈]}
+      - {name: 광모듈, ko: [광트랜시버, 광모듈], en: [optical transceiver, optical module]}
+
+  - name: 소재
+    instant: true
+    search: item
+    items:
+      - {name: 펠리클, ko: [펠리클], en: [pellicle], stocks: [에프에스티, 에스앤에스텍]}
+      - {name: 블랭크마스크·포토마스크, ko: [블랭크마스크, 포토마스크], en: [blank mask, mask blank, photomask], stocks: [에스앤에스텍]}
+      - {name: 포토레지스트, ko: [포토레지스트, 감광액], en: [photoresist], stocks: [동진쎄미켐]}
+      - {name: 특수가스, ko: [특수가스, 육불화텅스텐, WF6, 네온가스], en: [specialty gas, WF6, tungsten hexafluoride, neon gas], stocks: [원익머트리얼즈, 후성]}
+      - {name: 웨이퍼, ko: [웨이퍼], en: [silicon wafer]}
+
+  - name: 통신장비
+    instant: false
+    search: signal
+    items:
+      - {name: 통신장비 전반, ko: [통신장비, 기지국], en: [telecom equipment, base station, network equipment], stocks: [케이엠더블유, RFHIC, 쏠리드]}
+      - {name: 광통신, ko: [광통신, 광케이블, 광섬유], en: [optical fiber, fiber optic]}
+
+  - name: 2차전지
+    instant: false
+    search: signal
+    items:
+      - {name: 배터리, ko: [2차전지, 이차전지, 배터리, ESS], en: [lithium-ion battery, battery cell, EV battery, energy storage]}
+      - {name: 동박, ko: [동박, 전지박], en: [copper foil], stocks: [롯데에너지머티리얼즈, 솔루스첨단소재, SKC]}
+      - {name: 전해액, ko: [전해액, LiPF6], en: [electrolyte, LiPF6], stocks: [엔켐]}
+      - {name: 분리막, ko: [분리막], en: [battery separator], stocks: [SK아이이테크놀로지, 더블유씨피]}
+      - {name: 양극재·음극재, ko: [양극재, 음극재], en: [cathode material, anode material], stocks: [에코프로비엠, 포스코퓨처엠, 엘앤에프]}
+
+filters:
+  # 제목의 회사가 서로 다르면 다른 사건으로 봅니다(위의 stocks는 자동으로 포함)
+  companies: [마이크론, 엔비디아, 인텔, 키옥시아, 샌디스크, TSMC, AMD, CXMT, YMTC, 화웨이, Samsung, SK hynix, Micron, Nvidia, Intel, Kioxia, SanDisk, Huawei]
+  # 제목에서 이 문구만 못 본 척합니다 ("인력 부족"의 부족은 신호로 안 침)
+  ignore_phrases: [인력 부족, 인재 부족, 전력 부족, 전력난, 자금 부족, 유동성 부족, 예산 부족, 경험 부족, 역량 부족, 준비 부족, 시간 부족, 의지 부족, 과잉 규제, 과잉 진료, 과잉 대응, labor shortage, talent shortage, worker shortage, staff shortage, engineer shortage, power shortage, skills shortage]
+  # 제목에 있으면 기사를 통째로 버립니다
+  exclude: [주차장, 이벤트, 할인, 쿠폰, 부고, 헌혈, 혈액, 의약품, coupon, black friday, cyber monday]
+  # 제목에 있으면 바로 알리지 않고 묶음 알림으로 보냅니다 (주가 해설·리포트류)
+  digest_only_phrases: [특징주, 관련주, 테마주, 목표주가, 리포트 브리핑, 오후 이슈, price target, stocks, stock price, stock jumps, stock falls, stock surges, stock plunges, shares,
+    # 공급난을 부정하거나 풀린다는 기사도 묶음으로
+    우려 없, 문제 없, 부족 없, 부족 아니, 해소, no shortage, shortage eases, shortage easing]
+  # 아예 받지 않을 매체
+  block_sources: [Naver Blog, 네이버 블로그, 네이버 프리미엄콘텐츠, Tistory, 티스토리, 브런치, YouTube, Facebook, Reddit]
+  # 바로 알리지 않고 묶음 알림으로만 보낼 매체 (주가 해설 위주)
+  digest_only_sources: [TIKR.com, 24/7 Wall St., The Motley Fool, Seeking Alpha, Crypto Briefing, FXLeaders, TradingView, simplywall.st]

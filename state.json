@@ -1,0 +1,6957 @@
+{
+ "version": 1,
+ "articles": {
+  "83030a810fe1b519": {
+   "title": "Memory chip price hikes reach consumers as China's Insta360 raises Luna series prices by up to 200 yuan",
+   "source": "BigGo Finance",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "digest",
+   "reason": "묶음 전용 신호어·품목군",
+   "signals": [
+    "가격 인상"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "1"
+  },
+  "4d0881dda8f68406": {
+   "title": "Wikipedia Faces 3x Higher Costs Due to AI-Driven Memory Shortage",
+   "source": "PCMag Middle East",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "2"
+  },
+  "234cd3db30aacffd": {
+   "title": "옴디아, 2026년 반도체 매출 1조9000억달러·메모리 1조달러 돌파",
+   "source": "스페셜타임스",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "3"
+  },
+  "8e4fd1aa79751bfb": {
+   "title": "삼성전자·SK하이닉스는 \"D램 부족\"이라는데…시장조사업체, 2028년 가격 하락 전망",
+   "source": "디지털투데이",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족",
+    "가격 하락"
+   ],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "group": "4"
+  },
+  "509b611e6cf6abc1": {
+   "title": "“불황 돌파구 찾는다”…배터리 소재 육성하는 K석화",
+   "source": "이데일리",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "2차전지 > 배터리"
+   ],
+   "group": "5"
+  },
+  "28deede708b0ac60": {
+   "title": "삼성전자 8인치 파운드리 철수로 가격 오르는데, 한진만 첨단공정 집중 전략 시험대 올라",
+   "source": "비즈니스포스트",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "비메모리·패키징 > 파운드리"
+   ],
+   "group": "6"
+  },
+  "aa580da0a21d595e": {
+   "title": "AI 확산에 인텔 서버용 CPU 수요 ‘예상 웃돌아’",
+   "source": "www.cio.com",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "비메모리·패키징 > CPU"
+   ],
+   "group": "7"
+  },
+  "c178e36eb1178e7c": {
+   "title": "AMD Radeon RX 9000 GPUs Face A January 2027 Price Hike as GDDR6 Memory Costs Rise About 20%, Up to $60",
+   "source": "Wccftech",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "digest",
+   "reason": "묶음 전용 신호어·품목군",
+   "signals": [
+    "가격 인상"
+   ],
+   "items": [
+    "메모리 > DRAM",
+    "비메모리·패키징 > AI 칩"
+   ],
+   "group": "8"
+  },
+  "743d7476d051a9f9": {
+   "title": "Memory Chip Prices May Decline From 2028",
+   "source": "Electronics For You BUSINESS",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "digest",
+   "reason": "묶음 전용 신호어·품목군",
+   "signals": [
+    "가격 하락"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "9"
+  },
+  "3ae892edd0cf8e8a": {
+   "title": "D램은 공급난·낸드는 공급 과잉…삼성전자·SK하이닉스, 고부가 전략 강화",
+   "source": "중앙이코노미뉴스",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족",
+    "과잉"
+   ],
+   "items": [
+    "메모리 > DRAM",
+    "메모리 > NAND"
+   ],
+   "group": "4"
+  },
+  "019ab7970ca98a66": {
+   "title": "옴디아 범용 D램값 2028년 12% 하락 전망",
+   "source": "세이프머니",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "digest",
+   "reason": "묶음 전용 신호어·품목군",
+   "signals": [
+    "가격 하락"
+   ],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "group": "10"
+  },
+  "c840ec08752cd304": {
+   "title": "Lyria 4 vs Lyria 3.5: 스템 편집 기능과 25% 가격 인상",
+   "source": "OrcaRouter",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [
+    "가격 인상"
+   ],
+   "items": [],
+   "group": "11"
+  },
+  "71f78eb6a90691e8": {
+   "title": "메모리 양극화 “IT는 찬바람, AI는 품귀”… D램 현물가 2개월 연속 하락세",
+   "source": "매일경제",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족",
+    "가격 하락"
+   ],
+   "items": [
+    "메모리 > DRAM",
+    "메모리 > 메모리 전반"
+   ],
+   "group": "12"
+  },
+  "862f30894b7c5bac": {
+   "title": "옴디아 \"D램 가격 2028년부터 하락...공급이 수요 추월\"",
+   "source": "AI타임스",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "digest",
+   "reason": "묶음 전용 신호어·품목군",
+   "signals": [
+    "가격 하락"
+   ],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "group": "10"
+  },
+  "c23a416df833df3b": {
+   "title": "메모리 품귀에 셀룰러 IoT 모듈값 껑충…매출 25%↑",
+   "source": "이데일리",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "13"
+  },
+  "df078ac0bb7fb086": {
+   "title": "TSMC 격차 좁혀라···삼성 파운드리, 고부가 공정에 승부수",
+   "source": "메트로신문",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "비메모리·패키징 > 파운드리"
+   ],
+   "group": "14"
+  },
+  "15cce4d58e54d25f": {
+   "title": "D램은 6배, SSD도 4배 매출 뛰었다...삼전닉스, 내년에도 '꽃길 '",
+   "source": "머니투데이",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "group": "15"
+  },
+  "30b68450f7d4c343": {
+   "title": "디램 모듈 현물가 폭락, 피크아웃 신호 찾기 [오늘의 차트]｜Global Money Club",
+   "source": "중앙일보",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "group": "16"
+  },
+  "5f7e459f3eb01832": {
+   "title": "【Lin Horn FY2026 Q3 Earnings Call】AI and Industrial PCB Share Surges to 41%, Overtaking Automotive for First Time; Monthly Revenue Rises for Tenth Straight Month, November Up 18.6%",
+   "source": "finance.biggo.com",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "digest",
+   "reason": "묶음 전용 신호어·품목군",
+   "signals": [
+    "급증"
+   ],
+   "items": [
+    "기판 > PCB"
+   ],
+   "group": "17"
+  },
+  "2c8d9f0e5f17840f": {
+   "title": "Memory chip prices set to slide from 2028 as supply outpaces demand, Money News",
+   "source": "AsiaOne",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "9"
+  },
+  "fe83e791bc7e36d7": {
+   "title": "DRAM prices seen peaking in 2027 amid high interest rates, surging output",
+   "source": "KED Global",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "digest",
+   "reason": "묶음 전용 신호어·품목군",
+   "signals": [
+    "급증"
+   ],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "group": "18"
+  },
+  "6f2c6c862f7f1879": {
+   "title": "AMD Radeon RX 9000: Price Hikes Expected in January",
+   "source": "Unboxholics",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [
+    "가격 인상"
+   ],
+   "items": [],
+   "group": "19"
+  },
+  "7bb49b63acd46b66": {
+   "title": "옴디아 \"D램값 2028년부터 하락\"...반도체 낙관론과 엇갈려",
+   "source": "아이뉴스24",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "digest",
+   "reason": "묶음 전용 신호어·품목군",
+   "signals": [
+    "가격 하락"
+   ],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "group": "10"
+  },
+  "d86fc780cf887b43": {
+   "title": "Trump Says U.S. Willing to Export More Chips to China; Micron's HBM Long-Term Contracts Set to Expire, Prices May Double",
+   "source": "BigGo Finance",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "20"
+  },
+  "d7f40e3464fb343d": {
+   "title": "Sam Altman says AI could help make lots of cheap RAM amid global shortage",
+   "source": "India Today",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [],
+   "group": "21"
+  },
+  "61ac3843d69f81c9": {
+   "title": "GDDR6 memory is getting 20% ​​more expensive, driving up graphics card prices. AMD Radeon RX 9000",
+   "source": "GameGPU",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "group": "22"
+  },
+  "dae670a9a8756b62": {
+   "title": "GDDR6 메모리 가격이 20% 인상되면서 그래픽 카드 가격 상승을 부추기고 있습니다. AMD Radeon RX 9000",
+   "source": "GameGPU",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "digest",
+   "reason": "묶음 전용 신호어·품목군",
+   "signals": [
+    "가격 인상"
+   ],
+   "items": [
+    "메모리 > DRAM",
+    "메모리 > 메모리 전반"
+   ],
+   "group": "23"
+  },
+  "27e379e26a030d34": {
+   "title": "AMD graphics card prices expected to increase early next year as GDDR6 price hikes reported",
+   "source": "PC Guide",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "digest",
+   "reason": "묶음 전용 신호어·품목군",
+   "signals": [
+    "가격 인상"
+   ],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "group": "24"
+  },
+  "50cf35d110754125": {
+   "title": "AI boom drives memory chip costs higher across India’s electronics market",
+   "source": "Communications Today",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "25"
+  },
+  "cec28d684c4f4018": {
+   "title": "[美특징주]애플-마이크론, 85억弗 메모리 반도체 공급 계약…마이크론 급등",
+   "source": "이데일리",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "26"
+  },
+  "00e20f10f52c2106": {
+   "title": "애플, 마이크론과 85억달러 계약…美 메모리 생산 확대",
+   "source": "파이낸셜뉴스",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "26"
+  },
+  "e82e7d84d97e72ab": {
+   "title": "RAM & GPU Prices: Why They Keep Rising and When It Might Ease",
+   "source": "eTeknix",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "비메모리·패키징 > AI 칩"
+   ],
+   "group": "27"
+  },
+  "494679ac0ee09208": {
+   "title": "Apple and Micron sign $8.5 billion deal for US-made memory chips",
+   "source": "UCapital",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "28"
+  },
+  "9a512d9d111fa3af": {
+   "title": "D램 현물 가격 하락… 메모리 초호황기 정점 오나",
+   "source": "조선일보",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "digest",
+   "reason": "묶음 전용 신호어·품목군",
+   "signals": [
+    "가격 하락"
+   ],
+   "items": [
+    "메모리 > DRAM",
+    "메모리 > 메모리 전반"
+   ],
+   "group": "12"
+  },
+  "4146bbecc1b4cc3a": {
+   "title": "Apple, Micron Sign $8.5 Billion Deal to Expand U.S. Memory Chip Production",
+   "source": "아시아경제",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "28"
+  },
+  "4240d96e4a98455c": {
+   "title": "Memory chip prices set to slide from 2028 as supply outpaces demand",
+   "source": "ET Manufacturing",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "9"
+  },
+  "e48f59efeaca8957": {
+   "title": "Seagate Soars 8% as AI Chip Stocks Rebound Ahead of Micron Earnings",
+   "source": "TIKR.com",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "digest",
+   "reason": "묶음 전용 신호어·품목군",
+   "signals": [
+    "급증"
+   ],
+   "items": [
+    "비메모리·패키징 > AI 칩"
+   ],
+   "group": "29"
+  },
+  "7785d42e759b7e73": {
+   "title": "'PC gaming is a rich people hobby now': More AMD GPU price hikes are rumored, and gamers are getting seriously fed up",
+   "source": "TechRadar",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "digest",
+   "reason": "묶음 전용 신호어·품목군",
+   "signals": [
+    "가격 인상"
+   ],
+   "items": [
+    "비메모리·패키징 > AI 칩"
+   ],
+   "group": "30"
+  },
+  "109c50f381d75fe2": {
+   "title": "애플, 마이크론과 85억달러 계약…美 메모리 생산 확대",
+   "source": "블로터",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "26"
+  },
+  "47b4ba538ac6dcdc": {
+   "title": "RAMageddon is reportedly causing a MacBook Air shortage",
+   "source": "Mashable",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [],
+   "group": "31"
+  },
+  "9096de1c3f23cc20": {
+   "title": "Not Micron. Not Sandisk. This Artificial Intelligence (AI) Stock Will Surge 120% in 2027 Thanks to a Major Shortage",
+   "source": "The Globe and Mail",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [
+    "공급 부족",
+    "급증"
+   ],
+   "items": [],
+   "group": "32"
+  },
+  "3518dc8fb606ca5a": {
+   "title": "HBM 경쟁 ‘높이’에서 ‘효율’로… 삼성·SK, 빅테크 비용 절감 요구에 대응 고민",
+   "source": "Chosunbiz",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "33"
+  },
+  "32315b1b4280765f": {
+   "title": "[뉴욕증시 마감시황] 애플發 메모리 훈풍에 반도체주 날았다…속슬(SOXL) 19% 폭등",
+   "source": "https://www.moneystorm.kr/",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "34"
+  },
+  "8162c5759fb20d97": {
+   "title": "Gaming PC Prices Could Increase 15.7% in 2027 Amid Global Memory Shortage",
+   "source": "NoobFeed",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "35"
+  },
+  "cdbfef6a580b3533": {
+   "title": "AMD Reportedly Plans Another Radeon GPU Price Increase for Early 2027",
+   "source": "TechPowerUp",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "digest",
+   "reason": "묶음 전용 신호어·품목군",
+   "signals": [
+    "가격 인상"
+   ],
+   "items": [
+    "비메모리·패키징 > AI 칩"
+   ],
+   "group": "36"
+  },
+  "826e10194a1ed9ba": {
+   "title": "메모리 현물가 꺾여도 거뜬…“삼성전자, 내년 역대 최대 이익”",
+   "source": "파이낸셜투데이",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "37"
+  },
+  "e5d883129d0ae774": {
+   "title": "DS證 “삼성전자, 메모리 가격 하락 우려 과도⋯내년 역대 최대 이익·주주환원 기대”",
+   "source": "이투데이",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "digest",
+   "reason": "묶음 전용 신호어·품목군",
+   "signals": [
+    "가격 하락"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "37"
+  },
+  "1ad206c255c6a01b": {
+   "title": "\"반도체 공급과잉 걱정 마라\"…삼성전자 53만원 간다는데",
+   "source": "이데일리",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [
+    "과잉"
+   ],
+   "items": [],
+   "group": "38"
+  },
+  "bdd501d865489379": {
+   "title": "애플·마이크론, 11조5000억원 ‘미국산 메모리’ 동맹",
+   "source": "서울경제TV",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "26"
+  },
+  "aa9ec62e1b481737": {
+   "title": "KB증권 \"AI 보안 투자 확대, 메모리 수요 자극…삼성전자·SK하이닉스 수혜\"",
+   "source": "블루밍비트",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "39"
+  },
+  "be8a563cc06baa10": {
+   "title": "AI 붐이 부른 ‘가격 역전’… 기존 범용 DRAM 가격이 첨단 HBM 추월",
+   "source": "글로벌이코노믹",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > HBM",
+    "메모리 > DRAM"
+   ],
+   "group": "40"
+  },
+  "c7849a2832344e16": {
+   "title": "스마트폰 시장, 메모리값에 꺾인다…2027년 출하량 10억대 밑으로",
+   "source": "데일리안",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "41"
+  },
+  "ef29829b2efc8a99": {
+   "title": "삼성전자, 美 테일러 투자 확대…파운드리 팹 총 4개에 첨단패키징까지",
+   "source": "디일렉",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "비메모리·패키징 > 파운드리",
+    "비메모리·패키징 > 첨단 패키징"
+   ],
+   "group": "42"
+  },
+  "10b8030eb4d1f0dc": {
+   "title": "삼성전자, 글로벌 전략회의 돌입…메모리값 급등·中 추격에 체질 개선 총력",
+   "source": "중앙이코노미뉴스",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "43"
+  },
+  "ca52e4fb3b261bf9": {
+   "title": "아이폰 모뎀용 메모리 美서 만든다…애플, 마이크론과 11조원 계약",
+   "source": "디지털투데이",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "26"
+  },
+  "6d64701214d4ba13": {
+   "title": "D램값 2028년 하락 전환 전망... 삼성·SK 장기계약 시험대",
+   "source": "kmjournal",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "digest",
+   "reason": "묶음 전용 신호어·품목군",
+   "signals": [
+    "가격 하락"
+   ],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "group": "10"
+  },
+  "eb9ec9d4ca278c61": {
+   "title": "2027년형 가격 인상 앞두고… CN모터스, 카니발 하이리무진 조건 조정",
+   "source": "이코노미스트",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [
+    "가격 인상"
+   ],
+   "items": [],
+   "group": "44"
+  },
+  "490a942a4e2644c1": {
+   "title": "[마켓 인사이트] 다시 뜨는 2차전지…2027년 구조적 턴어라운드 가능할까",
+   "source": "리더스팩트",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "2차전지 > 배터리"
+   ],
+   "group": "45"
+  },
+  "e202b1c0a6d4f5cd": {
+   "title": "AMD 라데온 그래픽 카드 가격 추가 인상 계획?",
+   "source": "보드나라",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [
+    "가격 인상"
+   ],
+   "items": [],
+   "group": "46"
+  },
+  "b5c1a5d9e656a016": {
+   "title": "애플·마이크론, 11조5000억원 규모 메모리 동맹…미국 최초 LPDDR5X 생산 추진",
+   "source": "케이벤치",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > DRAM",
+    "메모리 > 메모리 전반"
+   ],
+   "group": "26"
+  },
+  "9621abe4ba0f3d6c": {
+   "title": "메모리값 폭등에 스마트폰도 못 판다…2027년 출하량 10억대 밑으로",
+   "source": "테크월드",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "41"
+  },
+  "54e841a62fcd0fd2": {
+   "title": "Smartphone prices may stay high even after shortages end",
+   "source": "Technobaboy",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [],
+   "group": "47"
+  },
+  "561ad62c023b9847": {
+   "title": "메모리 반도체 매출 1조달러 시대…삼성·SK, AI 호황의 중심",
+   "source": "PRESS9",
+   "seen": "2026-12-17T03:06:26.188268+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "3"
+  },
+  "dc92209463b93d0d": {
+   "title": "\"마이크론 파업 예고…삼성·SK, 메모리 공급 주도권 커진다\"-KB",
+   "source": "TradingView",
+   "seen": "2026-12-17T03:08:49.040528+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "48"
+  },
+  "fc7946181d290d11": {
+   "title": "애플, 비전 프로 판매와 생산 축소",
+   "source": "머니터링",
+   "seen": "2026-12-17T03:08:49.040528+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [
+    "감산"
+   ],
+   "items": [],
+   "group": "49"
+  },
+  "3cb6750c7ccd9487": {
+   "title": "50 million smartphones could use recycled memory in 2027 as brands struggle with the AI-driven chip shortage",
+   "source": "HT Tech",
+   "seen": "2026-12-17T09:45:25.145910+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [],
+   "group": "50"
+  },
+  "e78ba9b6ae5a0c78": {
+   "title": "Micron Faces Memory Shortages as AI Demand Drives 2027 Growth",
+   "source": "cwibc.co.id",
+   "seen": "2026-12-17T09:45:25.145910+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "51"
+  },
+  "0a1d3a2985fb4c9f": {
+   "title": "AI발 메모리 슈퍼사이클, 2026년 반도체 시장 1조9000억달러 시대 연다",
+   "source": "한국데이터경제신문",
+   "seen": "2026-12-17T09:45:25.145910+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "3"
+  },
+  "cea188b1e6b53c21": {
+   "title": "TSMC develops AI chip packaging tech to counter Intel",
+   "source": "scanx.trade",
+   "seen": "2026-12-17T09:45:25.145910+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "비메모리·패키징 > AI 칩"
+   ],
+   "group": "52"
+  },
+  "1bb86410a280d501": {
+   "title": "[美증시 특징주] 샌디스크, 마이크론 훈풍에 12% 급등…메모리 공급 부족 부각",
+   "source": "미디어펜",
+   "seen": "2026-12-17T09:45:25.145910+00:00",
+   "tier": "digest",
+   "reason": "주가 해설류",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "26"
+  },
+  "b82dcd88c6064b3d": {
+   "title": "\"차세대 양극재부터 반도체까지\"…에코프로, 5대 중점기술 사업화 속도",
+   "source": "이데일리",
+   "seen": "2026-12-17T09:45:25.145910+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "2차전지 > 양극재"
+   ],
+   "group": "53"
+  },
+  "136c7585ed7857cf": {
+   "title": "'한국 기업 어쩌나' 애플·마이크론 85억달러 규모 계약 체결... 미국 내 메모리 생태계 구축 박차",
+   "source": "한경매거진",
+   "seen": "2026-12-17T09:45:25.145910+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "26"
+  },
+  "80248d3f2b41d824": {
+   "title": "메모리 가격 급등에 스마트폰 시장 ‘빙하기’… 내년 출하량 10억대 무너진다",
+   "source": "조선일보",
+   "seen": "2026-12-17T09:45:25.145910+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "41"
+  },
+  "1a1257f90cea6877": {
+   "title": "DDR5까지 현물가 하락…내년 고정거래가격 하락 전망",
+   "source": "디일렉",
+   "seen": "2026-12-17T09:45:25.145910+00:00",
+   "tier": "digest",
+   "reason": "묶음 전용 신호어·품목군",
+   "signals": [
+    "가격 하락"
+   ],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "group": "54"
+  },
+  "ac3b85f37e0a8994": {
+   "title": "AI발 메모리 품귀에 사물인터넷 모듈값마저 최대 20%↑…업계 재고 확보 '각축전'",
+   "source": "경기신문",
+   "seen": "2026-12-17T09:45:25.145910+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "13"
+  },
+  "eb19955a535d6a16": {
+   "title": "삼성전기 6.8조·LG이노텍 3조…AI 반도체 기판 '공급난'에 증설 본격화",
+   "source": "뉴시스",
+   "seen": "2026-12-17T09:45:25.145910+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "비메모리·패키징 > AI 칩"
+   ],
+   "group": "55"
+  },
+  "1d1ebb45c433438d": {
+   "title": "Apple Signs $8.5 Billion Micron Memory Chip Deal to Strengthen 5G Modem and US Semiconductor Supply Chain",
+   "source": "TelecomLead",
+   "seen": "2026-12-17T09:45:25.145910+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "28"
+  },
+  "4f750a29cacce392": {
+   "title": "AI-driven memory shortage boosts Micron's growth - Micron stock surges on expanded Apple deal ahead of earnings",
+   "source": "The Economic Times",
+   "seen": "2026-12-17T09:45:25.145910+00:00",
+   "tier": "digest",
+   "reason": "주가 해설류",
+   "signals": [
+    "공급 부족",
+    "급증"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "56"
+  },
+  "35ee26c2f3dfca90": {
+   "title": "Memory Price Surge Pushes Global Smartphone Shipments Below 1 Billion Next Year",
+   "source": "조선일보",
+   "seen": "2026-12-17T09:45:25.145910+00:00",
+   "tier": "digest",
+   "reason": "묶음 전용 신호어·품목군",
+   "signals": [
+    "급증"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "57"
+  },
+  "1a7aa3ba888920ab": {
+   "title": "엔비디아 이어 아마존도 수십억달러 베팅…HBM 이어 레이저칩 확보전",
+   "source": "뉴스1",
+   "seen": "2026-12-17T09:45:25.145910+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "58"
+  },
+  "90279a9a973be195": {
+   "title": "삼성전자만 달리 보는 '2028년 범용 D램 가격', 황상준 '예측 오류' 땐 수익성 방어 비상 걸린다",
+   "source": "비즈니스포스트",
+   "seen": "2026-12-17T09:45:25.145910+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "group": "59"
+  },
+  "9e68a1afbbebf51c": {
+   "title": "‘캐즘 터널’ 끝 보이는 동박 3사…ESS 타고 가공비 인상, 회복 속도는 제각각[비즈360]",
+   "source": "헤럴드경제",
+   "seen": "2026-12-17T09:45:25.145910+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "2차전지 > 배터리",
+    "2차전지 > 동박"
+   ],
+   "group": "60"
+  },
+  "d4805a4df52aece0": {
+   "title": "포스코홀딩스, 차기 회장 선임 돌입···철강·이차전지 투자전략 연속성 주목",
+   "source": "폴리뉴스 Polinews",
+   "seen": "2026-12-17T09:45:25.145910+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "2차전지 > 배터리"
+   ],
+   "group": "61"
+  },
+  "31ce6fe6180796ab": {
+   "title": "18주 대기·내년 물량 완판…AI가 집어삼킨 글로벌 메모리 [韓 ‘반도체 인재’ 쟁탈전]",
+   "source": "이투데이",
+   "seen": "2026-12-17T09:45:25.145910+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "62"
+  },
+  "9b3aa6a31af5108f": {
+   "title": "AI발 메모리 가격 급등세 꺾이나…서버용 DDR5 현물 가격 최고점 대비 40% 하락",
+   "source": "케이벤치",
+   "seen": "2026-12-17T09:45:25.145910+00:00",
+   "tier": "digest",
+   "reason": "묶음 전용 신호어·품목군",
+   "signals": [
+    "가격 하락"
+   ],
+   "items": [
+    "메모리 > DRAM",
+    "메모리 > 메모리 전반"
+   ],
+   "group": "12"
+  },
+  "027fa56b8b81de17": {
+   "title": "레딧에서 DDR5 및 DDR4 메모리 키트의 공급 부족과 급격한 가격 상승에 대한 논의가 진행 중입니다.",
+   "source": "GameGPU",
+   "seen": "2026-12-17T09:45:25.145910+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족",
+    "가격 인상"
+   ],
+   "items": [
+    "메모리 > DRAM",
+    "메모리 > 메모리 전반"
+   ],
+   "group": "63"
+  },
+  "5761907d7b17971d": {
+   "title": "Reddit is discussing the shortage and sharp price increase of DDR5 and DDR4 kits.",
+   "source": "GameGPU",
+   "seen": "2026-12-17T09:45:25.145910+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족",
+    "가격 인상"
+   ],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "group": "64"
+  },
+  "4abc9cea162f75ff": {
+   "title": "Amazon India lists DDR5 RAM for $2100",
+   "source": "GameGPU",
+   "seen": "2026-12-17T09:45:25.145910+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "group": "65"
+  },
+  "5d46395d0c28012e": {
+   "title": "AMD Radeon and GDDR6: what the reported price rise means",
+   "source": "KarloBag.eu",
+   "seen": "2026-12-17T09:45:25.145910+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "group": "66"
+  },
+  "c2c65edd3114238e": {
+   "title": "메모리 칩 가격은 2028년부터 반전될 수 있다.",
+   "source": "Vietnam.vn",
+   "seen": "2026-12-17T09:45:25.145910+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "67"
+  },
+  "f1dbdedda2ec74cf": {
+   "title": "Apple and Micron Sign $8.5 Billion US Memory Chip Deal",
+   "source": "Techgenyz",
+   "seen": "2026-12-17T16:29:41.469117+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "28"
+  },
+  "07bba1f44920ef50": {
+   "title": "Not Micron. Not Sandisk. This Artificial Intelligence (AI) Stock Will Surge 120% in 2027 Thanks to a Major Shortage",
+   "source": "Nasdaq",
+   "seen": "2026-12-17T16:29:41.469117+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [
+    "공급 부족",
+    "급증"
+   ],
+   "items": [],
+   "group": "32"
+  },
+  "b0ac9630bf6d6f7e": {
+   "title": "\"반도체 공급과잉 걱정 마라\"…삼성전자 53만원 간다는데",
+   "source": "마켓인",
+   "seen": "2026-12-17T16:29:41.469117+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [
+    "과잉"
+   ],
+   "items": [],
+   "group": "38"
+  },
+  "d2dfe376bf47ba25": {
+   "title": "애플, 마이크론과 85억달러 계약…美 메모리 생산 확대",
+   "source": "Daum",
+   "seen": "2026-12-17T16:29:41.469117+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "26"
+  },
+  "8cbc30eeec3f9fa0": {
+   "title": "Intel CPU Prices to Surge Again: Third Hike Planned for 2026",
+   "source": "TechJuice",
+   "seen": "2026-12-17T16:29:41.469117+00:00",
+   "tier": "digest",
+   "reason": "묶음 전용 신호어·품목군",
+   "signals": [
+    "급증"
+   ],
+   "items": [
+    "비메모리·패키징 > CPU"
+   ],
+   "group": "68"
+  },
+  "97eab24c9dd33dff": {
+   "title": "UMC, 추가 증설 투자와 함께 첨단 패키징까지 진출…실리콘박스와 FOPLP 상용화 협력",
+   "source": "KIPOST",
+   "seen": "2026-12-17T16:29:41.469117+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "비메모리·패키징 > 첨단 패키징"
+   ],
+   "group": "69"
+  },
+  "8b9c6de88946d338": {
+   "title": "DS투자증권 \"삼성전자, 메모리 스팟가 하락에도 내년 역대 최대 이익 전망\"",
+   "source": "브레이크뉴스",
+   "seen": "2026-12-17T16:29:41.469117+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "37"
+  },
+  "be07bf3079b1664f": {
+   "title": "Profits up at Currys despite games console shortage",
+   "source": "Retail Week",
+   "seen": "2026-12-17T16:29:41.469117+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [],
+   "group": "70"
+  },
+  "c63bd7ba727270e0": {
+   "title": "애플·마이크론, 85억 달러 규모 메모리 반도체 협력…美 최초, 저전력 D램 생산 나선다",
+   "source": "인공지능신문",
+   "seen": "2026-12-17T16:29:41.469117+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > DRAM",
+    "메모리 > 메모리 전반"
+   ],
+   "group": "26"
+  },
+  "ecf59d06939ef756": {
+   "title": "D램 가격, 2028년 12% 하락 전망…생산 늘고 AI 투자 둔화",
+   "source": "AI 매터스",
+   "seen": "2026-12-17T16:29:41.469117+00:00",
+   "tier": "digest",
+   "reason": "묶음 전용 신호어·품목군",
+   "signals": [
+    "가격 하락"
+   ],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "group": "4"
+  },
+  "00714281c0b8ae1b": {
+   "title": "AI 메모리 공급 병목 심화…D램 리드타임 18주에 HBM 완판",
+   "source": "제민일보",
+   "seen": "2026-12-17T16:29:41.469117+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM",
+    "메모리 > DRAM",
+    "메모리 > 메모리 전반"
+   ],
+   "group": "71"
+  },
+  "8f1151e97d6021a9": {
+   "title": "MLCC 극심한 공급난…日 무라타, 추가 투자 가능성도 거론",
+   "source": "지디넷코리아",
+   "seen": "2026-12-17T16:29:41.469117+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "부품·파츠 > MLCC"
+   ],
+   "group": "72"
+  },
+  "7c54baa618fafde7": {
+   "title": "How Escalating PCB Supply Chain Shortages Threaten Global Electronics Through 2028",
+   "source": "Bisinfotech",
+   "seen": "2026-12-17T16:29:41.469117+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "기판 > PCB"
+   ],
+   "group": "73"
+  },
+  "b2c9b867c1c1a362": {
+   "title": "UK's Currys shares tumble as gaming console shortage slows sales growth",
+   "source": "Global Banking & Finance Review",
+   "seen": "2026-12-17T16:29:41.469117+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [],
+   "group": "74"
+  },
+  "2d976fd4ad512379": {
+   "title": "Memory Drives Chip Equipment Growth but Is “Still Not Hitting the Historical High,” per SemiAnalysis. So Where’s the Glut?",
+   "source": "TIKR.com",
+   "seen": "2026-12-17T16:29:41.469117+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [
+    "과잉"
+   ],
+   "items": [],
+   "group": "75"
+  },
+  "91f85bc8d3e8d0ca": {
+   "title": "Finished 32GB DDR5 RDIMM spot prices fall roughly 38% — signaling possible downstream relief while contract pricing remains stubbornly high",
+   "source": "Tom's Hardware",
+   "seen": "2026-12-17T16:29:41.469117+00:00",
+   "tier": "digest",
+   "reason": "묶음 전용 신호어·품목군",
+   "signals": [
+    "가격 하락"
+   ],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "group": "76"
+  },
+  "22ccd16c13d7dbf4": {
+   "title": "Console shortages and weaker laptop demand hit Currys sales",
+   "source": "The Times",
+   "seen": "2026-12-17T16:29:41.469117+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [],
+   "group": "77"
+  },
+  "b905ac7cda4b6d98": {
+   "title": "마이크론, 매출 356% 폭증 전망…메모리 슈퍼사이클 시험대",
+   "source": "더페어",
+   "seen": "2026-12-17T16:29:41.469117+00:00",
+   "tier": "digest",
+   "reason": "묶음 전용 신호어·품목군",
+   "signals": [
+    "급증"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "78"
+  },
+  "7789e3583135d1e0": {
+   "title": "China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix",
+   "source": "The Information",
+   "seen": "2026-12-17T16:29:41.469117+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "79"
+  },
+  "2aa80e5100e857bc": {
+   "title": "Memory Chip Prices Set to Slide From 2028 as Supply Outpaces Demand",
+   "source": "ASHARQ AL-AWSAT English",
+   "seen": "2026-12-17T16:29:41.469117+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "9"
+  },
+  "e1d6e93a8fe9ef9c": {
+   "title": "Acer's Jason Chen: PC End Demand Sees Rare Double-Digit Decline; Memory Price Hikes Push Up System Prices That \"Won't Go Back\"",
+   "source": "BigGo Finance",
+   "seen": "2026-12-17T20:45:53.683833+00:00",
+   "tier": "digest",
+   "reason": "묶음 전용 신호어·품목군",
+   "signals": [
+    "가격 인상"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "80"
+  },
+  "71874453690e4eee": {
+   "title": "Apple commits $8.5 billion to Micron for US-made memory chips",
+   "source": "Startup Fortune",
+   "seen": "2026-12-17T20:45:53.683833+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "28"
+  },
+  "962d83efb0e35947": {
+   "title": "Apple faces a potential profit squeeze as global memory shortages threaten iPhone production costs",
+   "source": "mibolsillo.co",
+   "seen": "2026-12-17T20:45:53.683833+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "2"
+  },
+  "d2f11302d594a9b0": {
+   "title": "New NVIDIA Telemetry Reducer Utility Aims To Curb Excessive SSD Writes Without Uninstalling NVIDIA App Or Reinstalling GPU Drivers",
+   "source": "Wccftech",
+   "seen": "2026-12-17T20:45:53.683833+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "비메모리·패키징 > AI 칩"
+   ],
+   "group": "81"
+  },
+  "bde1bc821b537049": {
+   "title": "Memory Chip Shortage Pushes Smartphone Prices Up by 30% in Indonesia",
+   "source": "Jakarta Globe",
+   "seen": "2026-12-17T20:45:53.683833+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "35"
+  },
+  "f3cbf4d04bcceb1c": {
+   "title": "Game console shortages and weaker laptop demand hit Currys sales",
+   "source": "The Times",
+   "seen": "2026-12-17T20:45:53.683833+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [],
+   "group": "77"
+  },
+  "44b7e72244ec4465": {
+   "title": "VM memory tiering stretches DRAM amid cost spikes, variable AI needs",
+   "source": "TechTarget",
+   "seen": "2026-12-17T20:45:53.683833+00:00",
+   "tier": "digest",
+   "reason": "묶음 전용 신호어·품목군",
+   "signals": [
+    "급증"
+   ],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "group": "82"
+  },
+  "4c228dea7bbbfb20": {
+   "title": "곤두박질 리튬값… 양극재 수익성 회복 발목",
+   "source": "대한경제",
+   "seen": "2026-12-17T20:45:53.683833+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "2차전지 > 양극재"
+   ],
+   "group": "83"
+  },
+  "63ea57d3bf0b3fc4": {
+   "title": "中 희귀금속 통제 후폭풍…고려아연은 '화색', 광통신·로봇은 '비상'",
+   "source": "인사이트코리아",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "통신장비 > 광통신"
+   ],
+   "group": "84"
+  },
+  "f45583c83537766b": {
+   "title": "\"삼전닉스, 2년 내 공급과잉 우려 시기상조…신규 팹도…-증권플러스",
+   "source": "증권플러스",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [
+    "과잉"
+   ],
+   "items": [],
+   "group": "85"
+  },
+  "3686e53fa23fe353": {
+   "title": "A new flagship PC with a Ryzen 7 9850X3D and 32GB of Corsair Vengeance DDR5 has been unveiled online.",
+   "source": "GameGPU",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "group": "86"
+  },
+  "9db00c4ad755ffd0": {
+   "title": "【NCS&A FY2026 Q2 Earnings Call】Japan's NCS&A Posts Record Operating Profit Up 12.4% Despite Revenue Decline; Semiconductor Memory Shortage Hits Server Equipment Sales, Full-Year Forecast Sees Lower Sales and Profit",
+   "source": "finance.biggo.com",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "87"
+  },
+  "d2fb131048ba951a": {
+   "title": "中빅테크 3사, 삼성전자·SK하이닉스에 메모리 구매 축소 요구",
+   "source": "KPI뉴스",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "39"
+  },
+  "2cd1457767117721": {
+   "title": "Micron forecasts second-quarter revenue above estimates on steady memory chip demand",
+   "source": "Columbus Ledger-Enquirer",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "88"
+  },
+  "91415291ce0d2ef6": {
+   "title": "Micron futures obligations reach $172B as HBM sells out",
+   "source": "Breakingthenews.net",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "89"
+  },
+  "ec20a16d2489161c": {
+   "title": "메모리 정점? 매수 타이밍?…증권가 삼전·닉스 목표가 '극과 극'",
+   "source": "뉴시스",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "90"
+  },
+  "d1a4a830f89b9c0d": {
+   "title": "마이크론 매출 366%↑ 역대 최대…\"내년 HBM 완판\"",
+   "source": "연합뉴스",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "e36c6ba226c12190": {
+   "title": "마이크론 매출 366%↑ 역대 최대…내년 HBM 완판",
+   "source": "SBS Biz",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "7f2b46beb6924cca": {
+   "title": "마이크론 366%↑ 역대 최대 실적 발표…\"내년 HBM 완판\"",
+   "source": "연합뉴스TV",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "574607411065dc36": {
+   "title": "마이크론, AI 특수에 매출 366% 급증…내년 HBM도 완판",
+   "source": "중앙이코노미뉴스",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절",
+    "급증"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "ba4ca75487404647": {
+   "title": "[종합] 美 마이크론, 매출 366% 폭증…삼성전자·SK하이닉스 내년 실적 청신호",
+   "source": "중앙이코노미뉴스",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [
+    "급증"
+   ],
+   "items": [],
+   "group": "92"
+  },
+  "1517870890cf18d5": {
+   "title": "마이크론, 매출 366% 급증 역대 최대...\"내년 HBM 물량 완판\"",
+   "source": "YTN",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절",
+    "급증"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "818bd2be17e5c99d": {
+   "title": "KB증권 “2028년 메모리 공급과잉 우려 시기상조…삼성전자·SK하이닉스 최선호주”",
+   "source": "팝콘뉴스",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "과잉"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "39"
+  },
+  "097c3ea803d22c37": {
+   "title": "[컨콜] 마이크론 \"내년 HBM 완판…일부 2030년 이후까지 계약 연장\"",
+   "source": "아이뉴스24",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "1a051b63c6323c11": {
+   "title": "마이크론 매출 역대 최대…\"내년 HBM 완판\"",
+   "source": "한국경제",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "1643d2462a664b64": {
+   "title": "\"내년 HBM 완판\"…마이크론, 역대급 실적에도 '급락' [지금이뉴스]",
+   "source": "YTN",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "6814a3cfecda92e7": {
+   "title": "마이크론 매출 366%↑ 역대 최대‥\"내년 HBM 완판\"",
+   "source": "MBC 뉴스",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "0243ae13890f7b89": {
+   "title": "마이크론 \"D램 부족, 2028년까지 더 심해진다\"…HBM 내년 물량 '완판'",
+   "source": "이데일리",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족",
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM",
+    "메모리 > DRAM"
+   ],
+   "group": "91"
+  },
+  "9b32b42eff6a6803": {
+   "title": "HBM 공급 부족 심화…마이크론(MU.O), 내년 가격 대폭 인상 전망",
+   "source": "알파경제",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족",
+    "가격 인상"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "fd0f9da0ec1f1035": {
+   "title": "KB證 “2028년 메모리 공급과잉 우려 시기상조⋯삼성전자·SK하이닉스 최선호”",
+   "source": "이투데이",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "과잉"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "39"
+  },
+  "e96fccc9fa51512a": {
+   "title": "마이크론 \"2028년까지 메모리 공급난 심화…HBM 내년 물량 완판\"",
+   "source": "포쓰저널",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족",
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM",
+    "메모리 > 메모리 전반"
+   ],
+   "group": "26"
+  },
+  "558c287285c43a20": {
+   "title": "마이크론, 분기 매출 636억달러 '역대 최대'…내년 HBM 완판",
+   "source": "전자신문",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "3ea87021fae94517": {
+   "title": "KB證 \"2028년 메모리 공급과잉 우려 '시기상조'…AI 투자 내 비중 68%로 확대\"",
+   "source": "뉴시스",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "과잉"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "85"
+  },
+  "ff575da6671bff6e": {
+   "title": "KB증권 \"AI 인프라 내 메모리 비중 68% 확대…공급과잉 우려 이르다\"",
+   "source": "데이터투자",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "과잉"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "39"
+  },
+  "b7c239a6076d1ca4": {
+   "title": "마이크론 실적 역대 최고인데 시간외 6% 급락한 이유｜HBM 완판·매출 366% 폭증에도 주가가 하락한 이유",
+   "source": "네이버 프리미엄콘텐츠",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "drop",
+   "reason": "차단 매체",
+   "signals": [
+    "품절",
+    "급증"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": ""
+  },
+  "7dd2f1b22da1968a": {
+   "title": "마이크론 매출 366% 폭증 … 내년 HBM 물량 사실상 완판",
+   "source": "뉴데일리",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절",
+    "급증"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "6ffdbbeaef5e6a38": {
+   "title": "마이크론 매출 366% 급증…내년 HBM 사실상 완판",
+   "source": "AMEET MEDIA",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절",
+    "급증"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "62591f2f0a5e21f7": {
+   "title": "KB증권, “2028년 반도체 공급 과잉 우려는 시기상조”",
+   "source": "Chosunbiz",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [
+    "과잉"
+   ],
+   "items": [],
+   "group": "85"
+  },
+  "a105a27e3962c772": {
+   "title": "마이크론, 2028년까지 공급 부족 전망…HBM 내년 완판(종합)",
+   "source": "매일경제 마켓",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족",
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "86a9479ccd3333e1": {
+   "title": "마이크론(MU) 2027 회계연도 1분기 실적 콘퍼런스콜: 사상 최대 매출 및 HBM 완판",
+   "source": "TradingKey",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "718b917d15afcc84": {
+   "title": "마이크론 '반도체 정점 멀었다...2028년까지 메모리 부족'(종합)",
+   "source": "테크M",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "26"
+  },
+  "7f2cc33a6f1f60eb": {
+   "title": "마이크론, AI 메모리 호황에 분기 최대 실적…\"2028년까지 공급 부족\"",
+   "source": "스페셜타임스",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "26"
+  },
+  "3ac84847c65357cc": {
+   "title": "마이크론, 분기 매출 85조원 '역대 최대'…\"내년 HBM 이미 완판\"",
+   "source": "서울경제TV",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "14486ea9c6defa56": {
+   "title": "마이크론, 매출 366% 급증해 사상 최대…내년 HBM 물량 완판",
+   "source": "파이낸스스코프",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절",
+    "급증"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "fac40efc9e6cd3d0": {
+   "title": "IBK투자 \"마이크론 실적 기대 이상, 2028년까지 메모리반도체 공급 부족 지속\"",
+   "source": "비즈니스포스트",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "26"
+  },
+  "9bd9a79e4b91dacf": {
+   "title": "마이크론, 내년 HBM 물량 완판·가격 인상 예고...메모리 슈퍼사이클 이어지나",
+   "source": "중앙이코노미뉴스",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절",
+    "가격 인상"
+   ],
+   "items": [
+    "메모리 > HBM",
+    "메모리 > 메모리 전반"
+   ],
+   "group": "78"
+  },
+  "15202b34d14e9327": {
+   "title": "마이크론, 매출 366% 폭증에도 주가 하락…\"내년 HBM 완판\"",
+   "source": "조세일보",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절",
+    "급증"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "a788d3aacb15cc11": {
+   "title": "마이크론 2분기 매출 680억달러 전망…HBM 공급은 이미 완판",
+   "source": "재경일보",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "6a489cb955d1db81": {
+   "title": "마이크론 매출 366%↑ 역대 최대…“내년 HBM 물량 완판”",
+   "source": "쿠키뉴스",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "c0d8f4961a6c91c7": {
+   "title": "'사상 최대 실적' 마이크론…\"D램·낸드, 2028년까지 공급난\"",
+   "source": "지디넷코리아",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > DRAM",
+    "메모리 > NAND"
+   ],
+   "group": "91"
+  },
+  "3b3705461029e5ab": {
+   "title": "마이크론 매출 역대 최대…\"내년 HBM 완판\"",
+   "source": "블루밍비트",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "bd2b740dfed4e7bc": {
+   "title": "마이크론 매출 636억달러 '사상 최대'에도 시간외 5%↓…“2027년 HBM 완판”",
+   "source": "www.issueon.co.kr",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "588b9200267d1095": {
+   "title": "마이크론, 2027년 HBM 완판 속 투자 재편…美 패키징 공장에 250억달러 투입",
+   "source": "디지털투데이",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "2062fbbe4be6c3b6": {
+   "title": "KB證 \"2028년 메모리 공급과잉 우려 시기상조…삼전닉스 최선호\"",
+   "source": "뉴스1",
+   "seen": "2026-12-18T00:28:54.591064+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "과잉"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "85"
+  },
+  "c258bafee90fdd4d": {
+   "title": "South Korea's three copper foil makers see uneven recovery as EV slump eases",
+   "source": "헤럴드경제",
+   "seen": "2026-12-18T05:52:55.693068+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "2차전지 > 동박"
+   ],
+   "group": "93"
+  },
+  "35eb568146f42993": {
+   "title": "마이크론 분기 매출 636억달러 사상 최대…내년 HBM 사실상 완판",
+   "source": "Dosya Haber",
+   "seen": "2026-12-18T05:52:55.693068+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "aff845c8080bdb09": {
+   "title": "이차전지·반도체·AI·전기차 등 국내생산세액공제 신설 [2027 달라지는 세제-⑥기업세금감면]",
+   "source": "조세일보",
+   "seen": "2026-12-18T05:52:55.693068+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "2차전지 > 배터리"
+   ],
+   "group": "94"
+  },
+  "f6c2780fbc96470c": {
+   "title": "HBM 완판·매출 366% 폭증에도 시간외 급락…마이크론, 높아진 시장 눈높이 직면",
+   "source": "더페어",
+   "seen": "2026-12-18T05:52:55.693068+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절",
+    "급증"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "1441f8b9bd31b116": {
+   "title": "[1보] 마이크론, AI 특수에 매출 366% 급증…내년 HBM도 완판",
+   "source": "중앙이코노미뉴스",
+   "seen": "2026-12-18T05:52:55.693068+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절",
+    "급증"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "c06f0e3a1bdabf37": {
+   "title": "마이크론 매출 역대 최대…\"내년 HBM 완판\"",
+   "source": "TradingView",
+   "seen": "2026-12-18T05:52:55.693068+00:00",
+   "tier": "digest",
+   "reason": "주가 해설류",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "36d4fa2288f196fe": {
+   "title": "마이크론 매출 366%↑ 역대 최대…“내년 HBM 완판”",
+   "source": "KBS 뉴스",
+   "seen": "2026-12-18T05:52:55.693068+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "105f782157068c04": {
+   "title": "마이크론 CEO \"2027·2028년 메모리 공급부족 지속…HBM시장 내년 3배 성장\"",
+   "source": "미디어펜",
+   "seen": "2026-12-18T05:52:55.693068+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > HBM",
+    "메모리 > 메모리 전반"
+   ],
+   "group": "26"
+  },
+  "ddd92ae4907bfc71": {
+   "title": "마이크론 매출 366% 급증…美 뉴욕에 33조 패키징 공장",
+   "source": "리드경제",
+   "seen": "2026-12-18T05:52:55.693068+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [
+    "급증"
+   ],
+   "items": [],
+   "group": "91"
+  },
+  "11317ea1c8d445de": {
+   "title": "KB증권, \"2028년 반도체 공급 과잉 우려는 시기상조\"",
+   "source": "조선일보",
+   "seen": "2026-12-18T05:52:55.693068+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [
+    "과잉"
+   ],
+   "items": [],
+   "group": "85"
+  },
+  "e850bed834adeacf": {
+   "title": "Micron (MU) Fiscal Q1 2027 Earnings Call: Record Revenue and Sold-Out HBM",
+   "source": "TradingKey",
+   "seen": "2026-12-18T05:52:55.693068+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "89"
+  },
+  "447188d84b700482": {
+   "title": "마이크론, 분기 매출 636억달러 ‘역대 최대’…“2027년 HBM 완판”",
+   "source": "대한경제",
+   "seen": "2026-12-18T05:52:55.693068+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "683d9eb92986ca9a": {
+   "title": "IBK투자 \"마이크론 실적 기대 이상, 2028년까지 메모리 공급 부족 지속\"",
+   "source": "비즈니스포스트",
+   "seen": "2026-12-18T05:52:55.693068+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "26"
+  },
+  "0748ed939f37450a": {
+   "title": "마이크론 분기 매출·영업이익 역대 최대 : AI 데이터센터 수요 확대에 내년 HBM도 완판",
+   "source": "허프포스트코리아",
+   "seen": "2026-12-18T05:52:55.693068+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "c3f923e77e3128fe": {
+   "title": "마이크론, 최대 실적·HBM 완판…가이던스는 일부 기대 이하(종합)",
+   "source": "KB Think",
+   "seen": "2026-12-18T05:52:55.693068+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "53b14dc4b9960006": {
+   "title": "마이크론, 최대 실적·HBM 완판…가이던스는 일부 기대 이하(종합)",
+   "source": "연합인포맥스",
+   "seen": "2026-12-18T05:52:55.693068+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "cd5741b1c66211d4": {
+   "title": "[반도체포커스] 마이크론, 맞춤형 HBM5 개발 공식화…SiC 방열 기술로 삼성·SK하이닉스 추격",
+   "source": "이코노미트리뷴",
+   "seen": "2026-12-18T05:52:55.693068+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "95"
+  },
+  "bbcf2513f111215b": {
+   "title": "마이크론 매출 366%↑ '역대 최대'…\"내년 HBM 완판\"",
+   "source": "금융소비자뉴스",
+   "seen": "2026-12-18T05:52:55.693068+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "8de68e0f0685178d": {
+   "title": "매출 366% 폭증에 내년 HBM까지 '완판'···마이크론, 33조원 추가 투자",
+   "source": "뉴스웨이",
+   "seen": "2026-12-18T05:52:55.693068+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절",
+    "급증"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "f67954ec2384b76c": {
+   "title": "삼성, 美 테일러에 130조 베팅…한미 분업으로 주문형 HBM 선점",
+   "source": "서울경제",
+   "seen": "2026-12-18T05:52:55.693068+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "96"
+  },
+  "3cbcf2bba915dae5": {
+   "title": "마이크론, \"D램 공급 부족, 2028년까지 지속될 것\"...메흐로트라CEO, \"HBM 내년 물량, 다 팔려\"",
+   "source": "비욘드포스트",
+   "seen": "2026-12-18T05:52:55.693068+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > HBM",
+    "메모리 > DRAM"
+   ],
+   "group": "91"
+  },
+  "825615add1c5d9e0": {
+   "title": "[테크家] HBM ⑤ㅣ 마이크론 1분기 매출 636억달러 사상 최대…HBM 완판·미국 패키징 공장·화웨이 추격",
+   "source": "CBC뉴스",
+   "seen": "2026-12-18T05:52:55.693068+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "cb94908db1bd6b80": {
+   "title": "마이크론, 역대급 실적·28년까지 공급 부족…삼전닉스 실적 기대감↑",
+   "source": "뉴스1",
+   "seen": "2026-12-18T05:52:55.693068+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [],
+   "group": "91"
+  },
+  "58ca1098622ba3b4": {
+   "title": "“내년 HBM 완판”…美 마이크론, 사상 최대 분기 실적",
+   "source": "www.dt.co.kr",
+   "seen": "2026-12-18T05:52:55.693068+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "3b0cc9d699a89489": {
+   "title": "‘메모리 풍향계’ 마이크론 “내년 HBM 완판, 내후년 전체 물량 절반 계약”",
+   "source": "Chosunbiz",
+   "seen": "2026-12-18T05:52:55.693068+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM",
+    "메모리 > 메모리 전반"
+   ],
+   "group": "91"
+  },
+  "af3a07b0bbc3c803": {
+   "title": "마이크론, 2028년까지 공급 부족 전망…HBM 내년 완판",
+   "source": "news.sbs.co.kr",
+   "seen": "2026-12-18T05:52:55.693068+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족",
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "7dcd8159041e28fe": {
+   "title": "中 CXMT, 통신장비업체 ZTE에 4500억원 투자… AI 인프라 협력",
+   "source": "Chosunbiz",
+   "seen": "2026-12-18T05:52:55.693068+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "통신장비 > 통신장비 전반"
+   ],
+   "group": "97"
+  },
+  "06c97ac9dfcfdbcb": {
+   "title": "마이크론, 2028년 물량 절반 선약정…HBM 가격 인상 예고",
+   "source": "매일일보",
+   "seen": "2026-12-18T05:52:55.693068+00:00",
+   "tier": "digest",
+   "reason": "묶음 전용 신호어·품목군",
+   "signals": [
+    "가격 인상"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "ee941200fa550973": {
+   "title": "삼전닉스 호황 언제까지… \"2028년 공급과잉 우려 시기상조\"",
+   "source": "파이낸셜뉴스",
+   "seen": "2026-12-18T05:52:55.693068+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [
+    "과잉"
+   ],
+   "items": [],
+   "group": "85"
+  },
+  "9a7db4b4dccfee79": {
+   "title": "How Long Will the Boom for Samsung Electronics and SK hynix Last? ... “Fears of a 2028 Supply Glut Are Premature”",
+   "source": "파이낸셜뉴스",
+   "seen": "2026-12-18T05:52:55.693068+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [
+    "과잉"
+   ],
+   "items": [],
+   "group": "98"
+  },
+  "f88030eb99109c73": {
+   "title": "Memory Price Hikes Hit Consumer Electronics as China's Big Three Panel Makers Weigh Spring Festival Output Cuts, Overseas Legacy Lines Accelerate Exit",
+   "source": "BigGo Finance",
+   "seen": "2026-12-18T05:52:55.693068+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "감산",
+    "가격 인상"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "99"
+  },
+  "3973a6d354ed21c5": {
+   "title": "\"역대 최대\" 마이크론, 1Q 매출 366% 올랐다...내년 HBM 완판",
+   "source": "이코노미스트",
+   "seen": "2026-12-18T05:52:55.693068+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "a37df24c3f479e21": {
+   "title": "KB證 “2028년 메모리 공급과잉 우려 시기상조”",
+   "source": "쿠키뉴스",
+   "seen": "2026-12-18T05:52:55.693068+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "과잉"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "85"
+  },
+  "d4c129f42f303767": {
+   "title": "메모리 고점론에도 마이크론 역대급 실적…삼성·SK 호황 지속",
+   "source": "이데일리",
+   "seen": "2026-12-18T05:52:55.693068+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "26"
+  },
+  "106ff494e6963bd2": {
+   "title": "Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
+   "source": "marketscreener.com",
+   "seen": "2026-12-18T05:52:55.693068+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반",
+    "비메모리·패키징 > AI 칩"
+   ],
+   "group": "100"
+  },
+  "6ebd5c90df63f8cb": {
+   "title": "EXCLUSIVE Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
+   "source": "Reuters",
+   "seen": "2026-12-18T05:52:55.693068+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반",
+    "비메모리·패키징 > AI 칩"
+   ],
+   "group": "100"
+  },
+  "65407ec618af17ba": {
+   "title": "Micron Stock Slides 7% Despite Record Earnings as CEO Warns Memory Shortage to Last Until 2028",
+   "source": "KuCoin",
+   "seen": "2026-12-18T05:52:55.693068+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "56"
+  },
+  "d3c15cca8db34587": {
+   "title": "마이크론, 분기 매출 636억달러 사상 최대… 내년 HBM 완판·美 패키징 공장 신설",
+   "source": "디지털데일리",
+   "seen": "2026-12-18T05:52:55.693068+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "894d1d9b473cd8b7": {
+   "title": "Huawei Targets 2M+ AI Chip Shipments by 2027 Amid Memory Shortage",
+   "source": "Global Banking & Finance Review",
+   "seen": "2026-12-18T05:52:55.693068+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반",
+    "비메모리·패키징 > AI 칩"
+   ],
+   "group": "35"
+  },
+  "be7bb05416f54cb1": {
+   "title": "Memory shortages are forcing brands to advise shoppers to violate Amazon's return policies.",
+   "source": "GameGPU",
+   "seen": "2026-12-18T12:32:42.550860+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "101"
+  },
+  "bfcb6d238e02f19c": {
+   "title": "Micron forecasts second-quarter revenue above estimates on steady memory chip demand",
+   "source": "The Globe and Mail",
+   "seen": "2026-12-18T12:32:42.550860+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "88"
+  },
+  "f3a49d300654ad7f": {
+   "title": "마이크론 \"내년 HBM 완판…일부 2030년 이후까지 계약 연장\"[컨콜]",
+   "source": "아이뉴스24",
+   "seen": "2026-12-18T12:32:42.550860+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "ddff09bbc2bac8cf": {
+   "title": "마이크론 매출 366%↑ 역대 최대…\"내년 HBM 완판\"",
+   "source": "글로벌경제신문",
+   "seen": "2026-12-18T12:32:42.550860+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "323f18ffa8d6b6fa": {
+   "title": "Micron Posts Record $63.61 Billion Revenue, Says Next Year’s HBM Supply Is Sold Out",
+   "source": "bloomingbit",
+   "seen": "2026-12-18T12:32:42.550860+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "89"
+  },
+  "3b506739b60923c9": {
+   "title": "마이크론 매출 636억달러 '사상 최대'에도 시간외 5%↓…“2027년 HBM 완판”",
+   "source": "ISSUE ON (이슈온)",
+   "seen": "2026-12-18T12:32:42.550860+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "0fe5e9dae8cd361d": {
+   "title": "마이크론, 매출 366% 급증 역대 최대...\"내년 HBM 물량 완판\"",
+   "source": "YTN 사이언스",
+   "seen": "2026-12-18T12:32:42.550860+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절",
+    "급증"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "99dd4c036ed71605": {
+   "title": "INSG \"니켈, 2026년 10월까지 10만 9000t 공급과잉\"",
+   "source": "CNews",
+   "seen": "2026-12-18T12:32:42.550860+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [
+    "과잉"
+   ],
+   "items": [],
+   "group": "102"
+  },
+  "29b1ade6ca9e7f6c": {
+   "title": "Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
+   "source": "TradingView",
+   "seen": "2026-12-18T12:32:42.550860+00:00",
+   "tier": "digest",
+   "reason": "주가 해설류",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반",
+    "비메모리·패키징 > AI 칩"
+   ],
+   "group": "100"
+  },
+  "de789b7e9d346796": {
+   "title": "美마이크론, HBM 세대교체에 D램 공급부족 장기화 전망…장기계약 확대",
+   "source": "서울이코노미뉴스",
+   "seen": "2026-12-18T12:32:42.550860+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > HBM",
+    "메모리 > DRAM"
+   ],
+   "group": "91"
+  },
+  "1d633cc499540280": {
+   "title": "Huawei Aims to Double AI Chip Shipments to 2 Million in 2027, but Memory Shortage Looms",
+   "source": "BigGo Finance",
+   "seen": "2026-12-18T12:32:42.550860+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반",
+    "비메모리·패키징 > AI 칩"
+   ],
+   "group": "35"
+  },
+  "b3762d302e2571ef": {
+   "title": "마이크론 \"내년 HBM 완판...D램 공급부족 2028년까지 지속\"",
+   "source": "디일렉",
+   "seen": "2026-12-18T12:32:42.550860+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족",
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM",
+    "메모리 > DRAM"
+   ],
+   "group": "91"
+  },
+  "5e97851c08e1b3a1": {
+   "title": "마이크론 “2028년까지 공급 부족…D램 수급 올해보다 악화”",
+   "source": "데일리안",
+   "seen": "2026-12-18T12:32:42.550860+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "group": "91"
+  },
+  "8513e9506d98231e": {
+   "title": "Huawei plans to double AI chip shipments despite HBM shortage - report",
+   "source": "TradingView",
+   "seen": "2026-12-18T12:32:42.550860+00:00",
+   "tier": "digest",
+   "reason": "주가 해설류",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > HBM",
+    "비메모리·패키징 > AI 칩"
+   ],
+   "group": "35"
+  },
+  "b5bd03af0bcaf86a": {
+   "title": "Apple, Micron strike $8.5 billion deal as memory shortage bites",
+   "source": "India's News.Net",
+   "seen": "2026-12-18T12:32:42.550860+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "28"
+  },
+  "2923122057e97fc1": {
+   "title": "2028년 메모리 공급 과잉?…KB證 “시기상조” [오늘, 이 종목]",
+   "source": "매일경제",
+   "seen": "2026-12-18T12:32:42.550860+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "과잉"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "39"
+  },
+  "98b9568b76601ad5": {
+   "title": "삼성전기 | AI용 MLCC·FC-BGA 공급 부족 장기화, 2027년 사상 최대 실적과 판가 인상이 핵심",
+   "source": "네이버 프리미엄콘텐츠",
+   "seen": "2026-12-18T12:32:42.550860+00:00",
+   "tier": "drop",
+   "reason": "차단 매체",
+   "signals": [
+    "공급 부족",
+    "가격 인상"
+   ],
+   "items": [
+    "기판 > 패키지 기판(ABF·FC-BGA)",
+    "부품·파츠 > MLCC"
+   ],
+   "group": ""
+  },
+  "5a9c03358e3244d4": {
+   "title": "마이크론 매출 366% 급증, 내년 HBM 완판",
+   "source": "세이프머니",
+   "seen": "2026-12-18T12:32:42.550860+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절",
+    "급증"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "93d5535edabfb259": {
+   "title": "마이크론 주가 야간 거래서 7% 급락···CEO “2028년까지 메모리 공급 부족 지속”",
+   "source": "Benzinga",
+   "seen": "2026-12-18T12:32:42.550860+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "26"
+  },
+  "8dccb166e0d142e0": {
+   "title": "\"2028년 반도체 공급 과잉 우려는 시기상조\"",
+   "source": "부산파이낸셜뉴스",
+   "seen": "2026-12-18T12:32:42.550860+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [
+    "과잉"
+   ],
+   "items": [],
+   "group": "85"
+  },
+  "0ea442ec29f96afb": {
+   "title": "\"2028년 반도체 공급 과잉 우려는 시기상조\"",
+   "source": "파이낸셜뉴스",
+   "seen": "2026-12-18T12:32:42.550860+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [
+    "과잉"
+   ],
+   "items": [],
+   "group": "85"
+  },
+  "5f7d7808da8b972f": {
+   "title": "KB Securities Analyst Says 2028 Memory Chip Oversupply Fears Are Premature",
+   "source": "파이낸셜뉴스",
+   "seen": "2026-12-18T12:32:42.550860+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "과잉"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "103"
+  },
+  "72dbc10ef8e18fa7": {
+   "title": "마이크론 \"D램 부족 2028년까지\"…내년 HBM 물량 완판",
+   "source": "솔루션뉴스",
+   "seen": "2026-12-18T12:32:42.550860+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족",
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM",
+    "메모리 > DRAM"
+   ],
+   "group": "91"
+  },
+  "aa873df7f6e252a6": {
+   "title": "메모리 3사, 내년 HBM 벌써 '완판'⋯반도체 초호황 예고",
+   "source": "아이뉴스24",
+   "seen": "2026-12-18T12:32:42.550860+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM",
+    "메모리 > 메모리 전반"
+   ],
+   "group": "62"
+  },
+  "9a4da4cb03f18eac": {
+   "title": "포스코퓨처엠, 4200억원 규모 음극재 수주…글로벌 고객사 확대",
+   "source": "서울경제TV",
+   "seen": "2026-12-18T12:32:42.550860+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "2차전지 > 음극재"
+   ],
+   "group": "104"
+  },
+  "aeed79c44a20ea44": {
+   "title": "포스코퓨처엠, 4200억 규모 음극재 수주…공급망 내재화로 고객 다변화",
+   "source": "팝콘뉴스",
+   "seen": "2026-12-18T12:32:42.550860+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "2차전지 > 음극재"
+   ],
+   "group": "104"
+  },
+  "cb7239d874d1f3ac": {
+   "title": "포스코퓨처엠, 글로벌 배터리사에 음극재 공급…4200억원 규모",
+   "source": "서울경제",
+   "seen": "2026-12-18T12:32:42.550860+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "2차전지 > 배터리",
+    "2차전지 > 음극재"
+   ],
+   "group": "104"
+  },
+  "2df77042cd78d5d3": {
+   "title": "마이크론 “내년 HBM 물량 완판”…20년 만에 미국 내 패키징 팹 짓는다",
+   "source": "서울경제",
+   "seen": "2026-12-18T12:32:42.550860+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "60d5c2577b431f9e": {
+   "title": "HBM 만들수록 귀해지는 D램…삼성·SK하이닉스 증설에도 공급난 계속",
+   "source": "아주경제",
+   "seen": "2026-12-18T12:32:42.550860+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > HBM",
+    "메모리 > DRAM"
+   ],
+   "group": "4"
+  },
+  "8bcd1d215fb87fbd": {
+   "title": "포스코퓨처엠, 글로벌 배터리사에 4200억원 음극재 공급",
+   "source": "ER 이코노믹리뷰",
+   "seen": "2026-12-18T12:32:42.550860+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "2차전지 > 배터리",
+    "2차전지 > 음극재"
+   ],
+   "group": "104"
+  },
+  "fec769ee1daaea18": {
+   "title": "Memory shortage threatens Huawei’s AI chip ambitions",
+   "source": "Techzine Global",
+   "seen": "2026-12-18T12:32:42.550860+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반",
+    "비메모리·패키징 > AI 칩"
+   ],
+   "group": "35"
+  },
+  "b2b393ff93e35f17": {
+   "title": "Huawei Targets 2 Million AI Chip Shipments in 2027 Amid Supply Risks",
+   "source": "Asia Business Outlook",
+   "seen": "2026-12-18T17:53:04.299587+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "비메모리·패키징 > AI 칩"
+   ],
+   "group": "35"
+  },
+  "dcbc11f7c2453eea": {
+   "title": "마이크론 쇼크에도 코스피 5200선…광통신·조선↑",
+   "source": "경제타임스",
+   "seen": "2026-12-18T17:53:04.299587+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "통신장비 > 광통신"
+   ],
+   "group": "105"
+  },
+  "2d03d90f2d3475a3": {
+   "title": "“메모리 없어서 못 판다”…마이크론 역대급 실적에 삼전닉스 기대감",
+   "source": "이데일리",
+   "seen": "2026-12-18T17:53:04.299587+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "91"
+  },
+  "b8c88422d1e01be9": {
+   "title": "삼성, 2026년 글로벌 D램 매출 점유율 1위 탈환 전망",
+   "source": "데이터넷",
+   "seen": "2026-12-18T17:53:04.299587+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "group": "106"
+  },
+  "c2d52672b3d4a0af": {
+   "title": "Micron warns of HBM-driven memory shortage, brightening earnings outlook for Samsung and SK hynix",
+   "source": "머니투데이",
+   "seen": "2026-12-18T17:53:04.299587+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > HBM",
+    "메모리 > 메모리 전반"
+   ],
+   "group": "56"
+  },
+  "b81ae8a0b0398221": {
+   "title": "Tailwinds for Kioxia, but a Blind Spot: NAND Spot Prices Fall 26% in Two Weeks as Chinese Cloud Order Cuts Weigh",
+   "source": "BigGo Finance",
+   "seen": "2026-12-18T17:53:04.299587+00:00",
+   "tier": "digest",
+   "reason": "묶음 전용 신호어·품목군",
+   "signals": [
+    "가격 하락"
+   ],
+   "items": [
+    "메모리 > NAND"
+   ],
+   "group": "107"
+  },
+  "ac26a88a773a5c80": {
+   "title": "【Posiflex Technology FY2026 Q3 Earnings Call】Revenue Up 41.5% Year-on-Year but Gross Margin Plunges to 36.1%, EPS NT$3.47; CFO Kuo Yu-wen: PCB Price Hikes Are the Biggest Pain Point, Q3 Gross Margin Should Be the Bottom",
+   "source": "finance.biggo.com",
+   "seen": "2026-12-18T17:53:04.299587+00:00",
+   "tier": "digest",
+   "reason": "묶음 전용 신호어·품목군",
+   "signals": [
+    "가격 인상"
+   ],
+   "items": [
+    "기판 > PCB"
+   ],
+   "group": "108"
+  },
+  "fb183a4f99ee14e5": {
+   "title": "GPU prices are so bad that Nvidia is bringing back the RTX 3070 Ti",
+   "source": "Yahoo Tech",
+   "seen": "2026-12-18T17:53:04.299587+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "비메모리·패키징 > AI 칩"
+   ],
+   "group": "109"
+  },
+  "7aca7b51b0867da6": {
+   "title": "“메모리 없어서 못판다” 역대급 실적 마이크론의 자신감…“삼전닉스도 끄떡 없다”",
+   "source": "전자신문",
+   "seen": "2026-12-18T17:53:04.299587+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "91"
+  },
+  "3d0069f45a6b3e6a": {
+   "title": "마이크론 분기 매출 366% 급증…“2028년까지 메모리 공급 부족",
+   "source": "AMEET MEDIA",
+   "seen": "2026-12-18T17:53:04.299587+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족",
+    "급증"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "26"
+  },
+  "7ecf0853d61555ec": {
+   "title": "Google to refund $8 million to Polish YouTube Premium users over unauthorized price hikes",
+   "source": "TechSpot",
+   "seen": "2026-12-18T17:53:04.299587+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [
+    "가격 인상"
+   ],
+   "items": [],
+   "group": "110"
+  },
+  "f76d7a80b1a61dd7": {
+   "title": "\"내년 HBM 완판\"… 美 마이크론, 7분기 연속 최대 매출",
+   "source": "조선일보",
+   "seen": "2026-12-18T17:53:04.299587+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "410518380e9cec00": {
+   "title": "Micron’s CEO Just Predicted 2 More Years of Memory Chip Shortages. Wall Street Is Already Looking for the Exit.",
+   "source": "24/7 Wall St.",
+   "seen": "2026-12-18T17:53:04.299587+00:00",
+   "tier": "digest",
+   "reason": "주가 해설류",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "111"
+  },
+  "c8b3fcadb156d8f7": {
+   "title": "Micron’s CEO Just Predicted 2 More Years of Memory Chip Shortages. Wall Street Is Already Looking for the Exit.",
+   "source": "The Globe and Mail",
+   "seen": "2026-12-18T17:53:04.299587+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "111"
+  },
+  "70d7ae3f771cfe54": {
+   "title": "CCL Revenue Hits $6.46B as Bookings Surge Through 2028",
+   "source": "GuruFocus",
+   "seen": "2026-12-18T17:53:04.299587+00:00",
+   "tier": "digest",
+   "reason": "묶음 전용 신호어·품목군",
+   "signals": [
+    "급증"
+   ],
+   "items": [
+    "기판 > CCL"
+   ],
+   "group": "112"
+  },
+  "fa077ed9c04e92fd": {
+   "title": "Micron sells out next year's HBM supply as AI demand grows",
+   "source": "Chosunbiz",
+   "seen": "2026-12-18T21:53:16.748298+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "89"
+  },
+  "7afd48b4535bf91c": {
+   "title": "마이크론, 2028년까지 공급 부족 전망…HBM 내년 완판",
+   "source": "SBS 뉴스",
+   "seen": "2026-12-18T21:53:16.748298+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족",
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "02b886deb85f1d9c": {
+   "title": "Huawei targets 2 million Ascend chips in 2027 despite HBM shortage",
+   "source": "Cryptopolitan",
+   "seen": "2026-12-18T21:53:16.748298+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "35"
+  },
+  "1c21c5e1d4bd8cee": {
+   "title": "삼성전자·SK하이닉스에 청신호…美 마이크론 “2028년에도 메모리 공급난”",
+   "source": "데일리25",
+   "seen": "2026-12-18T21:53:16.748298+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "39"
+  },
+  "eeda1c7e2c446bf3": {
+   "title": "Micron: HBM Is Sold Out, But Conventional DRAM Holds The Key To Its 4.4x P/E (NASDAQ:MU)",
+   "source": "Seeking Alpha",
+   "seen": "2026-12-18T21:53:16.748298+00:00",
+   "tier": "digest",
+   "reason": "주가 해설류",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM",
+    "메모리 > DRAM"
+   ],
+   "group": "89"
+  },
+  "8326426a11f47e8f": {
+   "title": "[기로에 선 낸드]④80조 베팅한 SK하이닉스…삼성도 깊어지는 고민",
+   "source": "블로터",
+   "seen": "2026-12-19T01:14:07.899986+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > NAND"
+   ],
+   "group": "113"
+  },
+  "92ea07468250f403": {
+   "title": "마이크론 '매출 366% 폭증' 역대급 실적…2028년까지 메모리 부족, 삼성·SK하이닉스 수혜 기대",
+   "source": "Queen 이코노미퀸",
+   "seen": "2026-12-19T01:14:07.899986+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족",
+    "급증"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "26"
+  },
+  "233fa049bfbd0a53": {
+   "title": "엔비디아 칩 임대·마이크론 깜짝실적…메모리 슈퍼사이클 2028년까지 간다",
+   "source": "중소기업신문",
+   "seen": "2026-12-19T01:14:07.899986+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "78"
+  },
+  "84220d51226b6e05": {
+   "title": "삼성전자 올해 D램 매출 1위 복귀 전망...카운터포인트리서치, 38%로 SK하이닉스(28%)와 10%p 차",
+   "source": "비욘드포스트",
+   "seen": "2026-12-19T01:14:07.899986+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "group": "114"
+  },
+  "b0a8dd4bc15a08a2": {
+   "title": "삼성전자, D램 점유율 38%로 선두 탈환 전망...中 창신메모리 추격도 가속",
+   "source": "중앙이코노미뉴스",
+   "seen": "2026-12-19T01:14:07.899986+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > DRAM",
+    "메모리 > 메모리 전반"
+   ],
+   "group": "115"
+  },
+  "0dbf3aada2ba78d7": {
+   "title": "삼성전자, 글로벌 D램 시장 1위 탈환 전망...SK하이닉스와 10%p 격차",
+   "source": "M이코노미뉴스",
+   "seen": "2026-12-19T01:14:07.899986+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "group": "4"
+  },
+  "a5d0901a4d3508fe": {
+   "title": "삼성전자, D램 매출 점유율 1위 탈환…글로벌 메모리 시장 ‘1조 달러 시대’ 개막",
+   "source": "뉴스로드",
+   "seen": "2026-12-19T01:14:07.899986+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > DRAM",
+    "메모리 > 메모리 전반"
+   ],
+   "group": "106"
+  },
+  "6cc72a99bbe1e701": {
+   "title": "삼성전자, 올해 연간 D램 매출 1위 탈환 전망…SK하닉은 2위",
+   "source": "블루밍비트",
+   "seen": "2026-12-19T01:14:07.899986+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "group": "106"
+  },
+  "9c299d13bd972282": {
+   "title": "마이크론, 분기 매출 4.7배…2028년까지 D램 공급난 전망",
+   "source": "아이티데일리",
+   "seen": "2026-12-19T01:14:07.899986+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "group": "91"
+  },
+  "347321813c04b25e": {
+   "title": "메모리 고점 마이크론 6% 빠졌지만…한투證·SK證 반도체 여전히 매력적",
+   "source": "아주경제",
+   "seen": "2026-12-19T01:14:07.899986+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "116"
+  },
+  "2b4eb2641faf3c7c": {
+   "title": "삼성전자, 올해 D램 점유율 38% 전망… 1년 만에 1위 탈환",
+   "source": "Chosunbiz",
+   "seen": "2026-12-19T01:14:07.899986+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "group": "106"
+  },
+  "98177f3ff7c042ab": {
+   "title": "마이크론이 불붙인 메모리 '정점론'···변수는 HBM",
+   "source": "현대경제신문",
+   "seen": "2026-12-19T01:14:07.899986+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > HBM",
+    "메모리 > 메모리 전반"
+   ],
+   "group": "117"
+  },
+  "5be8117dc84b2c8c": {
+   "title": "\"삼성전자 세계 D램 1위 복귀\"…마이크론 \"2028년까지 수급 더 빡빡\"",
+   "source": "코리아리포트",
+   "seen": "2026-12-19T01:14:07.899986+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "group": "91"
+  },
+  "97ca69bbd676325f": {
+   "title": "中 메모리 장기계약 물량 축소?… 삼전하닉 미국 의존도 높아질라",
+   "source": "한국일보",
+   "seen": "2026-12-19T01:14:07.899986+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "118"
+  },
+  "4f3fbae063577ed0": {
+   "title": "iPhone to become even more expensive next year due to DRAM price hikes! No sign of relief until 2028",
+   "source": "TechPana",
+   "seen": "2026-12-19T01:14:07.899986+00:00",
+   "tier": "digest",
+   "reason": "묶음 전용 신호어·품목군",
+   "signals": [
+    "가격 인상"
+   ],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "group": "119"
+  },
+  "38d4c8ebb33aeb7c": {
+   "title": "역대급 실적에 앞다퉈 공장 짓는 메모리 3사…2028년에도 웃을까",
+   "source": "아이뉴스24",
+   "seen": "2026-12-19T01:14:07.899986+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "120"
+  },
+  "bcc12ca6b9a0c438": {
+   "title": "32GB Corsair Vengeance DDR5 RAM deal is a great way to beat the memory shortage this holiday season",
+   "source": "PC Guide",
+   "seen": "2026-12-19T01:14:07.899986+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > DRAM",
+    "메모리 > 메모리 전반"
+   ],
+   "group": "121"
+  },
+  "f26ffbf355ef7f97": {
+   "title": "“내년 HBM도 완판” 마이크론 7분기 연속 신기록…삼전닉스 ‘매출 1000조 시대’ 열리나 [비즈360]",
+   "source": "헤럴드경제",
+   "seen": "2026-12-19T01:14:07.899986+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "c18b94c1ff842346": {
+   "title": "계약가는 오르는데 현물가는 뚝···D램 시장의 두 얼굴",
+   "source": "서울파이낸스",
+   "seen": "2026-12-19T01:14:07.899986+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "group": "122"
+  },
+  "c418a12384f03833": {
+   "title": "Samsung Galaxy S27 to skip the latest storage and memory chip standards - GSMArena.com news",
+   "source": "GSMArena.com",
+   "seen": "2026-12-19T01:14:07.899986+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "123"
+  },
+  "064ca28343b52547": {
+   "title": "삼성전자, 올해 D램 시장 점유율 38%로 1위 전망",
+   "source": "서울경제",
+   "seen": "2026-12-19T06:55:59.622016+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "group": "106"
+  },
+  "33acd23d8e74b927": {
+   "title": "삼성전자, 올해 'D램 시장' 점유율 1위 탈환",
+   "source": "데일리한국",
+   "seen": "2026-12-19T06:55:59.622016+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "group": "106"
+  },
+  "a3797d8a9eb4b6a2": {
+   "title": "삼성전자, 1년 만에 D램 매출 1위 탈환 전망…SK하이닉스와 10%p 격차",
+   "source": "데일리안",
+   "seen": "2026-12-19T06:55:59.622016+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "group": "4"
+  },
+  "61b6db2aee8aeb4a": {
+   "title": "삼성전자, 올해 글로벌 D램 1위 탈환 눈앞…SK하이닉스는 2위",
+   "source": "뉴스웍스",
+   "seen": "2026-12-19T06:55:59.622016+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "group": "106"
+  },
+  "ca8b65725f50de9d": {
+   "title": "Huawei to capitalize on Nvidia's China troubles with ambitious AI chip push",
+   "source": "The Jerusalem Post",
+   "seen": "2026-12-19T06:55:59.622016+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "비메모리·패키징 > AI 칩"
+   ],
+   "group": "124"
+  },
+  "c70e798dd7fc3506": {
+   "title": "Huawei aims to ship over 2 million AI chips next year but memory shortage could hamper plans: Sources",
+   "source": "联合早报",
+   "seen": "2026-12-19T06:55:59.622016+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반",
+    "비메모리·패키징 > AI 칩"
+   ],
+   "group": "100"
+  },
+  "78f036f9cc59e8b2": {
+   "title": "삼성·SK D램 합산 점유율 66%로 하락…中 CXMT는 9%로 상승",
+   "source": "매일일보",
+   "seen": "2026-12-19T06:55:59.622016+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "group": "125"
+  },
+  "b293abf7e5878ffe": {
+   "title": "마이크론 \"싱가포르에 35조원 규모 메모리 공장 설립\"",
+   "source": "TradingView",
+   "seen": "2026-12-19T06:55:59.622016+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "126"
+  },
+  "519a514e437fb77a": {
+   "title": "Can Huawei Really Ship 2 Million AI Chips in 2027? One Shortage Says Maybe Not",
+   "source": "Analytics Insight",
+   "seen": "2026-12-19T06:55:59.622016+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "비메모리·패키징 > AI 칩"
+   ],
+   "group": "100"
+  },
+  "a33d23205f213037": {
+   "title": "Micron forecasts second-quarter revenue above estimates on steady memory chip demand",
+   "source": "ET Telecom",
+   "seen": "2026-12-19T06:55:59.622016+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "88"
+  },
+  "1de0914fc092fd55": {
+   "title": "Huawei Targets 2 Million AI Chip Shipments by 2027 as Memory Shortage Threatens Plans",
+   "source": "VOCO News",
+   "seen": "2026-12-19T06:55:59.622016+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반",
+    "비메모리·패키징 > AI 칩"
+   ],
+   "group": "35"
+  },
+  "fa45ac1cf45968ea": {
+   "title": "Huawei plans to double AI chip shipments in 2027 to more than 2 million, but faces a threat - Reuters",
+   "source": "Українські Національні Новини (УНН)",
+   "seen": "2026-12-19T06:55:59.622016+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "비메모리·패키징 > AI 칩"
+   ],
+   "group": "35"
+  },
+  "ed590b513798fcc6": {
+   "title": "Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
+   "source": "The Express Tribune",
+   "seen": "2026-12-19T06:55:59.622016+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반",
+    "비메모리·패키징 > AI 칩"
+   ],
+   "group": "100"
+  },
+  "ba2944af19f0cf4b": {
+   "title": "삼성전자, 연간 D램 매출 1위 복귀 유력…시장 1조 달러 시대 연다",
+   "source": "데일리스포츠한국",
+   "seen": "2026-12-19T06:55:59.622016+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "group": "106"
+  },
+  "c289640f90d72a23": {
+   "title": "마이크론, 내년 HBM 완판…美에 올인원 패키징 팹 짓는다",
+   "source": "서울경제",
+   "seen": "2026-12-19T06:55:59.622016+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "91"
+  },
+  "45524772dd226431": {
+   "title": "삼성전자·SK하이닉스 호황 2년 뒤 끝난다?…KB증권 “공급 과잉 우려 시기상조”",
+   "source": "데일리25",
+   "seen": "2026-12-19T06:55:59.622016+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [
+    "과잉"
+   ],
+   "items": [],
+   "group": "4"
+  },
+  "72d609022d241b4a": {
+   "title": "화웨이, AI칩 출하량 두 배 확대 추진…HBM 부족에 발목",
+   "source": "서울경제TV",
+   "seen": "2026-12-19T06:55:59.622016+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "127"
+  },
+  "00b145856887fd03": {
+   "title": "화웨이, 내년 AI칩 200만개 목표...HBM 부족이 변수",
+   "source": "아주경제",
+   "seen": "2026-12-19T06:55:59.622016+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "127"
+  },
+  "c9d15cca3cf6c3e9": {
+   "title": "좋지 않다: 중국의 클라우드 대기업들이 메모리 주문을 줄이려 한다는 보도. SK하이닉스의 장기 계약이 첫 시험대에",
+   "source": "TIKR.com",
+   "seen": "2026-12-19T06:55:59.622016+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "128"
+  },
+  "79e8f18a5299af1a": {
+   "title": "iPhone Price Increase: DRAM Up 322%, 30% More in 2027",
+   "source": "shattered.io",
+   "seen": "2026-12-19T06:55:59.622016+00:00",
+   "tier": "digest",
+   "reason": "묶음 전용 신호어·품목군",
+   "signals": [
+    "가격 인상"
+   ],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "group": "119"
+  },
+  "3c4ffb124146bf91": {
+   "title": "마이크론 CEO “2028년까지 공급 부족”…옴디아는 공급 과잉 전망",
+   "source": "더페어",
+   "seen": "2026-12-19T13:09:53.106322+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [
+    "공급 부족",
+    "과잉"
+   ],
+   "items": [],
+   "group": "91"
+  },
+  "2b918bf370d139b3": {
+   "title": "Micron Has Already Sold All Its 2027 HBM and Warns of a Worsening DRAM Shortage",
+   "source": "Mezha",
+   "seen": "2026-12-19T13:09:53.106322+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > HBM",
+    "메모리 > DRAM"
+   ],
+   "group": "56"
+  },
+  "80697586f2ad575e": {
+   "title": "Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
+   "source": "Business Recorder",
+   "seen": "2026-12-19T13:09:53.106322+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반",
+    "비메모리·패키징 > AI 칩"
+   ],
+   "group": "100"
+  },
+  "f8b8f365042d19c8": {
+   "title": "Memory chip shortage leads to a major decline in the global smartphone market, weakest in 14 years",
+   "source": "TechPana",
+   "seen": "2026-12-19T13:09:53.106322+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "35"
+  },
+  "b1a4ad03107930c1": {
+   "title": "RAMageddon relief in sight? Falling DDR5 RAM and enterprise SSD prices hint that the memory crisis could start easing in 2027",
+   "source": "Tom's Guide",
+   "seen": "2026-12-19T13:09:53.106322+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > DRAM",
+    "메모리 > NAND"
+   ],
+   "group": "129"
+  },
+  "78c9b7358935cc8d": {
+   "title": "애플, 미국에서 메모리 RAM 생산을 위해 마이크론과 협력",
+   "source": "VOI.ID",
+   "seen": "2026-12-19T13:09:53.106322+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "26"
+  },
+  "5106e15e1467b38b": {
+   "title": "삼성전자·SK하이닉스, 메모리 가격 하락에 주가 추가 조정 전망",
+   "source": "Traders Union",
+   "seen": "2026-12-19T13:09:53.106322+00:00",
+   "tier": "digest",
+   "reason": "묶음 전용 신호어·품목군",
+   "signals": [
+    "가격 하락"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "12"
+  },
+  "5270627ee7d798d6": {
+   "title": "Key facts: SK hynix margin tops 80%, capacity virtually sold out to 2029; falls over 5%",
+   "source": "TradingView",
+   "seen": "2026-12-19T13:09:53.106322+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [
+    "품절"
+   ],
+   "items": [],
+   "group": "130"
+  },
+  "9154a9f75512210a": {
+   "title": "[집중분석] 전대미문의 실적 써가는 삼성전자…메모리 슈퍼사이클 그 이후의 승부수",
+   "source": "더퍼블릭",
+   "seen": "2026-12-19T13:09:53.106322+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "131"
+  },
+  "2abb9feb59689159": {
+   "title": "마이크론 주가 6% 하락에도 AI 메모리 투자 확대",
+   "source": "재경일보",
+   "seen": "2026-12-19T13:09:53.106322+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "26"
+  },
+  "ffafe2df04468f44": {
+   "title": "Huawei targets 2M+ AI chips in 2027 as memory shortage threatens goal",
+   "source": "Dealroom",
+   "seen": "2026-12-19T13:09:53.106322+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반",
+    "비메모리·패키징 > AI 칩"
+   ],
+   "group": "35"
+  },
+  "b39101778d2e3ab8": {
+   "title": "삼성전자, 1년 만에 연간 D램 매출 1위 탈환",
+   "source": "디일렉",
+   "seen": "2026-12-19T13:09:53.106322+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "group": "106"
+  },
+  "a0fe1df2d3ba99ad": {
+   "title": "A Sudden Memory Crisis Threatens to Delay the iPhone 18 Pro Launch and Cause Shipment Shortages",
+   "source": "آي-فون إسلام",
+   "seen": "2026-12-19T13:09:53.106322+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [],
+   "group": "132"
+  },
+  "7b90b721b2546d94": {
+   "title": "삼성전자, 올해 글로벌 D램 점유율 38%…1위 탈환 전망",
+   "source": "서울STV뉴스",
+   "seen": "2026-12-19T13:09:53.106322+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "group": "106"
+  },
+  "3ee271ed7c1b4dc1": {
+   "title": "AI 수요 분화로 메모리 칩 가격 상승세 점차 둔화",
+   "source": "Laodong.vn",
+   "seen": "2026-12-19T13:09:53.106322+00:00",
+   "tier": "digest",
+   "reason": "묶음 전용 신호어·품목군",
+   "signals": [
+    "가격 인상"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "133"
+  },
+  "b56e1ae3c8068ece": {
+   "title": "Price increases in memory chips gradually decrease as AI demand differentiates",
+   "source": "Laodong.vn",
+   "seen": "2026-12-19T13:09:53.106322+00:00",
+   "tier": "digest",
+   "reason": "묶음 전용 신호어·품목군",
+   "signals": [
+    "가격 인상"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "134"
+  },
+  "1fe0a8384f972e1f": {
+   "title": "How to Sell Ordinary Memory More Profitably Than HBM: Proven Success Strategies",
+   "source": "36Kr",
+   "seen": "2026-12-19T13:09:53.106322+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "group": "135"
+  },
+  "352ac95a192b2adc": {
+   "title": "마이크론 사상 최대 실적에도 주가 급락…AI 메모리 초호황과 반도체 경기 정점론의 충돌",
+   "source": "시사프리즘",
+   "seen": "2026-12-19T13:09:53.106322+00:00",
+   "tier": "weak",
+   "reason": "검색에만 걸림",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "group": "26"
+  },
+  "98937c0dd492e9be": {
+   "title": "Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal",
+   "source": "ET Enterprise AI",
+   "seen": "2026-12-19T17:52:50.125501+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반",
+    "비메모리·패키징 > AI 칩"
+   ],
+   "group": "100"
+  },
+  "4501db0cc923e9da": {
+   "title": "Memory shortage pushes brand-new gaming PCs to ship with used RAM — Unitcom pairs a single refurbished 16GB DDR4 stick with Ryzen chip starting at $1,112",
+   "source": "Tom's Hardware",
+   "seen": "2026-12-19T17:52:50.125501+00:00",
+   "tier": "instant",
+   "reason": "제목에 신호어+품목어",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > DRAM",
+    "메모리 > 메모리 전반"
+   ],
+   "group": "136"
+  }
+ },
+ "groups": {
+  "1": {
+   "count": 1,
+   "tier": "digest",
+   "title": "Memory chip price hikes reach consumers as China's Insta360 raises Luna series prices by up to 200 yuan",
+   "alerted": "",
+   "digested": "2026-12-17",
+   "held": false,
+   "reported": false,
+   "source": "BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rWExtTzR6MG5kZGxPSERYTjBWb1hYeC1vTi1MT1RQMVlDQ19FaTFSZnBBblJDX0xrcm95MjdqUkczRGdBdUczSHNlTk1iTnZqdFNaNlA1Y0FuRVhDVXlhenFHem5aSjVIZnlySVEwU3BjSS1Venc?oc=5",
+   "published": "2026-12-16T04:05:00+00:00",
+   "signals": [
+    "가격 인상"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "2": {
+   "count": 2,
+   "tier": "instant",
+   "title": "Wikipedia Faces 3x Higher Costs Due to AI-Driven Memory Shortage",
+   "alerted": "2026-12-17T03:06:26.188268+00:00",
+   "digested": "",
+   "held": false,
+   "reported": true,
+   "source": "PCMag Middle East",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcGJUSEFBQnU0WU4xcUtNQXhvb2lCTTJvOTNsYTBIYy1rZjNQVzdLdXg5MV9BMjBfRkpYQ2E1eEdkM3JZNk9qenlGaVVhMF9CVmN1X3d3YzF5cUFSVThYemtaUUxsRnJONWxiSlBjZ1cwSU05WG1OSmFvSXFxYklPSGoyWk9JaXZ1TmhtckJJbVJ1S1BTa2VoekpiZWlOUQ?oc=5",
+   "published": "2026-12-16T04:32:07+00:00",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "3": {
+   "count": 3,
+   "tier": "weak",
+   "title": "옴디아, 2026년 반도체 매출 1조9000억달러·메모리 1조달러 돌파",
+   "alerted": "",
+   "digested": "2026-12-17",
+   "held": false,
+   "reported": false,
+   "source": "스페셜타임스",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBlZF96dl9WNUJNZHJDWnZ2eW1YWlhrMmQ5SFo4cU1SQTRaRUQ4RVlBd2M3VDMteUNQcWRHeFpaWjJvdWR6ZjZwSjQ0SUI0eTBjTDEtRnRPYzRjaFZZWk4yaHhHaTZZWll5dUZwMXV6dGhlRW8?oc=5",
+   "published": "2026-12-16T04:36:36+00:00",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "4": {
+   "count": 7,
+   "tier": "instant",
+   "title": "삼성전자·SK하이닉스는 \"D램 부족\"이라는데…시장조사업체, 2028년 가격 하락 전망",
+   "alerted": "2026-12-17T03:06:26.188268+00:00",
+   "digested": "",
+   "held": false,
+   "reported": true,
+   "source": "디지털투데이",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYbWx0UEFOSFZ2WXNmUWsxZkFDZGREMUJRZzEwdFdiWGtidlJadVAxbUJ5T1dCMV9GQWphZHVLNGhzWGJNX2JPNFNsNkFOeThfYmZrcmZoZDJWXzBBV3prYkdfWlllYlVoeFlvMGFMZVl2U0E?oc=5",
+   "published": "2026-12-16T05:53:08+00:00",
+   "signals": [
+    "공급 부족",
+    "가격 하락"
+   ],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "5": {
+   "count": 1,
+   "tier": "weak",
+   "title": "“불황 돌파구 찾는다”…배터리 소재 육성하는 K석화",
+   "alerted": "",
+   "digested": "2026-12-17",
+   "held": false,
+   "reported": false,
+   "source": "이데일리",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRU12cXBZc3FYdmVfLU9rYkxFRTVUY2xZOFJGS2Ffb1dFZUc4YjRHWjZsWWNxS3lQNlZqeHVQbzF2N0M1RTR3MXZJZlRHOWFoR2t6a1pPN1BtbDR0UERmM0VHdW9CSFZWT1Z2RFhsN1ZvbkxENElKWHhIVjhnWWpEZQ?oc=5",
+   "published": "2026-12-16T06:11:22+00:00",
+   "signals": [],
+   "items": [
+    "2차전지 > 배터리"
+   ],
+   "stocks": []
+  },
+  "6": {
+   "count": 1,
+   "tier": "weak",
+   "title": "삼성전자 8인치 파운드리 철수로 가격 오르는데, 한진만 첨단공정 집중 전략 시험대 올라",
+   "alerted": "",
+   "digested": "2026-12-17",
+   "held": false,
+   "reported": false,
+   "source": "비즈니스포스트",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9kUllWWWRpVEdmaWNnb3FZUjM4Vi1TQm0yVnpYZ0dnRzM3YmlyaGhKWDFwOXRWWXpTSC1LV3pqZWRBUDBUc2IxQUVXd2kyODZaOXhxTkR0Zk1ra2o5aU1SS2dySGhiRmtqRFlwNHZOZlZObVU?oc=5",
+   "published": "2026-12-16T06:13:38+00:00",
+   "signals": [],
+   "items": [
+    "비메모리·패키징 > 파운드리"
+   ],
+   "stocks": [
+    "삼성전자",
+    "DB하이텍"
+   ]
+  },
+  "7": {
+   "count": 1,
+   "tier": "weak",
+   "title": "AI 확산에 인텔 서버용 CPU 수요 ‘예상 웃돌아’",
+   "alerted": "",
+   "digested": "2026-12-17",
+   "held": false,
+   "reported": false,
+   "source": "www.cio.com",
+   "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOWDFYSUhSUDk1QWlFdEhnZ1ZqX1pCLWJGMDZpQ3RjM0xITGdxVXAtc21kLXAxdW9ab05nbkFqYzhscThNbVB3WGNXV0xrQzhfTllUVWZMYkdCdF9yZmtMX3dQU1NnV2Y0S1l0WmZLZ0Q0dW8zZHhxNktzVXNvdlk4NlpzNVA0TFFCdnV3RklwS2tKVTd2MlRfOUo5azlxcEYzd19uQzZ3cWFTMmVlUFBVd01DX2xFU0RXazlRSlJqQUJaaGVZdE5CaVlMYlYxMFJMRFpaZ1h0MjVNUjVrT0FjUGtjTzBvUGFJVDFwWXFWUkxDcHhwWmVabTV0dXNsRVM1RjI0OEo3MzY2RUhObGpEX2t0cHh5SnU5MENFcXkzZUo4Q0FNQmxHMFZYbEV0OFF3YTNnZDBTNEh6YlBTSm83TDFMTk00OXo3cEdJWEZEcFg0SFg5MGRYVA?oc=5",
+   "published": "2026-12-16T06:16:19+00:00",
+   "signals": [],
+   "items": [
+    "비메모리·패키징 > CPU"
+   ],
+   "stocks": []
+  },
+  "8": {
+   "count": 1,
+   "tier": "digest",
+   "title": "AMD Radeon RX 9000 GPUs Face A January 2027 Price Hike as GDDR6 Memory Costs Rise About 20%, Up to $60",
+   "alerted": "",
+   "digested": "2026-12-17",
+   "held": false,
+   "reported": false,
+   "source": "Wccftech",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSndXdEtSSld4d2NaSldUbk9yVHZXQlVZRUR3ZDhDSGR3Y1c4OHZqd09TczNBdFdLWE1GYVV6UGdsWDJQdFdRRGluMVdzaGpRY05CaXRhWGZVNUFVXzhsZDRqY0J1dl9GZjJMSE5IV1JxdHZYVU5QZkltczlvRU9TelFrR3d3eTl3Q0sySDZTNUNENmhGbFpjRjl1MHBMZ9IBowFBVV95cUxQaXBTMXZUOWpWRzlZQUQ1bUZUVFZxcnhvSEZGRWd0V3BYb3NEXzkwZDZhRTNHS3RjOTVycnhVeVdfSE5fLUk3VTVwcDU1VFdYVWlRM0g0RjAzRmFvZTZ6Tzh1bkFEVzJ3V1dVcFZkTW95OG1wTnNsUjBwMU5oVGVjQ2RkYWtIRy0zdFl4NDM5VnktWXRZdVB6cmo0MVVQU3RndlhF?oc=5",
+   "published": "2026-12-16T06:25:42+00:00",
+   "signals": [
+    "가격 인상"
+   ],
+   "items": [
+    "메모리 > DRAM",
+    "비메모리·패키징 > AI 칩"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "9": {
+   "count": 4,
+   "tier": "digest",
+   "title": "Memory Chip Prices May Decline From 2028",
+   "alerted": "",
+   "digested": "2026-12-17",
+   "held": false,
+   "reported": false,
+   "source": "Electronics For You BUSINESS",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeW1VU2E1VVZ3dW1kOWtwcTR2T1o4RVRqcTVpR1Z4VFBQWFpxc1I0emFkWEdXZzUxdFloNVpRYXk1TnpFZzZualB3UFNzOG9Fc1Z5MUphSlNidDVXUGxwLU9ZN3hWR0dWSm1nUjZwQ29EWWdrRU9aLXMtUUlDTXhTcUtPS216dy1EREZhMDJlVEFvelE?oc=5",
+   "published": "2026-12-16T06:26:53+00:00",
+   "signals": [
+    "가격 하락"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "10": {
+   "count": 4,
+   "tier": "digest",
+   "title": "옴디아 범용 D램값 2028년 12% 하락 전망",
+   "alerted": "",
+   "digested": "2026-12-17",
+   "held": false,
+   "reported": false,
+   "source": "세이프머니",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CN1JZVlhod1dIMTRJZzdlTnBZR29OSFhjYjJLQmlJdXFVbzJnWEtWQUZfQk9LM2lyanU3THdhanlqMmFyNHZMMTdfdVEtVTJnSEJPdUpqZDJITi05aUVHaDhuOE1vd0VzTWoyUnlB?oc=5",
+   "published": "2026-12-16T06:28:13+00:00",
+   "signals": [
+    "가격 하락"
+   ],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "11": {
+   "count": 1,
+   "tier": "weak",
+   "title": "Lyria 4 vs Lyria 3.5: 스템 편집 기능과 25% 가격 인상",
+   "alerted": "",
+   "digested": "2026-12-17",
+   "held": false,
+   "reported": false,
+   "source": "OrcaRouter",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1nYTRjV1dLdDFOMTFDNUc3NE52b0d6dHNlZWtCT3NwSEotVG5BSFN3MTJJVlpCT0JKVWZhQUFJcjNoekxxaTNEd2tldzE4bmY3aVlPUksxenNiMVFBcWZ2Q3pn?oc=5",
+   "published": "2026-12-16T06:34:54+00:00",
+   "signals": [
+    "가격 인상"
+   ],
+   "items": [],
+   "stocks": []
+  },
+  "12": {
+   "count": 4,
+   "tier": "instant",
+   "title": "메모리 양극화 “IT는 찬바람, AI는 품귀”… D램 현물가 2개월 연속 하락세",
+   "alerted": "2026-12-17T03:06:26.188268+00:00",
+   "digested": "",
+   "held": false,
+   "reported": true,
+   "source": "매일경제",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04Zm1PVUItTFJ6NHlXU2pLbl9lRnF5aWxzSFlxMnREMHczWS1OS3l5MnZ3NkFEUzBQY0JIb2p2bUhjeGM5b3hZenF0N18xajJ4dTNZejVB?oc=5",
+   "published": "2026-12-16T06:37:59+00:00",
+   "signals": [
+    "공급 부족",
+    "가격 하락"
+   ],
+   "items": [
+    "메모리 > DRAM",
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "13": {
+   "count": 2,
+   "tier": "instant",
+   "title": "메모리 품귀에 셀룰러 IoT 모듈값 껑충…매출 25%↑",
+   "alerted": "2026-12-17T03:06:26.188268+00:00",
+   "digested": "",
+   "held": false,
+   "reported": true,
+   "source": "이데일리",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSm94RFA5U1UyWWFOZWFDTEU1RXVBVjgzbEdtLUJUTmRaR09CdHI0M29tV3ExemNRYm55S0pKWjZ2R2dyRDEyYUVHRGxTTjY2LVVQVXZhNlVHYzA3MmF4VVdoMmctMlBrYUpybGRJZlRZUXh1TGU3ZjRIZ3JMNS1COQ?oc=5",
+   "published": "2026-12-16T07:30:24+00:00",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "14": {
+   "count": 1,
+   "tier": "weak",
+   "title": "TSMC 격차 좁혀라···삼성 파운드리, 고부가 공정에 승부수",
+   "alerted": "",
+   "digested": "2026-12-17",
+   "held": false,
+   "reported": false,
+   "source": "메트로신문",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CS2JtWW9hdWpYVTlZRVZCRkF3OC1BTW5LWklPcHN5TVNaSm5tb0ZBYzUybUQxeGlIMFJWeVZ0alJ2LTFwcXFjMFd6S1hvTTRabmFHNHFFMDZBQnc1VTEzRQ?oc=5",
+   "published": "2026-12-16T07:44:23+00:00",
+   "signals": [],
+   "items": [
+    "비메모리·패키징 > 파운드리"
+   ],
+   "stocks": [
+    "삼성전자",
+    "DB하이텍"
+   ]
+  },
+  "15": {
+   "count": 1,
+   "tier": "weak",
+   "title": "D램은 6배, SSD도 4배 매출 뛰었다...삼전닉스, 내년에도 '꽃길 '",
+   "alerted": "",
+   "digested": "2026-12-17",
+   "held": false,
+   "reported": false,
+   "source": "머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OUlliVVFhcEgycmVLWHVkbU9uTVpkQXk0SW9oMVhDZWhCa09BSFNnekFiN1BYTngxcG8xMXRUSWdtZmF1TVBPWUlfSkxEV3h0VGFMNENCSFpnT3hpcllnSzFOOTdKNE1RNndYWtIBckFVX3lxTE9qdG5HNjFXdWxSMExTRUZFMXhZMDhvU0ZZZW9aaDZlTENSQkhoQkx3UGxYSjQtN1lDNVlpTUtOM2ZoVkRkY1dIRFRIVkl1UVBHdmFiT2tLc05MQ2VUVTQwcFExV2cteDZFaXVhcFRiQVp4dw?oc=5",
+   "published": "2026-12-16T07:50:00+00:00",
+   "signals": [],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "16": {
+   "count": 1,
+   "tier": "weak",
+   "title": "디램 모듈 현물가 폭락, 피크아웃 신호 찾기 [오늘의 차트]｜Global Money Club",
+   "alerted": "",
+   "digested": "2026-12-17",
+   "held": false,
+   "reported": false,
+   "source": "중앙일보",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2QTBENE1CcUxSa0ZiSTN6SUhsQXNjUExVTkpBVm1IdXBmMFZtRFFCVzY2bWxnNy1RaHdFYnJIYVVZX04xMmlnY1l3RHFTSlJURGN1em8xM2FBRWc?oc=5",
+   "published": "2026-12-16T08:00:00+00:00",
+   "signals": [],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "17": {
+   "count": 1,
+   "tier": "digest",
+   "title": "【Lin Horn FY2026 Q3 Earnings Call】AI and Industrial PCB Share Surges to 41%, Overtaking Automotive for First Time; Monthly Revenue Rises for Tenth Straight Month, November Up 18.6%",
+   "alerted": "",
+   "digested": "2026-12-17",
+   "held": false,
+   "reported": false,
+   "source": "finance.biggo.com",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4Wmd0bXpjYVNDMVJ2M3dOM2FTd3hDSkR5bHlkX1ZNdVRWVkhRODRsbWV3LXNKWVNTX0l1NkROc2FyLXpMM3BCMHRydTBDVlluY3psRTlKZGFoM1lxRV9saEN3?oc=5",
+   "published": "2026-12-16T09:24:00+00:00",
+   "signals": [
+    "급증"
+   ],
+   "items": [
+    "기판 > PCB"
+   ],
+   "stocks": [
+    "이수페타시스",
+    "대덕전자"
+   ]
+  },
+  "18": {
+   "count": 1,
+   "tier": "digest",
+   "title": "DRAM prices seen peaking in 2027 amid high interest rates, surging output",
+   "alerted": "",
+   "digested": "2026-12-17",
+   "held": false,
+   "reported": false,
+   "source": "KED Global",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9lNG55bXRGNm5YOXFIUzY3U0xtTXExdUo2R2trTFdEWmZCRjRwcWRTOTBPTEpRTVNkWTl1T3dXbGVoVXpDUlZKQU54RmpfZHBMdlppcmNNdnFBUlRicGwwdWVsVFltQ2Vxa2VsMDliNTIzSE0tZ3dz?oc=5",
+   "published": "2026-12-16T10:20:28+00:00",
+   "signals": [
+    "급증"
+   ],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "19": {
+   "count": 1,
+   "tier": "weak",
+   "title": "AMD Radeon RX 9000: Price Hikes Expected in January",
+   "alerted": "",
+   "digested": "2026-12-17",
+   "held": false,
+   "reported": false,
+   "source": "Unboxholics",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbGZEM2l2VV9HVk5CRk9YeDE2MWJacG5tclhGdUtSRk9lSXV4QXI5WnhzMEEtb1VNajRINW4zUVFnallxaXItRzJUYk5vQ3BXQUswa1JuSkEtNjVlVjNfcDNkSmJIN3IyNDFwenRraTVIT2JNcGR2a29hSWNNRHpYVno4WmtaaC1nRENoeElYQkRwdHhEeVVabUdR?oc=5",
+   "published": "2026-12-16T10:23:00+00:00",
+   "signals": [
+    "가격 인상"
+   ],
+   "items": [],
+   "stocks": []
+  },
+  "20": {
+   "count": 1,
+   "tier": "weak",
+   "title": "Trump Says U.S. Willing to Export More Chips to China; Micron's HBM Long-Term Contracts Set to Expire, Prices May Double",
+   "alerted": "",
+   "digested": "2026-12-17",
+   "held": false,
+   "reported": false,
+   "source": "BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tQWQ3Zk5xbWtkbkJETzdDRjM5T2w0NzlTTGxoNThiYlpBU3hmVTNaSkw1bm13ekxRMlhwRzJVZ01ONWFGaDVZZ1cxUkFwSUhJczRObkl5a2tJcmRqZ1B4RGFfTGFQbXhNVW8zelNaenJ1TERBMVE?oc=5",
+   "published": "2026-12-16T10:35:00+00:00",
+   "signals": [],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자",
+    "한미반도체"
+   ]
+  },
+  "21": {
+   "count": 1,
+   "tier": "weak",
+   "title": "Sam Altman says AI could help make lots of cheap RAM amid global shortage",
+   "alerted": "",
+   "digested": "2026-12-17",
+   "held": false,
+   "reported": false,
+   "source": "India Today",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNY2NBTEd3Q3NsTWluVDlKc3h5SHFLb2toRm5lcGlrSjMwUXhFLVk5VlEwWFlFRk51c2ZReVFSdFpHN1pwMDlBMjBjakxHRXhmN2ZmUTdOa2QzTjljbEROU2NqZnVRZXlsb0FCY0RYZzlrUTNITWZEZmNCRjBCWVQzUzBId0FGN1JlSUZLX0xTMWtLeVFTNGc5UjJidm9nY0JTMUU2OF9hWFJOSldlSjhtbHJPVlRldVhxOW5WUEUzZFRTTmZZblRyOGR1SkZwcy1UQ2ZBb01fTdIB3AFBVV95cUxNVXEzZjhkeGFCc0ZKR2s2NFFVY1RxZE93STJZS2k1ajlHam1MSl9HVlpIenVVOFl1MExDNnd2M1pRVUdwYWdBQVdpakowNDYtNHVSM1ZnNTNRZ2VuMTZvdldzMEVoVTVHOGhiYVR4QXZJNERyZFNwcDEyaDc5cUs0T0JPaDJjVy0zT3ZtcmJvclFPdW1SQ1BYU0dXMlFPa0w5UVNaQWxMZEROMmdEMDQyc2NlQ29DSUphdW9BVmt2NGdWQnZtOWVpb2NOdDBzZHplZVBGeDkxOVdEMUtw?oc=5",
+   "published": "2026-12-16T11:47:55+00:00",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [],
+   "stocks": []
+  },
+  "22": {
+   "count": 1,
+   "tier": "weak",
+   "title": "GDDR6 memory is getting 20% ​​more expensive, driving up graphics card prices. AMD Radeon RX 9000",
+   "alerted": "",
+   "digested": "2026-12-17",
+   "held": false,
+   "reported": false,
+   "source": "GameGPU",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONlV0WENpQ0JPSld3VjdraGZkQm9MYTN0aHoxZWNzQW12TnJFMW9SdHQtNHZvdHVRTWh0SDlEeGJ5LXJTanpHNmlfZHFvQVJIY1F2Uzl6VElaTWV6SzVmdUE0VzZDajNLd05USXFHVjB2N0d6SDl4WnZ6eGo5M1Axdm1YNDVRc3pIWUFSVllfMWdMYy0zOEdKVWNmMmxoM0kwSFhmcVFlWnMwblJOUXh4aERMeVFTZw?oc=5",
+   "published": "2026-12-16T12:07:26+00:00",
+   "signals": [],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "23": {
+   "count": 1,
+   "tier": "digest",
+   "title": "GDDR6 메모리 가격이 20% 인상되면서 그래픽 카드 가격 상승을 부추기고 있습니다. AMD Radeon RX 9000",
+   "alerted": "",
+   "digested": "2026-12-17",
+   "held": false,
+   "reported": false,
+   "source": "GameGPU",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMDdJRkIzQTBsWlhJdFZSdVRYbmVUOHAxZ1hZSG5aMUhJQnMta2NpTk1IS0xUY2pTbmcxZ2pOQ1RkV21DX21IbFM0MzV2SFdWR1Etd0lmazlfUkVfV3RmdkcySnhMYW80NFFYRW5PN2txS2IyLUdpckFWLUNjSEhuMWpqczg2aVA0TWtMdEJfTGtWT2xkcXNtNzM1cGlwV09sakNBSmQ3TnEtM0U3azdxTF9wSlY2QQ?oc=5",
+   "published": "2026-12-16T12:07:26+00:00",
+   "signals": [
+    "가격 인상"
+   ],
+   "items": [
+    "메모리 > DRAM",
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "24": {
+   "count": 1,
+   "tier": "digest",
+   "title": "AMD graphics card prices expected to increase early next year as GDDR6 price hikes reported",
+   "alerted": "",
+   "digested": "2026-12-17",
+   "held": false,
+   "reported": false,
+   "source": "PC Guide",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNDlsNy1WLXVWWW0ydnJhXzUyQ0QzaWdGTlM2MnVfUWNCZHYtazB0RDNYTGlDRy1iR0lKV0ZPQU91djZMMlB6TnEtdWRCNkFpTXBjaWRHeE9sbTRyQVlhdEFSbEZWZ0VLZURzY2tKWmhSWDhOU2xrMlRONENaYndmU05DMDUxRU9fbjVEWFBoQXR2bHdNZERRcVJPZFozajdkdy1uMXZXbEdXeFRSbDdGT0NfZl9hQUVNMTdmcUN3?oc=5",
+   "published": "2026-12-16T12:27:41+00:00",
+   "signals": [
+    "가격 인상"
+   ],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "25": {
+   "count": 1,
+   "tier": "weak",
+   "title": "AI boom drives memory chip costs higher across India’s electronics market",
+   "alerted": "",
+   "digested": "2026-12-17",
+   "held": false,
+   "reported": false,
+   "source": "Communications Today",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdEdiRHE3TjRpTnpJU3lhYUx6ZlVVWlN3dldwc1lXZ3UxY08zMm92dTlMeUo2S2NNRWY1UkFnemJReFBWMDlDN3ZQQ1ZQY2JBQUxMUXlCaTgyNEpqYURKNE5yamxDVXM4emVTR2VZendheC1OZXl0LU13V1U4dWlWSzdjUDU0bHRLTDVfRVNRYW1EWFdYN0psZDlJM3R2WWY5Mk5oQ1NGMFVTNGpMbzdfZQ?oc=5",
+   "published": "2026-12-16T12:29:45+00:00",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "26": {
+   "count": 23,
+   "tier": "instant",
+   "title": "마이크론 \"2028년까지 메모리 공급난 심화…HBM 내년 물량 완판\"",
+   "alerted": "2026-12-18T00:28:54.591064+00:00",
+   "digested": "",
+   "held": false,
+   "reported": true,
+   "source": "포쓰저널",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wV05oVnpIdHRJQmFVWHUzSno3cVVHWjR2TGVZNkVBcUtKN1otR2NDWjVwNUpEd2Fsc2dCdGhoS2xaa1JsX0pURHFMZG9Gdng3SmVSRXZHRjVyVHpQZUliWlFFWVE?oc=5",
+   "published": "2026-12-17T22:58:36+00:00",
+   "signals": [
+    "공급 부족",
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM",
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자",
+    "한미반도체"
+   ]
+  },
+  "27": {
+   "count": 1,
+   "tier": "weak",
+   "title": "RAM & GPU Prices: Why They Keep Rising and When It Might Ease",
+   "alerted": "",
+   "digested": "2026-12-17",
+   "held": false,
+   "reported": false,
+   "source": "eTeknix",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHVURQd2RsMEpDWXFHM2c4cHFXUjFUaTNZa2Jmem1NR3pkdV9uaEVFQ0gwWi1ESU8wR1pDNEp1R2VvOTZTQmJZV1cwa1FDY2pFVkNHMnNn?oc=5",
+   "published": "2026-12-16T14:53:42+00:00",
+   "signals": [],
+   "items": [
+    "비메모리·패키징 > AI 칩"
+   ],
+   "stocks": []
+  },
+  "28": {
+   "count": 6,
+   "tier": "instant",
+   "title": "Apple, Micron strike $8.5 billion deal as memory shortage bites",
+   "alerted": "2026-12-18T12:32:42.550860+00:00",
+   "digested": "",
+   "held": false,
+   "reported": true,
+   "source": "India's News.Net",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd0VDTnB5eVMyWkZFc0YwRWcwNkt0ZnlVNVQ2M1VFSEcxTjNkUm5UbV9DanBfTlZnY19NeG5JWDZtZi1fc2NjeW8tUktZME8tcnhvUWFPemR3Q19xNlFZWUcxQ08tbE5xdDBmZVdBUFJkMTNXd2V2ZnNGZ0ZhRWVrZng0R0F6eHl6Q2JGUG41UWNsVEtIVkQ2cS1aSUQ2U1NHcDMwQzI4UzFBUQ?oc=5",
+   "published": "2026-12-18T06:42:09+00:00",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "29": {
+   "count": 1,
+   "tier": "digest",
+   "title": "Seagate Soars 8% as AI Chip Stocks Rebound Ahead of Micron Earnings",
+   "alerted": "",
+   "digested": "2026-12-17",
+   "held": false,
+   "reported": false,
+   "source": "TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU1ZRTnRaUFdLNEtGejlaMlNfRGVna1hONFkyMzhxTjNPZ1JGSEljMG91dnF2UjMyNGVNc1dlcmhXS1I0UTczeGR2VDc3NE1Nb2d0ZmhFU0xZZkNSNlIzSWJicmEtR1BvVUZiM1hwUkZOMWFPZUJ3Rnl4S2lNZG9rVmdNRVJxMEZRWm41bnozR2VZNTc5dTZVZTdSWQ?oc=5",
+   "published": "2026-12-16T15:52:24+00:00",
+   "signals": [
+    "급증"
+   ],
+   "items": [
+    "비메모리·패키징 > AI 칩"
+   ],
+   "stocks": []
+  },
+  "30": {
+   "count": 1,
+   "tier": "digest",
+   "title": "'PC gaming is a rich people hobby now': More AMD GPU price hikes are rumored, and gamers are getting seriously fed up",
+   "alerted": "",
+   "digested": "2026-12-17",
+   "held": false,
+   "reported": false,
+   "source": "TechRadar",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOSllYVXJUQjlYdm12QUl2aXdTcm5XWDZISk9XbDFiTERMeVU3WGFDanNGQ3VkblJLUXhyZlhWUlJYYVR2eUJtbk40U1lhUFI3OF8yMFZQZl84NkZsNUcyVEYyclhRcDJoMk9GME54eENjV3dqdnlrN2NoV2xXUVU2RG1LOEhaMGhZRnRvdUh1bHEyemxrdHYxeVNnUXZBRDdDUnRocjdETzV5cmhTMEQ1VUtwQkVPME1XTmMxV2VMYjhwYk5IRks1SlF4aHhSazFZUnV6V1VpWXpiQy1JcVpNd0pGVGV1NFJXZXVXeFg2UUM2MWFySnpCaGp4QTRsMmRrNmQ4Yzc3aV8?oc=5",
+   "published": "2026-12-16T16:00:00+00:00",
+   "signals": [
+    "가격 인상"
+   ],
+   "items": [
+    "비메모리·패키징 > AI 칩"
+   ],
+   "stocks": []
+  },
+  "31": {
+   "count": 1,
+   "tier": "weak",
+   "title": "RAMageddon is reportedly causing a MacBook Air shortage",
+   "alerted": "",
+   "digested": "2026-12-17",
+   "held": false,
+   "reported": false,
+   "source": "Mashable",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pdDJBS0NiM2JGb1NETGZGYnAtcTI5S1FkcUN6ajlzR3FhNGJONmQyYzFJamVWd2U5d0w5ODZsWjFFYlc4Z1lOamFSMmpDNU15T0dteHBuMC1GZTVwZk1nY3BIc05Fbml0bXctaE9GLXlQM2E2QkE?oc=5",
+   "published": "2026-12-16T20:32:28+00:00",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [],
+   "stocks": []
+  },
+  "32": {
+   "count": 2,
+   "tier": "weak",
+   "title": "Not Micron. Not Sandisk. This Artificial Intelligence (AI) Stock Will Surge 120% in 2027 Thanks to a Major Shortage",
+   "alerted": "",
+   "digested": "2026-12-17",
+   "held": false,
+   "reported": false,
+   "source": "The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPZWZYYm1FTHVjMkg4RG1nR1N1MXFSTDlpa0ZJeXRyd2FOdnVxVkUtR1pQM0ZodjNsSk52UnJ4ZmhyU1hoVG14aWt4OFVLdHVlQlF0Tl9fVXRfT2hmZ1VBZ3ZkUzZFSmF3NmRLQmc2YkNoM3VaNzQ4S3RKc1g1SWlKa3JWZlJBVV9RQmZibEhtNXhndFdVN2JJdkNHVnhXeVVTMHMycDNIYVlqWHJ0SkFTYlA4VDdwcTRBZk1IMGFfdDRwQ0w3N1NIVl9vNmd4eHhFS2UzWHRKb1YzYXFOckVwV2FObG9UbzB4X0NYdmlONFI2UFBhZWFXcVpCN2dYMzVhcndjU3NQLUFLdl9FazJkX3JyN1BXZFMt?oc=5",
+   "published": "2026-12-16T20:58:43+00:00",
+   "signals": [
+    "공급 부족",
+    "급증"
+   ],
+   "items": [],
+   "stocks": []
+  },
+  "33": {
+   "count": 1,
+   "tier": "weak",
+   "title": "HBM 경쟁 ‘높이’에서 ‘효율’로… 삼성·SK, 빅테크 비용 절감 요구에 대응 고민",
+   "alerted": "",
+   "digested": "2026-12-17",
+   "held": false,
+   "reported": false,
+   "source": "Chosunbiz",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUmVOSHljWE1JV2paa2NIMUctUmk3MHhmeG5nOXV3aTJKdVBkeDVjZHhGNDk0MnpMd1ZIZ3lGOXk5QkIwZUVkZjkweThpa2xsMmp6Z0JSS2dyMkpnaFRuQWV2dFRUY0pLNmY5LS1BRVJfU1FnYWtMX2ZSWVRTNFNIM0F30gGWAUFVX3lxTFA5MDVJcnNZclJ5bHB0NlZCSW01ZlFUXzF6YjRaUTI0Q1lpN1k1MVA4SFE5X0V0RUNvMmdXd1M2UzAxbnItTEpTUHhTQjgyaHhoQl9LTTgyM2hRSTdfTlgtVHNtU1hES0N6WHpjbWRPVUhBbUVoLTRtS0ZqYlRudlMxZl94SmI3Z2VNWGNQZUhocXZ2TUZxZw?oc=5",
+   "published": "2026-12-16T21:03:08+00:00",
+   "signals": [],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자",
+    "한미반도체"
+   ]
+  },
+  "34": {
+   "count": 1,
+   "tier": "weak",
+   "title": "[뉴욕증시 마감시황] 애플發 메모리 훈풍에 반도체주 날았다…속슬(SOXL) 19% 폭등",
+   "alerted": "",
+   "digested": "2026-12-17",
+   "held": false,
+   "reported": false,
+   "source": "https://www.moneystorm.kr/",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55MTZPX0lMSnFBRnk4TlVDcnBLY3VaTzYydTZKdlA4U3hBLVlSNmk0R25uYlhIbDN3RjdtTWxxSDFCOG1ESTFPS1lSbFBuRjVoaDhFVWRWQnE4NnRJX2lvMDFBRUhnaW9pX2c?oc=5",
+   "published": "2026-12-16T21:40:30+00:00",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "35": {
+   "count": 12,
+   "tier": "instant",
+   "title": "Gaming PC Prices Could Increase 15.7% in 2027 Amid Global Memory Shortage",
+   "alerted": "2026-12-17T03:06:26.188268+00:00",
+   "digested": "",
+   "held": false,
+   "reported": true,
+   "source": "NoobFeed",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMzZuLUhlNW56NWtkX1h0M3hxUkRGM2pBc2gxSU5Yd1NtR0g2TDlKa3htemRobXVrdTZUUXY5dWlLVHF2LWx6SGtyaWotZ0F6elg0N1Q2ZEFlVmZKN2dHeEZ4bmpYQ2dkMnVNWnpBZWptWVdLMHNXNmpiYWZENE1BWQ?oc=5",
+   "published": "2026-12-16T21:54:18+00:00",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "36": {
+   "count": 1,
+   "tier": "digest",
+   "title": "AMD Reportedly Plans Another Radeon GPU Price Increase for Early 2027",
+   "alerted": "",
+   "digested": "2026-12-17",
+   "held": false,
+   "reported": false,
+   "source": "TechPowerUp",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeE85cWxWQXhCUzVqYjlnRVpEcDhxQ0lWTUpWN1JvMDFvdHFaQnF2SllzTGRMMkVFRGFTempiS1N4ZjRLZ05lOEQ1YnZxcFIwQS1WZEd5WHlyWXhvTGVLRUlGNzhjSE5MQVBvbjFwNmxHREM1Z29PTlB5aWpiZE5VN1RaTU5JNFd5ZFFFSkhXeGlhaE84X1F1dWE0ZFk3Q0JRT2hXbnVTZ9IBrAFBVV95cUxPRUxTRkxBVWY5WDZreU1NU3ZsWEN1bDJfQlpwaDNhMHdibVNVSkRtMm9TLUtnSE9DVm9hWkNiRXRMUE1zQ3JtTEs2ZHFXamUzWFBpM01hbkFoSlhQQ1Y0eU9RazFtaDhja2x1cWRram1pR0pvaEpHQ2w5RjZHMllrRUNTRkZLRDg1ZE9jam9SbjlvWWN5WERDSEZRNWRJcUFLWW5zSF85SU5rTzB0?oc=5",
+   "published": "2026-12-16T21:54:37+00:00",
+   "signals": [
+    "가격 인상"
+   ],
+   "items": [
+    "비메모리·패키징 > AI 칩"
+   ],
+   "stocks": []
+  },
+  "37": {
+   "count": 3,
+   "tier": "digest",
+   "title": "DS證 “삼성전자, 메모리 가격 하락 우려 과도⋯내년 역대 최대 이익·주주환원 기대”",
+   "alerted": "",
+   "digested": "2026-12-17",
+   "held": false,
+   "reported": false,
+   "source": "이투데이",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBTOEphVmlfaUpLQXBpLWlSb01BVmtBZDhEVUp0RWZ5b0NOYWhtWVRkQzNqT2ItWFhORk41NXVnSFhraWxSZGtuWXZVS3Buc3pkTlZvVw?oc=5",
+   "published": "2026-12-16T22:33:00+00:00",
+   "signals": [
+    "가격 하락"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "38": {
+   "count": 2,
+   "tier": "weak",
+   "title": "\"반도체 공급과잉 걱정 마라\"…삼성전자 53만원 간다는데",
+   "alerted": "",
+   "digested": "2026-12-17",
+   "held": false,
+   "reported": false,
+   "source": "이데일리",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSnRPOGhGVkFMcTVrR29RM0tCLVNQbm1pUGxJa2JFZnZ0UkFIS0gwXzVvUmhSY1Rtd3VtUFhnVDk5c1hMLUtHUjF5SS1vaU5GZjRmdndmZ01BQ01fYkVyODZkZWh5NUZPeXFiRGk2SHlZd1otRVQya3lhSkZrUHBRTg?oc=5",
+   "published": "2026-12-16T22:54:50+00:00",
+   "signals": [
+    "과잉"
+   ],
+   "items": [],
+   "stocks": []
+  },
+  "39": {
+   "count": 7,
+   "tier": "instant",
+   "title": "KB증권 “2028년 메모리 공급과잉 우려 시기상조…삼성전자·SK하이닉스 최선호주”",
+   "alerted": "2026-12-18T00:28:54.591064+00:00",
+   "digested": "",
+   "held": false,
+   "reported": true,
+   "source": "팝콘뉴스",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfOUVVZmdVVG1fc3FlemtmUERBSkU4WVRzSF8wcXNuY0V0VU5ETFlqekFtWXJraF9hV1pSc0hJbnVFLUZfbkIyVXQzXzE4bk9wZktWT1dON3pTY0IxTWZneWZkZWNMVWNqazNUVWliZ9IBckFVX3lxTE1zTGdvRVM5blR0LVVfSnpKajlIY3k0dUVQRFJIYkRRb3Q5Wl9GOVZXMUNoUmhabUlveGV6dHlNcnhVZmFRM2JaaGszRHlHX0FvUnFjaGwyalYtd19OaFRHZjFUclhlNDBXU1V5NGlyQTNZdw?oc=5",
+   "published": "2026-12-17T22:36:26+00:00",
+   "signals": [
+    "과잉"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "40": {
+   "count": 1,
+   "tier": "weak",
+   "title": "AI 붐이 부른 ‘가격 역전’… 기존 범용 DRAM 가격이 첨단 HBM 추월",
+   "alerted": "",
+   "digested": "2026-12-17",
+   "held": false,
+   "reported": false,
+   "source": "글로벌이코노믹",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNc2duckl6ek9GeU5HVkRONlkzNDd4Nkd0WF9qc2t5VmVtc19LQ2hCMXNpc3JldmZfcWotczhNMXlPRkVhSkVKWEtyYlR4c0pVMVItNzlVbXQ4aTUwYl9LdGZjN3JiOU9yaDBGdkdZYXBEck9BME4wbkVjT1hHZjFaUkZR?oc=5",
+   "published": "2026-12-16T23:34:41+00:00",
+   "signals": [],
+   "items": [
+    "메모리 > HBM",
+    "메모리 > DRAM"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자",
+    "한미반도체"
+   ]
+  },
+  "41": {
+   "count": 3,
+   "tier": "weak",
+   "title": "스마트폰 시장, 메모리값에 꺾인다…2027년 출하량 10억대 밑으로",
+   "alerted": "",
+   "digested": "2026-12-17",
+   "held": false,
+   "reported": false,
+   "source": "데일리안",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPTGtjdWNoVmlMYXNzX3ZQLW14NlVBYXlEWjhLVDE4emRKZUs5QVA0eVN0cFJtLThDN0ZyNUs3bC1TYU9TVUwwaDVZTHJfdm4yN0NJcDZQcG1lSjAydG42Yl9JakUtY2VhOGxnZkJiSlVYcnFEXzhDMlJPazlFQm4ycHpHaVhvTDU1MG1USGtMVnpPZEVsTkV2YlJKY0lxTnNhQ25vTVFaajRweEdtTy1GS3cxdVB3YVMtcDBtR3dlOHlISXA0MTU2X3pKbjhXaU1ZcTc3U3RPREpLa0swSzB3OFRzZXE1VzBqYklQM0ROdWV0c3FCNEdRZ3p3X3RoU0t1VjVr?oc=5",
+   "published": "2026-12-16T23:41:00+00:00",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "42": {
+   "count": 1,
+   "tier": "weak",
+   "title": "삼성전자, 美 테일러 투자 확대…파운드리 팹 총 4개에 첨단패키징까지",
+   "alerted": "",
+   "digested": "2026-12-17",
+   "held": false,
+   "reported": false,
+   "source": "디일렉",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qbHAtZ1hKSzVEenRTclh4Y0Q2QV8zcmJUZm9kV0Zfc2pmelBYeWhhRll6TFRjalU3S011UFRVVGx2X3lqQ3hXNm9TZnVjeUxRaUxQNFFNY0s0U0w4Z2dLWGJhdXJ4Zw?oc=5",
+   "published": "2026-12-16T23:55:01+00:00",
+   "signals": [],
+   "items": [
+    "비메모리·패키징 > 파운드리",
+    "비메모리·패키징 > 첨단 패키징"
+   ],
+   "stocks": [
+    "삼성전자",
+    "DB하이텍"
+   ]
+  },
+  "43": {
+   "count": 1,
+   "tier": "weak",
+   "title": "삼성전자, 글로벌 전략회의 돌입…메모리값 급등·中 추격에 체질 개선 총력",
+   "alerted": "",
+   "digested": "2026-12-17",
+   "held": false,
+   "reported": false,
+   "source": "중앙이코노미뉴스",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE15ZzBFM005bExhTmhXenJRVlg2YzhqcFlFU3E1TnZVVGpmd3FKX0JwUzQ3UFFmR1hHZ3ZoRC1iWWtRb1lhbW95ZThKM0FqRmZ0M1BMdTRIeWVTcTBDVV9DeFNvaENxbkN2QWQ5dHV1MF94QQ?oc=5",
+   "published": "2026-12-17T00:08:32+00:00",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "44": {
+   "count": 1,
+   "tier": "weak",
+   "title": "2027년형 가격 인상 앞두고… CN모터스, 카니발 하이리무진 조건 조정",
+   "alerted": "",
+   "digested": "2026-12-17",
+   "held": false,
+   "reported": false,
+   "source": "이코노미스트",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zRURmdDBtRjdWYThTXy14NjVVSWhfXzl1cmZwTnJZZl9la2FzMzRLSXdYelV5THhzcmE0dlNqT3k5VXI2TklyenplcFY2bUxOX3hiUmhFSTVfa0ZyTXAxRTN3?oc=5",
+   "published": "2026-12-17T00:52:00+00:00",
+   "signals": [
+    "가격 인상"
+   ],
+   "items": [],
+   "stocks": []
+  },
+  "45": {
+   "count": 1,
+   "tier": "weak",
+   "title": "[마켓 인사이트] 다시 뜨는 2차전지…2027년 구조적 턴어라운드 가능할까",
+   "alerted": "",
+   "digested": "2026-12-17",
+   "held": false,
+   "reported": false,
+   "source": "리더스팩트",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oZzJrMFhBMVkwTmFLSkVsMTJTdm9HZGtYVW1FOFU4NVRiX284OEREUWVnbkRvU3NhaVpmMHJic0RhWU5MaFJUMUd6LTgyV29TSGE4U2JWTEZiclFxUE9lY0FKRjg3MjFIS2NmcElVTlU?oc=5",
+   "published": "2026-12-17T01:00:00+00:00",
+   "signals": [],
+   "items": [
+    "2차전지 > 배터리"
+   ],
+   "stocks": []
+  },
+  "46": {
+   "count": 1,
+   "tier": "weak",
+   "title": "AMD 라데온 그래픽 카드 가격 추가 인상 계획?",
+   "alerted": "",
+   "digested": "2026-12-17",
+   "held": false,
+   "reported": false,
+   "source": "보드나라",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBRWVNwT2QyOGg4cnlhdndrdDNIcXdyY2xTQTRkUGs1bkJDUWgwTS13MVdvQXJXZG9HSHJla2F2R3dwUEZDTUhqZjJGQkJZZ2FHcjhrc0RXOF9zQmhyYVlGN0VNOA?oc=5",
+   "published": "2026-12-17T01:06:05+00:00",
+   "signals": [
+    "가격 인상"
+   ],
+   "items": [],
+   "stocks": []
+  },
+  "47": {
+   "count": 1,
+   "tier": "weak",
+   "title": "Smartphone prices may stay high even after shortages end",
+   "alerted": "",
+   "digested": "2026-12-17",
+   "held": false,
+   "reported": false,
+   "source": "Technobaboy",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa2RsVVQ2Qlc1UDRBSHJSWlhBUWc0ejY5NnlqaWdYSTVHS1F5QTFQVkkybzJTXzVtVF80Qnk0alNPNE5pNGNTT19KczBDR08za2c3QXp0WUpKQlZlQi1id0RzUjFUc296VGdadEYtblFsSWpmUXFNcjh2bGJqS3VSc2NCN3N3VzVvdXRXVVhkLXcwQ1ltTnMzc1RXWFI?oc=5",
+   "published": "2026-12-17T02:39:32+00:00",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [],
+   "stocks": []
+  },
+  "48": {
+   "count": 1,
+   "tier": "weak",
+   "title": "\"마이크론 파업 예고…삼성·SK, 메모리 공급 주도권 커진다\"-KB",
+   "alerted": "",
+   "digested": "2026-12-18",
+   "held": false,
+   "reported": false,
+   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FY3FZb25hSnMyS0xHV0R4dF9VN2EzaWxQMVVpWktFSVZZd2FEbW5WcUNLRzFsdk1aZ25pRktMWTdnT0ZZWU51R1JKN3M3RFRhRFBZYXBWNVAxSGF2OXU2cXo5dTBSczBH?oc=5",
+   "published": "2026-12-16T09:26:32+00:00",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "49": {
+   "count": 1,
+   "tier": "weak",
+   "title": "애플, 비전 프로 판매와 생산 축소",
+   "alerted": "",
+   "digested": "2026-12-18",
+   "held": false,
+   "reported": false,
+   "source": "머니터링",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5PdHZ2UVZDbmhuaDg4eTk2SXZZaUg3MEFkNWZxemc3d2tQdDFNVVJkZG1aZ05lV3c2aFhTSlg3ODUtMXduQUxFaHlGU1dvQQ?oc=5",
+   "published": "2026-12-16T19:37:40+00:00",
+   "signals": [
+    "감산"
+   ],
+   "items": [],
+   "stocks": []
+  },
+  "50": {
+   "count": 1,
+   "tier": "weak",
+   "title": "50 million smartphones could use recycled memory in 2027 as brands struggle with the AI-driven chip shortage",
+   "alerted": "",
+   "digested": "2026-12-18",
+   "held": false,
+   "reported": false,
+   "source": "HT Tech",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVER2VHV3eVdfYTdEekhxVlZQbGpjQ0hWSDZGUm1nandEMjYwTzdMZUJKTnNrY3hlajl6TjhjS2pSeE4waWJuN1liekxzX3FMYlItUzVMMW9XcVpGYVNxLUJzMU9KcC0tbVFwV2MwQmdjWXRiUVlBa01oRG1OUXhUZ3hkcHdZblN0NU43N25QTnVhSXVvVmlWSFlyWG9zanM2TlFqX25QbEtKR19NdDlwdHh4OEFBX1doSC1BNlByQklkZ2RzeXB3SkJ5TWUzakFrRzA1MTQ0RzFCamIwLXFOOFFseWRnQzJDdE9aeXZiVTRCbFh1aGV6Q2x4Q2lwWVU?oc=5",
+   "published": "2026-12-16T12:34:49+00:00",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [],
+   "stocks": []
+  },
+  "51": {
+   "count": 1,
+   "tier": "instant",
+   "title": "Micron Faces Memory Shortages as AI Demand Drives 2027 Growth",
+   "alerted": "2026-12-17T09:45:25.145910+00:00",
+   "digested": "",
+   "held": false,
+   "reported": true,
+   "source": "cwibc.co.id",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4za2FkQ2RpS3dwT0o1UGpuM05COUZEVzhtRnk2WThwS1d2dkhMQzdnNExoLXFXY3NKUkRaTTZvYUlINVdDN1lodDVJRFR0UHdCS1M1ZkFlang4YzV3QTZ4MGdMWGZUNGltT1pLSg?oc=5",
+   "published": "2026-12-16T14:33:58+00:00",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "52": {
+   "count": 1,
+   "tier": "weak",
+   "title": "TSMC develops AI chip packaging tech to counter Intel",
+   "alerted": "",
+   "digested": "2026-12-18",
+   "held": false,
+   "reported": false,
+   "source": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWlVvR0FFVFVwVzByS21UWDFVZWNhd1FPVXQzNTZjNS1SblpyeldQZUZqQkt3LVBhdVN2aTZDZm1xelp3NjQteDBwTThqcWpiX0NQdDhHM2xBUlVwUTVWRGVieEEzTXFGb3BjVVhwVXpvX0pEemVxM1NWc29Fa1lrQzdLYmtrYXlrNnREQTgyajZBY3pUcUhvTWhRa0g1OVhTTS1UZDJLLURXa3VsQ0ZsRg?oc=5",
+   "published": "2026-12-16T21:07:12+00:00",
+   "signals": [],
+   "items": [
+    "비메모리·패키징 > AI 칩"
+   ],
+   "stocks": []
+  },
+  "53": {
+   "count": 1,
+   "tier": "weak",
+   "title": "\"차세대 양극재부터 반도체까지\"…에코프로, 5대 중점기술 사업화 속도",
+   "alerted": "",
+   "digested": "2026-12-18",
+   "held": false,
+   "reported": false,
+   "source": "이데일리",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR0VEY2kxcWNVMEZUTWN2S19qTWE0SnlZVER0UllMNzVGQ0NMbUZBX3MxRFVrUTk1TFJ2UlJITm1iN1V0d1ROUVNicUx2d1JfV0w4N0MzTHRJLW5ER1A3UmlCU0JXUlp5ekVzaGotWktfWnhxU05PNnRmX2s1ZHA5Rw?oc=5",
+   "published": "2026-12-17T00:40:51+00:00",
+   "signals": [],
+   "items": [
+    "2차전지 > 양극재"
+   ],
+   "stocks": [
+    "에코프로비엠",
+    "엘앤에프",
+    "포스코퓨처엠"
+   ]
+  },
+  "54": {
+   "count": 1,
+   "tier": "digest",
+   "title": "DDR5까지 현물가 하락…내년 고정거래가격 하락 전망",
+   "alerted": "",
+   "digested": "2026-12-18",
+   "held": false,
+   "reported": false,
+   "source": "디일렉",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95a3YzeWExQ0tQcW5DMXMtR1IxRnRwNEdoSGZraXJPaFFvTTB6UldGSXJfcjdGc09PdHJVS2xjR0hCUXB2LWxtNHU5c3J3QjdVeWFTLXBrYUIwZWVMbnhDLW1aVVBUQQ?oc=5",
+   "published": "2026-12-17T03:43:02+00:00",
+   "signals": [
+    "가격 하락"
+   ],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "55": {
+   "count": 1,
+   "tier": "instant",
+   "title": "삼성전기 6.8조·LG이노텍 3조…AI 반도체 기판 '공급난'에 증설 본격화",
+   "alerted": "2026-12-17T09:45:25.145910+00:00",
+   "digested": "",
+   "held": false,
+   "reported": true,
+   "source": "뉴시스",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wSEpoQ05uaUo5S3Zxak1hdS12MjJrLTNybGtKLXh2RzBsaDJPWlJmZDNKck9pTnE5OG9XdVhtdkM1am82dFJKV3NVZWloTExQY2RrZTZad0lRSG9xYWJvbdIBeEFVX3lxTE9XUDZPVk9SVTNTcGNuSlY3dEpvRXFFRVJYY0tfY0J1ZU12WU0wZmczQ1NHU0NQVUF1NjY3MHhFQUFCRkJLWnFJdmpKSGhpdEV5NWtJeWpLbUpDWnR6aVhlYlUwbkNvMXlXdGlrMVVDNzVDZ3pKekZ6MA?oc=5",
+   "published": "2026-12-17T04:59:18+00:00",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "비메모리·패키징 > AI 칩"
+   ],
+   "stocks": []
+  },
+  "56": {
+   "count": 4,
+   "tier": "instant",
+   "title": "Micron Stock Slides 7% Despite Record Earnings as CEO Warns Memory Shortage to Last Until 2028",
+   "alerted": "2026-12-18T05:52:55.693068+00:00",
+   "digested": "",
+   "held": false,
+   "reported": true,
+   "source": "KuCoin",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRGh2cU85cHJPd2dZeEh6US12ZE5TRlZkTVppYTJMM3dlZnBaTUtVRVJyOUNmX1hnRm0zYzRQSDZobFdyWjQyNjQ2Y2I3ZkhJb3R3RVpjSHZMbmUyQ3ZvRFpDckhTZjhXUldXWlNZTGRmNXVKSHUyX1lhRFVlTmhlNC1RVXIxMXYxeE9iYTdMUkJ1eEM0THdRcnVqaDFULUphVGwtMm5VZDVIWFZkbFpwa2lEa3p5SnRoVmhUT05rZzNKTm1QR3c?oc=5",
+   "published": "2026-12-18T05:39:28+00:00",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "57": {
+   "count": 1,
+   "tier": "digest",
+   "title": "Memory Price Surge Pushes Global Smartphone Shipments Below 1 Billion Next Year",
+   "alerted": "",
+   "digested": "2026-12-18",
+   "held": false,
+   "reported": false,
+   "source": "조선일보",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQa0JBVUV0OWxaY1VGUGhOcF9nSGNpOTdQYVo2MFVHRFM2VGxfWTczMERidnhGUGdMWTRFNG5SWC1LYjRmTGNqRnVkQTMzRklGU18xeXI2SzNmekFKQk8tQnpPbXBVN2hINEc1VVhBZVVyWjlIVzRrM1hBa3dtcW1iaU1HRzMzOEFS?oc=5",
+   "published": "2026-12-17T05:23:25+00:00",
+   "signals": [
+    "급증"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "58": {
+   "count": 1,
+   "tier": "weak",
+   "title": "엔비디아 이어 아마존도 수십억달러 베팅…HBM 이어 레이저칩 확보전",
+   "alerted": "",
+   "digested": "2026-12-18",
+   "held": false,
+   "reported": false,
+   "source": "뉴스1",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oZ3owNGtJaW1KRlc3ZWdUUzAyRFBSaGhPTW1jWnRpOHV2eURfdnlVZ0lxRmREWVRGSGtjd2FTSHdHU1l2Sm5jSEt5RzBCVkc4QkRQeEg0MlB2c3VtbTZEUkVaOXo?oc=5",
+   "published": "2026-12-17T06:16:28+00:00",
+   "signals": [],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자",
+    "한미반도체"
+   ]
+  },
+  "59": {
+   "count": 1,
+   "tier": "weak",
+   "title": "삼성전자만 달리 보는 '2028년 범용 D램 가격', 황상준 '예측 오류' 땐 수익성 방어 비상 걸린다",
+   "alerted": "",
+   "digested": "2026-12-18",
+   "held": false,
+   "reported": false,
+   "source": "비즈니스포스트",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wTHhTV09DQURDTGpuWFJmaFpHc2JaZDY2UzQ0Qk55ZWJjTmJ3MjFJNndMdXE1THN4cUt5UTJHTDkxR1NLRzJMYUE4bkxZWjlTbTJlSTQtQ1hrRVBJV21qdV94SDNwbHdoc25Ea3F2YTZBYm8?oc=5",
+   "published": "2026-12-17T06:27:24+00:00",
+   "signals": [],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "60": {
+   "count": 1,
+   "tier": "weak",
+   "title": "‘캐즘 터널’ 끝 보이는 동박 3사…ESS 타고 가공비 인상, 회복 속도는 제각각[비즈360]",
+   "alerted": "",
+   "digested": "2026-12-18",
+   "held": false,
+   "reported": false,
+   "source": "헤럴드경제",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzRkNaQXE5QzZCeVNlTVVvNk1pbEo2aDdNZkxnNm9jOG1WU1JPbVpvOVNCRWhpWVJDaWNOc3Y3NW85ZDVfUjBqXzdUMEdmNktpbS0xYmxn?oc=5",
+   "published": "2026-12-17T06:30:00+00:00",
+   "signals": [],
+   "items": [
+    "2차전지 > 배터리",
+    "2차전지 > 동박"
+   ],
+   "stocks": [
+    "롯데에너지머티리얼즈",
+    "솔루스첨단소재",
+    "SKC"
+   ]
+  },
+  "61": {
+   "count": 1,
+   "tier": "weak",
+   "title": "포스코홀딩스, 차기 회장 선임 돌입···철강·이차전지 투자전략 연속성 주목",
+   "alerted": "",
+   "digested": "2026-12-18",
+   "held": false,
+   "reported": false,
+   "source": "폴리뉴스 Polinews",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pWGhUQTBrNFFuUEI5d0xSLTAwYW9yV3QzUmRhaWE3R2hwamdMTG01N2RDblowSFYzaUF0R2gyVmpqdTZ2SVhjd1dTdGRkbWRuVHVibUplbFp4a3pQVVE4aDRBWk9kM1pna3BfLTVn?oc=5",
+   "published": "2026-12-17T07:45:14+00:00",
+   "signals": [],
+   "items": [
+    "2차전지 > 배터리"
+   ],
+   "stocks": []
+  },
+  "62": {
+   "count": 2,
+   "tier": "instant",
+   "title": "18주 대기·내년 물량 완판…AI가 집어삼킨 글로벌 메모리 [韓 ‘반도체 인재’ 쟁탈전]",
+   "alerted": "2026-12-17T09:45:25.145910+00:00",
+   "digested": "",
+   "held": false,
+   "reported": true,
+   "source": "이투데이",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5YTWVxVE9EVUtsTlRkTm9XU1lVbFdDcERkVEVBX3d2YnBnNGxvSWg5U1NidzF1NTBIdDZET3VqblVVWTI3V1VqVXhWUUZqUUdQeFRTZA?oc=5",
+   "published": "2026-12-17T08:00:00+00:00",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "63": {
+   "count": 1,
+   "tier": "instant",
+   "title": "레딧에서 DDR5 및 DDR4 메모리 키트의 공급 부족과 급격한 가격 상승에 대한 논의가 진행 중입니다.",
+   "alerted": "2026-12-17T09:45:25.145910+00:00",
+   "digested": "",
+   "held": false,
+   "reported": true,
+   "source": "GameGPU",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQm5YMDZ1Tk1VZ2d5UjR4R0dfS1FWcWcwV2VYcktUbWhVTmR5RFc1dGl2c2hoQ3RkcWVRd0RQaHF0UUJQblVJUkFRMC1NQUliU2oxR25vWnFNQVpSZmRGd3BnYkpvZTA3OERoWDZYV095YlpURUd0R2ZuTDdmWE5oSWp1QkRCV2tWbXpROHRaTVhJOTR2aHlXZFFwR2ZIME5nWEF2ZU1jOFNjS3c?oc=5",
+   "published": "2026-12-17T08:31:55+00:00",
+   "signals": [
+    "공급 부족",
+    "가격 인상"
+   ],
+   "items": [
+    "메모리 > DRAM",
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "64": {
+   "count": 1,
+   "tier": "instant",
+   "title": "Reddit is discussing the shortage and sharp price increase of DDR5 and DDR4 kits.",
+   "alerted": "2026-12-17T09:45:25.145910+00:00",
+   "digested": "",
+   "held": false,
+   "reported": true,
+   "source": "GameGPU",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaFVrb25lWGNGWUlXUnJCREY0OHBIS0FCXzgwRzRLVE1sY3RfTHlSSVpRbG5DWndBWUt3QjM4eUpDY1ZNSEw5TEszVDBFdXpQMklQY3Y3eVNzamhtS2xNV0pMUklqMzdCTzhaOFp4ajdqZzVrOXpQNFZEZVQxRlhSZFBBb3VCOWJmMW9mZE9MNDktMGhHbnlhYUJQRXllOXJ3WUMxVU5Gbmplb2M?oc=5",
+   "published": "2026-12-17T08:31:55+00:00",
+   "signals": [
+    "공급 부족",
+    "가격 인상"
+   ],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "65": {
+   "count": 1,
+   "tier": "weak",
+   "title": "Amazon India lists DDR5 RAM for $2100",
+   "alerted": "",
+   "digested": "2026-12-18",
+   "held": false,
+   "reported": false,
+   "source": "GameGPU",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa05vazg4MjlGOU9UWVFneVRMUHZfTTFGS0xrQmM1bVNpR2h3Vm13cHNNaUxuZ3hiU3dLVWNzcUp0ZFBjVDhtMXNxakVMZlk5bzZDNTZibjJ3Q1RReUNaemV5OWMwMmc2WjRNeHczSFh1QWJuXzQxS2hOQ0ZUSldkQmpTZDZ6Mnl1VUEyY25wMl8zNkRwSnkyNmhIYw?oc=5",
+   "published": "2026-12-17T08:53:59+00:00",
+   "signals": [],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "66": {
+   "count": 1,
+   "tier": "weak",
+   "title": "AMD Radeon and GDDR6: what the reported price rise means",
+   "alerted": "",
+   "digested": "2026-12-18",
+   "held": false,
+   "reported": false,
+   "source": "KarloBag.eu",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZnYwTm5NX0xRc3l1U2ozTl9NUUVoNU5RVUpWWjRmcHhleGdDYWRBcUxsYUF2dzJ5SUdJY2IweG5lOGZHeEtPa0xqVVlTaHYyZmZKS0ttSE9adVBxbU5ZT20yaTEyUHVKV3ZoMU82eE9qM0RMZ2Rqc1AxU1VHMlhnSFR6LU9Bb3h6YkFKU2VtYzFsQXU5dFRLU2RCQTh5RllvU2d0OXl5Q3h3MWpmM19zV20xT05pT0lyRzJTT1VR?oc=5",
+   "published": "2026-12-17T08:56:54+00:00",
+   "signals": [],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "67": {
+   "count": 1,
+   "tier": "weak",
+   "title": "메모리 칩 가격은 2028년부터 반전될 수 있다.",
+   "alerted": "",
+   "digested": "2026-12-18",
+   "held": false,
+   "reported": false,
+   "source": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yTmlGSnRtc0NRTWdETHdhMkNlUUJtUFBwZzRFcVlFbGNjNjB1U2tqM2xrX0x3WXNzVzVDMXY5enM2Zk1VQm5EdnQzY1huZ1JCMWY4UFgyUm1MamFLUWFkZlIwMF9CX1pFMVdnMDhhWXd4RUdRM0E?oc=5",
+   "published": "2026-12-17T08:57:19+00:00",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "68": {
+   "count": 1,
+   "tier": "digest",
+   "title": "Intel CPU Prices to Surge Again: Third Hike Planned for 2026",
+   "alerted": "",
+   "digested": "2026-12-18",
+   "held": false,
+   "reported": false,
+   "source": "TechJuice",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYms0RXJzWE4wb2xZQ0pkWWZsZFhrM19DdzZMUVM1dVdRQXBJNU5fM1FIMVBzaWgzVFV0THJfSnBodU0wVDRNbUFpbHF5VWNSUi04cWhDU1JHdGNVbTAtQk83eTRneUcyek1hQkFtY1I4bzNhOFBtemlidlc0UUNsVTl4VkdtN09SdDBJYjFR?oc=5",
+   "published": "2026-12-17T04:34:07+00:00",
+   "signals": [
+    "급증"
+   ],
+   "items": [
+    "비메모리·패키징 > CPU"
+   ],
+   "stocks": []
+  },
+  "69": {
+   "count": 1,
+   "tier": "weak",
+   "title": "UMC, 추가 증설 투자와 함께 첨단 패키징까지 진출…실리콘박스와 FOPLP 상용화 협력",
+   "alerted": "",
+   "digested": "2026-12-18",
+   "held": false,
+   "reported": false,
+   "source": "KIPOST",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qeS04WFIzOEZwY1pqcFByRWVBQjZReTNMWmI2anZuSDNKMTZPeWN5R1VSdjJwa0dDaDl3NW9BYlByMjdkRzhQa2JxZ1packpJVUJsZ2xZZDQycDEyaV9rV3ZobmdGUm1U?oc=5",
+   "published": "2026-12-17T06:25:00+00:00",
+   "signals": [],
+   "items": [
+    "비메모리·패키징 > 첨단 패키징"
+   ],
+   "stocks": []
+  },
+  "70": {
+   "count": 1,
+   "tier": "weak",
+   "title": "Profits up at Currys despite games console shortage",
+   "alerted": "",
+   "digested": "2026-12-18",
+   "held": false,
+   "reported": false,
+   "source": "Retail Week",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS2Z3cDV2THBZQ2I0eDBmeVBEUnNMUWUtRTRjNUk3MGF2YlZUQVJZV1RXWkFsdFdIcEtRbkxkUHo3TVp6NF94d2lTTUVaTElSMHU5UW0tRlYxZmlHcnd3SDM0THhPa3gxV195OWtwaWNTN0gybmRQYTRzUWZ3dHExOHVVcmJxVHVweWpkU014UHRvRkNJUkpEazN0dw?oc=5",
+   "published": "2026-12-17T08:03:38+00:00",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [],
+   "stocks": []
+  },
+  "71": {
+   "count": 1,
+   "tier": "instant",
+   "title": "AI 메모리 공급 병목 심화…D램 리드타임 18주에 HBM 완판",
+   "alerted": "2026-12-17T16:29:41.469117+00:00",
+   "digested": "",
+   "held": false,
+   "reported": true,
+   "source": "제민일보",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlRHpNSHJnOTcwS2Vfdm5OY2xic2VmbHVQT0NIVkJCVHVQVW9fNHVzYzFObkNGei14UTVmSmEwSUdnaFl0OTVESGtoZGJsM2NSeWcxeXZjb3hsOVdVWmsxd1VsS2Y2U1k?oc=5",
+   "published": "2026-12-17T10:23:34+00:00",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM",
+    "메모리 > DRAM",
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자",
+    "한미반도체"
+   ]
+  },
+  "72": {
+   "count": 1,
+   "tier": "instant",
+   "title": "MLCC 극심한 공급난…日 무라타, 추가 투자 가능성도 거론",
+   "alerted": "2026-12-17T16:29:41.469117+00:00",
+   "digested": "",
+   "held": false,
+   "reported": true,
+   "source": "지디넷코리아",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RNW1UUVhrNEhqTnpaWkNMNWxNTjlIX2U2YXU5RHZMOFVPSm42a1pja2NySlBBaDZTUzdrSVB5ZjRkZGlkVDlOSXJzR2ZNNTJYb29jSlVn?oc=5",
+   "published": "2026-12-17T10:43:01+00:00",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "부품·파츠 > MLCC"
+   ],
+   "stocks": [
+    "삼성전기",
+    "삼화콘덴서"
+   ]
+  },
+  "73": {
+   "count": 1,
+   "tier": "instant",
+   "title": "How Escalating PCB Supply Chain Shortages Threaten Global Electronics Through 2028",
+   "alerted": "2026-12-17T16:29:41.469117+00:00",
+   "digested": "",
+   "held": false,
+   "reported": true,
+   "source": "Bisinfotech",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbVJueVBhZkQxNDVja2hQZ3htN0NoRWQ5Z2QybC1vTkFPOTduemI5bml5d2h3NzZHTlp0cU94cTc4cTlLcUZWVF9KQ1A1MjdPLUxIUFgybF9TUTZxWlBJcXBSLWtlRGlhM2lzeTktZnBWa2VWV0tjclFaS09Sbk5YSmhqMUpRYjh6b0tJNmJQOXlFTk5PMjRYREoxbDZadnV2eHN3dnpRTjFjdUp6eTN5UQ?oc=5",
+   "published": "2026-12-17T10:49:36+00:00",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "기판 > PCB"
+   ],
+   "stocks": [
+    "이수페타시스",
+    "대덕전자"
+   ]
+  },
+  "74": {
+   "count": 1,
+   "tier": "weak",
+   "title": "UK's Currys shares tumble as gaming console shortage slows sales growth",
+   "alerted": "",
+   "digested": "2026-12-18",
+   "held": false,
+   "reported": false,
+   "source": "Global Banking & Finance Review",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdGtlU2F1WVRNVjVYY2QyamhvRjFCd3M4aHJvUmRPd1o0aUV3c2lHZzY5S0tQOFNiaGZCUHJxSlpSYm1rejk4VHJTUkJBcEc1TE5jcWcwaExRT01xNjVpenRtZk5jRGhzT0FlZEFiV182NzhXUzAyRzFKNVdYbklCMWxvazFHbHpnMnc4eXViUEhDWWs2UWg1X3JoazREaVNZTXBz?oc=5",
+   "published": "2026-12-17T10:56:57+00:00",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [],
+   "stocks": []
+  },
+  "75": {
+   "count": 1,
+   "tier": "weak",
+   "title": "Memory Drives Chip Equipment Growth but Is “Still Not Hitting the Historical High,” per SemiAnalysis. So Where’s the Glut?",
+   "alerted": "",
+   "digested": "2026-12-18",
+   "held": false,
+   "reported": false,
+   "source": "TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRWZrUFh4NzFYQ29iSUxFZzJoNnNJSm4ybC1HNkZnZUVjSklsU0s2b2Fodkg5YTY2dlNiM2hQd2VZVktHd2J5VThpaHJPN2RjaS13bUc0aEY1Zi1RWlNlX3hyQlRTLWk4dVE3VHVkc0hLaXRUNlJvaVJORXdxWTJ5bk1iVWt2dDVILVhlWFU3dWF6UVd5U0dvZDVjTjlhSVczVldXRENaVXR6S195ZFk5aG16ZHdYWUEtMk54a0lta1Y0OEFsWDJKclE5azhnazl0S0JCTk9LX1VVRXJMR3c?oc=5",
+   "published": "2026-12-17T11:55:02+00:00",
+   "signals": [
+    "과잉"
+   ],
+   "items": [],
+   "stocks": []
+  },
+  "76": {
+   "count": 1,
+   "tier": "digest",
+   "title": "Finished 32GB DDR5 RDIMM spot prices fall roughly 38% — signaling possible downstream relief while contract pricing remains stubbornly high",
+   "alerted": "",
+   "digested": "2026-12-18",
+   "held": false,
+   "reported": false,
+   "source": "Tom's Hardware",
+   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQUVo4MXRQYkZPR1YzT0ljZFZTckEyaG5jTk80dGRwQWRJTllJblFubUhLYTJSRFdFRDVnaW9ORWZNNUpfRkRYQzdTWTdRY0hNV21mSVcxb3BpeDlhMG1rZ1VJb2VYTkNQa2ZKc3FBUkNBMDdMOGMxWDlqRWRMY1hJZGt0S3B3T0QzanZWNnBZMWZ6TmExOWRuTFVMUlJTbm1rTE9RemVaWm5DVUtIWFVRWmdKRklWUC15TDlvWVJYMGNOZE84cFp0ZGM2WkRuSXdHQ1U3WFJGdVh0MC1hSVV4VkVEYk5MRFhQMTg3Nm41Y0Fab1hFbU1QWE8tOU9sY3MtQ1ViYS1QUkdyV3hzOVZ5dm9jcWctUWNJRUJoOA?oc=5",
+   "published": "2026-12-17T12:15:00+00:00",
+   "signals": [
+    "가격 하락"
+   ],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "77": {
+   "count": 2,
+   "tier": "weak",
+   "title": "Console shortages and weaker laptop demand hit Currys sales",
+   "alerted": "",
+   "digested": "2026-12-18",
+   "held": false,
+   "reported": false,
+   "source": "The Times",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTUZzNHlVbE9QaThnVjNxX1liSmZzSHhRbm1JVTJyZkxQR0JMRzNGOVh0STVNVS1kZFJJZTBPX0hJQkZER2lJdDVHdnpKVHl2bVoycl9KSTBpajJWTk5aVTZwNEkyamxHM1R6aE5pTVB2M1c2UWZRRFpJcElyTjNscXJIb3BZNldUVlM3QU0zdTRhSVhraDRqaEVGcWxsdm9CM3N0RmFTeElwVU9ENnlwcGxQb2hZNUxWWUdsSjgxdnI?oc=5",
+   "published": "2026-12-17T13:10:41+00:00",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [],
+   "stocks": []
+  },
+  "78": {
+   "count": 3,
+   "tier": "instant",
+   "title": "마이크론, 내년 HBM 물량 완판·가격 인상 예고...메모리 슈퍼사이클 이어지나",
+   "alerted": "2026-12-18T00:28:54.591064+00:00",
+   "digested": "",
+   "held": false,
+   "reported": true,
+   "source": "중앙이코노미뉴스",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1fOTdoZjVMRjdETjhTUXpHREVjeEFXOFhzdi1jTjBmZjNNNnhMUXhLdzI3M2ZNVG83Q1RoeklXZHd2bE01bG1wLTlmWU42R3l0UW5VaGF5VzlqQkRWQ0c5OXlGWHloLXRsSWdsbVk5d2kwQQ?oc=5",
+   "published": "2026-12-17T23:54:06+00:00",
+   "signals": [
+    "품절",
+    "가격 인상"
+   ],
+   "items": [
+    "메모리 > HBM",
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자",
+    "한미반도체"
+   ]
+  },
+  "79": {
+   "count": 1,
+   "tier": "weak",
+   "title": "China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix",
+   "alerted": "",
+   "digested": "2026-12-18",
+   "held": false,
+   "reported": false,
+   "source": "The Information",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3M1VFNUbnhzcmllV2NobHRseTkzTVExaGQzQm9XeXRIWU40dXREdmdQZ0pMR2dWNTlnY0wwUlQ1eE1hNXhWenhXZUZ0b2JDc25VX0dNQjJ6NzdPNU9YczZiMTc3QnRsQ1BjZ3RzVXdqQmdicWE0bWdJVWd6VTVIVWQtTXJ6RmdmYU04RUpyS2NQVWpSRkNZbUtjcDJ1T24yU0NtbjZR?oc=5",
+   "published": "2026-12-17T13:27:00+00:00",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "80": {
+   "count": 1,
+   "tier": "digest",
+   "title": "Acer's Jason Chen: PC End Demand Sees Rare Double-Digit Decline; Memory Price Hikes Push Up System Prices That \"Won't Go Back\"",
+   "alerted": "",
+   "digested": "2026-12-18",
+   "held": false,
+   "reported": false,
+   "source": "BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03VHF5bEllcEJMaTROazdaT20tR1NPbllzdjJzSEdDUkwwZUZSZTZKTFhadTZCY0VkU3JwMnNrYUVaTUl5OE8zUjN4S1dTTVRHRW12N2lNUUlZZ3IwTThTbFhpZlFwYnQ3enc0REJkU1hFcWVybHc?oc=5",
+   "published": "2026-12-16T21:59:28+00:00",
+   "signals": [
+    "가격 인상"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "81": {
+   "count": 1,
+   "tier": "weak",
+   "title": "New NVIDIA Telemetry Reducer Utility Aims To Curb Excessive SSD Writes Without Uninstalling NVIDIA App Or Reinstalling GPU Drivers",
+   "alerted": "",
+   "digested": "2026-12-18",
+   "held": false,
+   "reported": false,
+   "source": "Wccftech",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNUEwRHRBTmYwZk94NVF5TWFReHI5QUxNcUhjRWUyNllKUzEwZE9fZTZ2aTlqS1ZZSGJYYmJGaXZaRC1BOU5KRFM1MkpNNHk0NmlEb0RsXzdhM3lmWDljN1MtUTh1SXVDcnN3Qi1XSmRpdmZtSXJkY2NWakJfQ1FZaTRDNkRBVzZyVkFLcHoxb1JZcjV2YXlnYUpXY3BmSG1aZ1NYV3hQRUVWUlVhbHBvTzZ1QXFKQUlUS0VjZ0lMRFhIWVdkVWZob0tVdkJ0eHpJUjVScVREd1ljMHdXVU1GcUlMMV85OGvSAewBQVVfeXFMTmMyQ2NXd3JXNzRzQUtxamRER0pNUFJYNGdtaFdEN1ZZa1JRTC1xTkFiTUU2SlpmT1M4SUlYZExnbGd3UEEwNGdMSm9McUMzNXJzQUNMMmxaY0hLU0hPN1doQjNmUW1Nb0NaX09FRkpkdjhTWmV6RXlWRnduM1VMUTFJS1N1QjlkU0FfVUtUWnpMSFl3WWE5NGJ1RzU2ZXVkVFZCRS1pWHdrdWtlaFZSUU9yTEdNUWVuS3UtSTIwMzNrQlZXT05QUHhfWjJ4UFpqbTFONk1kem1tZjN3ODVSN29Hd1JSb2Raa1dEWHo?oc=5",
+   "published": "2026-12-17T13:48:06+00:00",
+   "signals": [],
+   "items": [
+    "비메모리·패키징 > AI 칩"
+   ],
+   "stocks": []
+  },
+  "82": {
+   "count": 1,
+   "tier": "digest",
+   "title": "VM memory tiering stretches DRAM amid cost spikes, variable AI needs",
+   "alerted": "",
+   "digested": "2026-12-18",
+   "held": false,
+   "reported": false,
+   "source": "TechTarget",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeTdTSHNpbkc3eFFOOGV6d0NrdVVVdm5wWHAyWHZsUlV2bXVpZnZvT05velhTRVVGODlrLTFlNkhSdXJ5bHo4c3lKQWlfWnVFSzBwcWNuZGc0M0JYZHFDZ2JaX19IR2dCdGhMU1ZHYzQ4WW1IZlFxYThLZHFCWXM3R2NYbTRwRnRkVVB3NWFDVzNxbVNiMXRaUlZJbWJJdDlwZjBwWVJTNnNJSW8?oc=5",
+   "published": "2026-12-17T19:06:19+00:00",
+   "signals": [
+    "급증"
+   ],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "83": {
+   "count": 1,
+   "tier": "weak",
+   "title": "곤두박질 리튬값… 양극재 수익성 회복 발목",
+   "alerted": "",
+   "digested": "2026-12-18",
+   "held": false,
+   "reported": false,
+   "source": "대한경제",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBZNDgtTjZYbWpFNG02ZzVHN3ZoWFhod3Ffdll1S056VHhYU09TdkJ3TVpsdEQ0OENtZDFpWE9rZE9zaWlBV3FxWldJYlRiVkZiMzB4OTlqemRjTEkwSWppZEtLOWFDaE9sMWxtZXdub2Y2OHM?oc=5",
+   "published": "2026-12-17T20:20:20+00:00",
+   "signals": [],
+   "items": [
+    "2차전지 > 양극재"
+   ],
+   "stocks": [
+    "에코프로비엠",
+    "엘앤에프",
+    "포스코퓨처엠"
+   ]
+  },
+  "84": {
+   "count": 1,
+   "tier": "weak",
+   "title": "中 희귀금속 통제 후폭풍…고려아연은 '화색', 광통신·로봇은 '비상'",
+   "alerted": "",
+   "digested": "2026-12-18",
+   "held": false,
+   "reported": false,
+   "source": "인사이트코리아",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBNV3dzcXYyNGpnM1VrSm1fNnc1UlVfeUdRQXZnRDNoZGxqeXc3dHpFa1UwVmZaNnhBVjZqSndWaW5nenpBaWVSam95Mk1WVHJrTF9ieTg0b2tfTVJRRzVzVjJwT2kyc00zYVpleXEtTnU3UkHSAXdBVV95cUxNM09sWXU0OTNydGtLMW9CWV9SZkxPZTctSWJBTEc3UzZnU0Z0czZnTWkycVZ4TGUzN0N3dmpqUWFLWE0wRWc2OEhSSTFRRmhrSWhWdlNNNE9nUnV5dC1vMkQ5VDAyRXhFay02ZjRuVGw3UngyRDNPVQ?oc=5",
+   "published": "2026-12-17T04:38:13+00:00",
+   "signals": [],
+   "items": [
+    "통신장비 > 광통신"
+   ],
+   "stocks": []
+  },
+  "85": {
+   "count": 9,
+   "tier": "instant",
+   "title": "KB證 \"2028년 메모리 공급과잉 우려 '시기상조'…AI 투자 내 비중 68%로 확대\"",
+   "alerted": "2026-12-18T00:28:54.591064+00:00",
+   "digested": "",
+   "held": false,
+   "reported": true,
+   "source": "뉴시스",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95TzhXUEJKV19POENvYmZwMGhJbTRsWU9aZExCczZuMEp2ellZV0JPRzNBYXh0ZlRGUExhZHBHWmVhOVE5VUlranJQY3BXcWVGZ1V3M1VHaXdIN3JJS1BzbNIBeEFVX3lxTE90Y0plVDg2ZGE4WTlUQ3VVUkZfaDM1cTFlZXJxXzVqblg2MEg3eGNISW1EaFBFRlJLZU8xd29rV0lCWVFfNS0tUWg4YUZNQlJ0ZEhTejUxdDQ1VU0zekdaUDdiUHFCRGFvaWRmQWx5MzF1ZmpJTGRhaw?oc=5",
+   "published": "2026-12-17T23:04:38+00:00",
+   "signals": [
+    "과잉"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "86": {
+   "count": 1,
+   "tier": "weak",
+   "title": "A new flagship PC with a Ryzen 7 9850X3D and 32GB of Corsair Vengeance DDR5 has been unveiled online.",
+   "alerted": "",
+   "digested": "2026-12-18",
+   "held": false,
+   "reported": false,
+   "source": "GameGPU",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeUxNTTN0YmdhZkJtZXh6RVloUW50a1R1NGw4VW5vU1FnbGlUNXRJYkpqRkM2UGswSEd6MXl6NnhudG9vMzFQcjdJVUpkRWNVMmE5MU9mNjBISTRMRy1KMjNWd1FkRVJ3ODE5MmZlWE8tUmlqNVhvbWlST2VFQmVBVlFVMDRSbmRRWXd4Tmo0dm4ydHc0YmQ0cUF6c3NWUFkxLXVrcjBPUnlnWWZQYUZmMUZpbDZpMUxrMFBCdWdR?oc=5",
+   "published": "2026-12-17T12:27:02+00:00",
+   "signals": [],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "87": {
+   "count": 1,
+   "tier": "instant",
+   "title": "【NCS&A FY2026 Q2 Earnings Call】Japan's NCS&A Posts Record Operating Profit Up 12.4% Despite Revenue Decline; Semiconductor Memory Shortage Hits Server Equipment Sales, Full-Year Forecast Sees Lower Sales and Profit",
+   "alerted": "2026-12-18T00:28:54.591064+00:00",
+   "digested": "",
+   "held": false,
+   "reported": true,
+   "source": "finance.biggo.com",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlZUREMWV6WVRwZ0xsUGhaSVJKN1hCSWxGRHZUSXE2ZjhJYmVzZEtYX2Z6bzlMX1hVS2ZrX2dKdTJXQUU3aGY4dXRZb1U5NkJ2MmhJQkFmT2Z4S2JuUFdqbw?oc=5",
+   "published": "2026-12-17T19:44:00+00:00",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "88": {
+   "count": 3,
+   "tier": "weak",
+   "title": "Micron forecasts second-quarter revenue above estimates on steady memory chip demand",
+   "alerted": "",
+   "digested": "2026-12-18",
+   "held": false,
+   "reported": false,
+   "source": "Columbus Ledger-Enquirer",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xVW5DT3ZqSzdmYkFPeTdWTktjUXRScW1PWUZUSzhMc2U2ZUVsRnUtTWZaVFBPclh2UG1aUmFFcHhGOHdFRnBEZHFzTFluUUs0SnpfQm1lSDVTQnAzRURvVzZFTzdVN19zMHd2dUMxYXlXR0RhRHc?oc=5",
+   "published": "2026-12-17T21:17:08+00:00",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "89": {
+   "count": 5,
+   "tier": "instant",
+   "title": "Micron futures obligations reach $172B as HBM sells out",
+   "alerted": "2026-12-18T00:28:54.591064+00:00",
+   "digested": "",
+   "held": false,
+   "reported": true,
+   "source": "Breakingthenews.net",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNclFUYkVHU1VfcnY1RS1TdUZaZGtjMUxlbkc5UkUwRC0yQjZGdDA1MXpWWEMyOHF0Y1N1d29SN0dwTXRjTnh2dm5rNW1sY1hsNjFaeFo2VjV2bDdsR2tqVVMxNE5iUkc0X0F4aXBqekRFTG9NeDhCcTIzc0tNU01vTUVXSWRON2N4NWpaS2ppcVktNXZYTmJrNFhMcGcyczRkbGp0MnJmaHA?oc=5",
+   "published": "2026-12-17T21:55:00+00:00",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자",
+    "한미반도체"
+   ]
+  },
+  "90": {
+   "count": 1,
+   "tier": "weak",
+   "title": "메모리 정점? 매수 타이밍?…증권가 삼전·닉스 목표가 '극과 극'",
+   "alerted": "",
+   "digested": "2026-12-18",
+   "held": false,
+   "reported": false,
+   "source": "뉴시스",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DU1ljeUhELXNUamNVaXdoTTlHVVZuUlZySWxIemt0RGgxTTJKM05zRzFzbVN0NHBMLVhXY0dYMnJ0ZzZFaEM1T0w0TUYtM1Z2OUhMb1hyTGFQancxc0E3WdIBeEFVX3lxTE5qMlBZXzlFeWJFZHlkNENkdk9fX1R1LXRNMHpYTXk5a1o1RVAyd0hvNVp5UmtsZ1B4WGJsYUpYT0I0R1dWME1BdXV1QUxSQngzd0NLTDJsT2xyNVZhcWJ2dV9RbGFsOVdDN2VaRkZ1MndZdW9hcklVMg?oc=5",
+   "published": "2026-12-17T22:00:00+00:00",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "91": {
+   "count": 65,
+   "tier": "instant",
+   "title": "마이크론 매출 366%↑ 역대 최대…\"내년 HBM 완판\"",
+   "alerted": "2026-12-18T00:28:54.591064+00:00",
+   "digested": "",
+   "held": false,
+   "reported": true,
+   "source": "연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzOXdrWmpmcW1LMU9BNUltbkVkcTBpdDlYeVlrbXhLS1kwdkE4bkJEOEJSQnlnZzhWaW4zV290V0traGhoMjZEbWdreFdNQl9MOHN0THNtSUh2SEXSAWBBVV95cUxPN2NuY2lsZzlLRGs3QW50Q2NQOWt0WUlyOFZndENzbFlwb1lhdC1WU2x6RlliSDVCV0toUl9rOHJPQzNEaTJaVmw2bWtLZEstVV92VUJVemRNRDBtTlFaUlI?oc=5",
+   "published": "2026-12-17T22:06:22+00:00",
+   "signals": [
+    "품절"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자",
+    "한미반도체"
+   ]
+  },
+  "92": {
+   "count": 1,
+   "tier": "weak",
+   "title": "[종합] 美 마이크론, 매출 366% 폭증…삼성전자·SK하이닉스 내년 실적 청신호",
+   "alerted": "",
+   "digested": "2026-12-18",
+   "held": false,
+   "reported": false,
+   "source": "중앙이코노미뉴스",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KZkxQX09MVlpRdFV4WFZxb2g5SXZZOUwtSlpDQ2lxeld2c0lEZjIzMGE2N3VsY2JobU4yaHNTLVg5ME5Tb0pYT0wtTk1qeVZPYm01enNNVVRCRjlTVFBJUWF0R2RkT2Rxb1NYaHdVWDh3UQ?oc=5",
+   "published": "2026-12-17T22:26:23+00:00",
+   "signals": [
+    "급증"
+   ],
+   "items": [],
+   "stocks": []
+  },
+  "93": {
+   "count": 1,
+   "tier": "weak",
+   "title": "South Korea's three copper foil makers see uneven recovery as EV slump eases",
+   "alerted": "",
+   "digested": "2026-12-19",
+   "held": false,
+   "reported": false,
+   "source": "헤럴드경제",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1uQTFRSlV2YmNodmRQeGhJRE9JaFBLVjlFRTF0Zkhmd2gxbDk5ZENMZlJObmRrN29KeWtrVlBKMExYZlZtd1BBdE5MTUEwbzIyZmlWcmlEUQ?oc=5",
+   "published": "2026-12-17T06:30:00+00:00",
+   "signals": [],
+   "items": [
+    "2차전지 > 동박"
+   ],
+   "stocks": [
+    "롯데에너지머티리얼즈",
+    "솔루스첨단소재",
+    "SKC"
+   ]
+  },
+  "94": {
+   "count": 1,
+   "tier": "weak",
+   "title": "이차전지·반도체·AI·전기차 등 국내생산세액공제 신설 [2027 달라지는 세제-⑥기업세금감면]",
+   "alerted": "",
+   "digested": "2026-12-19",
+   "held": false,
+   "reported": false,
+   "source": "조세일보",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kcFI0N0xaNWNWSC1leHp4a0kxeUxfLUdxVEFDUmlET1VfT1JKZTl2dzR3MllkQk5ZNUJrLU91VGVUb3VYTVRlNFFDRERFQ1o4TGlFMVhqczBBRDVXUjI4?oc=5",
+   "published": "2026-12-17T21:00:00+00:00",
+   "signals": [],
+   "items": [
+    "2차전지 > 배터리"
+   ],
+   "stocks": []
+  },
+  "95": {
+   "count": 1,
+   "tier": "weak",
+   "title": "[반도체포커스] 마이크론, 맞춤형 HBM5 개발 공식화…SiC 방열 기술로 삼성·SK하이닉스 추격",
+   "alerted": "",
+   "digested": "2026-12-19",
+   "held": false,
+   "reported": false,
+   "source": "이코노미트리뷴",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3dElSZlBoMmhvTVhjYmxWMGpmbXRRamdTajlyc01wN2hzUnNuQUNYTEdDcDcyb3pLR3R0U054eWpVblJkS2M3d1ZDZGVoYURNLUNQNjNleEpVM2FXZDdIaXVoSmxDX2VLd1JsX3ZjbzdTNlFENlFz?oc=5",
+   "published": "2026-12-18T00:42:10+00:00",
+   "signals": [],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자",
+    "한미반도체"
+   ]
+  },
+  "96": {
+   "count": 1,
+   "tier": "weak",
+   "title": "삼성, 美 테일러에 130조 베팅…한미 분업으로 주문형 HBM 선점",
+   "alerted": "",
+   "digested": "2026-12-19",
+   "held": false,
+   "reported": false,
+   "source": "서울경제",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15UWk5UUpmYlg4aUplLUpfYVVINk1iMFZOanRESTJ4X2duOGVHVnU3UEkwLWVjeURfWWxHU2xuT2FZbTVTNmRfVXJkV2xGR2c1c1HSAVNBVV95cUxQWGtvdEtSOTl1aXdSRGEwN05ONk9DTVdfMEphc2RFcXltTnRudy1NVThPWHFvWnY4bVZBeUFUdWI3SFk0S3QyYjlWTTR1V2MzWTFVVQ?oc=5",
+   "published": "2026-12-18T00:57:40+00:00",
+   "signals": [],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자",
+    "한미반도체"
+   ]
+  },
+  "97": {
+   "count": 1,
+   "tier": "weak",
+   "title": "中 CXMT, 통신장비업체 ZTE에 4500억원 투자… AI 인프라 협력",
+   "alerted": "",
+   "digested": "2026-12-19",
+   "held": false,
+   "reported": false,
+   "source": "Chosunbiz",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOEI1ZDNjYmtyTnAwRXJwVFdaaXlDRk5kb0RWOC1IZGlGb045dFBmWnhwQlpFam16YWxnb2ZYZjdGX29hX2FyTDduUmhoT0tYM0o0NlpGVzdlX2J4djhHRDZScV9MVzlod2xpUklZaEhUOVFwR2haZFZVVTRPSTRpUWxB0gGWAUFVX3lxTFBtcGIzeDZTSTlTZ3NqZzVXTHV2NmdVY2dVSHc1S2xEa0hfaFhGeEpiUVNpbnFGMWx3RXg1TXFKLXpSNWFEZUg5a1hQOTlkaXVHSjFKWDYydUY3VTFfUXVOTHBuVDFYSWVxd2VEd0VvMURXMUdYRWF3dGh1Q2hyS3ZqOHlCSVhyUlZCdHUxczlwdWl3V2k5dw?oc=5",
+   "published": "2026-12-18T02:28:00+00:00",
+   "signals": [],
+   "items": [
+    "통신장비 > 통신장비 전반"
+   ],
+   "stocks": [
+    "케이엠더블유",
+    "RFHIC",
+    "쏠리드"
+   ]
+  },
+  "98": {
+   "count": 1,
+   "tier": "weak",
+   "title": "How Long Will the Boom for Samsung Electronics and SK hynix Last? ... “Fears of a 2028 Supply Glut Are Premature”",
+   "alerted": "",
+   "digested": "2026-12-19",
+   "held": false,
+   "reported": false,
+   "source": "파이낸셜뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84b0pxellyUzM3eVJzdE10cU1HYjVZLTM2dUtPcm5Ld25RRDRzaUJHOUFaM1lJa1A5TjF4Tm9meUJnb1I0N1JORGxhRGpQOC04cnNwdkVTYlA?oc=5",
+   "published": "2026-12-18T02:55:28+00:00",
+   "signals": [
+    "과잉"
+   ],
+   "items": [],
+   "stocks": []
+  },
+  "99": {
+   "count": 1,
+   "tier": "instant",
+   "title": "Memory Price Hikes Hit Consumer Electronics as China's Big Three Panel Makers Weigh Spring Festival Output Cuts, Overseas Legacy Lines Accelerate Exit",
+   "alerted": "2026-12-18T05:52:55.693068+00:00",
+   "digested": "",
+   "held": false,
+   "reported": true,
+   "source": "BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDN2NZUGY3aWpzbGtFVXB5MUdLZ2JtSTRlU3N0dmh5bXFibW9mVlZuNjBHdE94TWJ0dnA2VHhOVWJkaks0NFdyMDZOTGFYMWpVSE5tQnVfX28tSFlwVmZfVlVvU2xSbk5HTlpPQXBnUnR6Sk9SNEE?oc=5",
+   "published": "2026-12-18T03:39:40+00:00",
+   "signals": [
+    "감산",
+    "가격 인상"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "100": {
+   "count": 8,
+   "tier": "instant",
+   "title": "Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
+   "alerted": "2026-12-18T05:52:55.693068+00:00",
+   "digested": "",
+   "held": false,
+   "reported": true,
+   "source": "marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPM1hfY0ZxR1ZfVkx0Qk1aX2ZHWWFqSWs0WnpRTkNycXE4REg5RV9EMG1tSnNpNW56dURYZUk5Qk54S0N5M3dQRldDNkdaN3NENHdnckFIZ25jMjAyZXFUWHNyWDdwb2NlUDFGdHdZYlNNM3htanU5WnQ3ZjBnM1V3b0hKMS1xOUU4Z2xoYWdKT203bG9NdS1iRjE2MDcyeGlVcFp0U1lxSElUUEF6MEdkUjV4Umo1SVJacVFia1NtUU5jZFE3MUcxaDlad1lJeXpzZi00SXNWdGljcVJWcld3?oc=5",
+   "published": "2026-12-18T05:31:19+00:00",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반",
+    "비메모리·패키징 > AI 칩"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "101": {
+   "count": 1,
+   "tier": "instant",
+   "title": "Memory shortages are forcing brands to advise shoppers to violate Amazon's return policies.",
+   "alerted": "2026-12-18T12:32:42.550860+00:00",
+   "digested": "",
+   "held": false,
+   "reported": true,
+   "source": "GameGPU",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMkNnZThkV05wUWpSdlZOSXRtb25CbWRzd2J2cWxfakpNMnJ5SjFfLVlqUFBXaEx1Z1RuMmVlODlRek9ZZnZSWXBub2Npb3htalBpQlVfNXpYLWI2bVlGUDJseFh4bDRnYndPc3RweDlNdEhjN0pYcGZNY3hvd0V2OWFldXg0M0hHbjB4Z1B5ZFEzQ1pOOWJLcmpTZC13TGkzN2IyWmpaNGFyZGR1TWxrOHZOeW1URkpJellUNmpod3RKNDM1?oc=5",
+   "published": "2026-12-17T19:19:25+00:00",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "102": {
+   "count": 1,
+   "tier": "weak",
+   "title": "INSG \"니켈, 2026년 10월까지 10만 9000t 공급과잉\"",
+   "alerted": "",
+   "digested": "2026-12-19",
+   "held": false,
+   "reported": false,
+   "source": "CNews",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA5alVfQTlVUmgzeEJzckQ4bG8zU1UteVg3cmVZOFZBc1lXV2dTa05MQncxcHlIbkVxek9mZ0xFT21zU1A4bHNCSWl2eGlEYWZaQVlqNG5saGt6bEFYSDhoamFldEVtajlKdDJyaUhPQm5NQU15clNN?oc=5",
+   "published": "2026-12-18T05:00:00+00:00",
+   "signals": [
+    "과잉"
+   ],
+   "items": [],
+   "stocks": []
+  },
+  "103": {
+   "count": 1,
+   "tier": "instant",
+   "title": "KB Securities Analyst Says 2028 Memory Chip Oversupply Fears Are Premature",
+   "alerted": "2026-12-18T12:32:42.550860+00:00",
+   "digested": "",
+   "held": false,
+   "reported": true,
+   "source": "파이낸셜뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsZ1hEN2NTN2hJcmhVVmJjaVNRclBFN1oxWUdBMWpjQUVhbHVDRlJwZGgtM3IwU1g2ZGFOeC03SVEwY01NT19ZREVya1pLRXpsNldGWUpPYUE?oc=5",
+   "published": "2026-12-18T07:30:00+00:00",
+   "signals": [
+    "과잉"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "104": {
+   "count": 4,
+   "tier": "weak",
+   "title": "포스코퓨처엠, 4200억원 규모 음극재 수주…글로벌 고객사 확대",
+   "alerted": "",
+   "digested": "2026-12-19",
+   "held": false,
+   "reported": false,
+   "source": "서울경제TV",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE95TnVhaWt2VDZzaUVkZDN2N1JWRkJpMkp0TzhHQU52WHlOdHVkTWJPeXJvQnhzWE1HT1BCMVBxY2FVVU1JZ1ppZF9JaFptaGF6TWNMNmhMZGNzV1l1N3NwNWdQU1c?oc=5",
+   "published": "2026-12-18T08:40:51+00:00",
+   "signals": [],
+   "items": [
+    "2차전지 > 음극재"
+   ],
+   "stocks": [
+    "포스코퓨처엠"
+   ]
+  },
+  "105": {
+   "count": 1,
+   "tier": "weak",
+   "title": "마이크론 쇼크에도 코스피 5200선…광통신·조선↑",
+   "alerted": "",
+   "digested": "2026-12-19",
+   "held": false,
+   "reported": false,
+   "source": "경제타임스",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VVDRYeDZCeFJOTC1yQTR5UlY2bW1OdF9MS3AxVVkwSHdvX1BZbTdBeHRDWm95aVVrMWkxUExuTk1FbHNKRnhqRDJGLVdHdVpUeDBJ?oc=5",
+   "published": "2026-12-18T01:15:51+00:00",
+   "signals": [],
+   "items": [
+    "통신장비 > 광통신"
+   ],
+   "stocks": []
+  },
+  "106": {
+   "count": 10,
+   "tier": "weak",
+   "title": "삼성, 2026년 글로벌 D램 매출 점유율 1위 탈환 전망",
+   "alerted": "",
+   "digested": "2026-12-19",
+   "held": false,
+   "reported": false,
+   "source": "데이터넷",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrYjY2MERrVDM0OXlrVi05Ti1Xal9Ha1RxbVdlNmtkaml5TDhjMkFLM2JRZ1NNTVlFcU1Za3hnazJhSkFibDRzVzVmajJoVGJicDY2QWVxODNWMC1GQzRTdThKOGFzVGVsenhSYw?oc=5",
+   "published": "2026-12-18T06:30:29+00:00",
+   "signals": [],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "107": {
+   "count": 1,
+   "tier": "digest",
+   "title": "Tailwinds for Kioxia, but a Blind Spot: NAND Spot Prices Fall 26% in Two Weeks as Chinese Cloud Order Cuts Weigh",
+   "alerted": "",
+   "digested": "2026-12-19",
+   "held": false,
+   "reported": false,
+   "source": "BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tV3g2blRkLTR4UlJGTVZWenFZZjc0YXN1REhCa0NyOWRaUUZGVnZ5RUJJdVBGNlY2WDdFeEthQWlNbzVIMmpud294RmlCUFA0OS1CcEE5R2p2Q1FGV3AwSmVFQXh6MTRadVNaSGloRURvUkNmaGc?oc=5",
+   "published": "2026-12-18T10:25:00+00:00",
+   "signals": [
+    "가격 하락"
+   ],
+   "items": [
+    "메모리 > NAND"
+   ],
+   "stocks": [
+    "삼성전자",
+    "SK하이닉스"
+   ]
+  },
+  "108": {
+   "count": 1,
+   "tier": "digest",
+   "title": "【Posiflex Technology FY2026 Q3 Earnings Call】Revenue Up 41.5% Year-on-Year but Gross Margin Plunges to 36.1%, EPS NT$3.47; CFO Kuo Yu-wen: PCB Price Hikes Are the Biggest Pain Point, Q3 Gross Margin Should Be the Bottom",
+   "alerted": "",
+   "digested": "2026-12-19",
+   "held": false,
+   "reported": false,
+   "source": "finance.biggo.com",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5TEVISEpMLV9RYWdBdDBPOUdnaEM3aVQ1SUgtZnZjVE93TG43TzB5U01ObEFzX3lZNGxQcnJMQWxKelpIcHVsa2lGbnNoM3FOT3FMUW9Xd0FFUk1SeUw5UEFB?oc=5",
+   "published": "2026-12-18T12:44:00+00:00",
+   "signals": [
+    "가격 인상"
+   ],
+   "items": [
+    "기판 > PCB"
+   ],
+   "stocks": [
+    "이수페타시스",
+    "대덕전자"
+   ]
+  },
+  "109": {
+   "count": 1,
+   "tier": "weak",
+   "title": "GPU prices are so bad that Nvidia is bringing back the RTX 3070 Ti",
+   "alerted": "",
+   "digested": "2026-12-19",
+   "held": false,
+   "reported": false,
+   "source": "Yahoo Tech",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYkhmVFVUTDNyY1BYeXNDTXZYSENSNVJGT0YxOXNNeVZzelRiTHFnT0g5VFBfZ2ppRjZwVjNpd3VQMmp6SkF3ZUFqZ2NjYkYxT0FfVUxiREdGU0JjWWt4dnBtRlJJTFNQbXZuVmhvVGhOWnRnYkxUNUdaSDRlQTJrWnBiYnBNOEVjcHE5RE43al8?oc=5",
+   "published": "2026-12-18T12:49:38+00:00",
+   "signals": [],
+   "items": [
+    "비메모리·패키징 > AI 칩"
+   ],
+   "stocks": []
+  },
+  "110": {
+   "count": 1,
+   "tier": "weak",
+   "title": "Google to refund $8 million to Polish YouTube Premium users over unauthorized price hikes",
+   "alerted": "",
+   "digested": "2026-12-19",
+   "held": false,
+   "reported": false,
+   "source": "TechSpot",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeHd0b0NVMnNsWk5ZNjdMcnZzR2hWSm8wRmZ2c2NOOFNCcTVLblM0NnhmdmxzRnE2QmpmcFhuWnJURW96eUNwR2VHb1pMYURsSndVWVdPZ1Q0bmFNeG9tUUs3VVZBZ3lyVnRuTnB6Y0dHZ0p5Z012SmN5TG5weWhxZEdvODJfSElvWjhRWmgxTHNHYkVLMFpfTF9R?oc=5",
+   "published": "2026-12-18T14:42:00+00:00",
+   "signals": [
+    "가격 인상"
+   ],
+   "items": [],
+   "stocks": []
+  },
+  "111": {
+   "count": 2,
+   "tier": "instant",
+   "title": "Micron’s CEO Just Predicted 2 More Years of Memory Chip Shortages. Wall Street Is Already Looking for the Exit.",
+   "alerted": "2026-12-18T17:53:04.299587+00:00",
+   "digested": "",
+   "held": false,
+   "reported": false,
+   "source": "The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOSWpMcjRzVlJtbERQQTBrQ0lBUWp0SVRwREpJd0NiNTVmeVNzM3k4b3oxOHBsNnZUd1VEUHh3SldDRHVBYnpTc1p6aWJ6QS0zVW5Fc0N0UGtyRjBmamluSXpFUW1JMFhnSFd6cDgta3BDVHRveWhPNWUtUGcwdTJTbUxfTGk1NWlVWUJLODRkVUtuX3pfWWg2UEswS1EwclFHbkhyMXRCYjRMa3M5UDZ6WUZPNkMyMndzLUxsSmszX0tlRlFTMG9jOFA5SVRJbEF0T3laMkM0S1A1NDBoSEpYYjFCS0RkNUhHMm5oR2N5VG9tWmY4VGQ0cV9Sa1pZQVZ1RFVEeXRpTDJxV3p5MzVDV2pzNk9tbnVSZnpZ?oc=5",
+   "published": "2026-12-18T16:41:18+00:00",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "112": {
+   "count": 1,
+   "tier": "digest",
+   "title": "CCL Revenue Hits $6.46B as Bookings Surge Through 2028",
+   "alerted": "",
+   "digested": "2026-12-19",
+   "held": false,
+   "reported": false,
+   "source": "GuruFocus",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVFJvcXJhRHNNanFxbmlvU01XZ3RvNlRxWXdSdE5ZNDhvYlotZ2h4a2RjdEtVVnhsd0ZKZUlvVXdQcWxGMnFWRkVrSDhlM1QyYzYweHlSOVE4OVZ6NWxzU3FxX2kzZmtmNzM4VkdSSUNNXzJLNDc5TzA2RHpSc19MLWQwLTc5VGlYQTU5S1Z3ZFpFWUw1M1E?oc=5",
+   "published": "2026-12-18T17:19:45+00:00",
+   "signals": [
+    "급증"
+   ],
+   "items": [
+    "기판 > CCL"
+   ],
+   "stocks": [
+    "두산"
+   ]
+  },
+  "113": {
+   "count": 1,
+   "tier": "weak",
+   "title": "[기로에 선 낸드]④80조 베팅한 SK하이닉스…삼성도 깊어지는 고민",
+   "alerted": "",
+   "digested": "2026-12-19",
+   "held": false,
+   "reported": false,
+   "source": "블로터",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82VjFXdjZNQV9CVW5YZElKc0FtWnMzSXJCX3Vpc2dLTVdBc3BMVGZXNUFfWkFPMEhVdHhkR1NTZ0dJLTAxOFFaYWs1dFNhRndYYU5IZDdfU3NVVjJ4c1BRVlJZSS1wYlVa0gFsQVVfeXFMUEx3ZXlRZ0c3b21vZEMzejJwWVloN20tUjhiR195NFU2SmtFYVpGSVNOSkpVcENUNTAwNWtXMlllX3d1ZzVnbE45Y1ppZENxSUpMeTZxa3VONFBqNERIOVVMbDMzWEFsNkhHWXdu?oc=5",
+   "published": "2026-12-18T01:55:10+00:00",
+   "signals": [],
+   "items": [
+    "메모리 > NAND"
+   ],
+   "stocks": [
+    "삼성전자",
+    "SK하이닉스"
+   ]
+  },
+  "114": {
+   "count": 1,
+   "tier": "weak",
+   "title": "삼성전자 올해 D램 매출 1위 복귀 전망...카운터포인트리서치, 38%로 SK하이닉스(28%)와 10%p 차",
+   "alerted": "",
+   "digested": "2026-12-19",
+   "held": false,
+   "reported": false,
+   "source": "비욘드포스트",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1CeHdjNmRQVHNXTG12OE1ZMHNBWEpFaTBLam9jdmFBUjNTaS1iZ2ljbnJSMm5nTFl5RUZoV3NVTHh6MWlRMmdnZ0l3QTRvQjItSDVrS2pPRWJ4dWs4bzR1TWtYY0VnclhHRVRMUWhmSGpLa1FMNXVuWG1Qalk?oc=5",
+   "published": "2026-12-18T06:07:46+00:00",
+   "signals": [],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "115": {
+   "count": 1,
+   "tier": "weak",
+   "title": "삼성전자, D램 점유율 38%로 선두 탈환 전망...中 창신메모리 추격도 가속",
+   "alerted": "",
+   "digested": "2026-12-19",
+   "held": false,
+   "reported": false,
+   "source": "중앙이코노미뉴스",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oeUhuMmJ4bUE2MWVNUld1czVyS2J2d3lYZkFJbWVhSHUwOG1KbkI4T3FuSV85bm9xWmNCQUVmeTlEcDhaRFpBa0Z6OU5hT2w2R201U2J2aW1lbnVLX2JOSGNlVUdxM1czcGtGcWFZNHVaUQ?oc=5",
+   "published": "2026-12-18T06:32:58+00:00",
+   "signals": [],
+   "items": [
+    "메모리 > DRAM",
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "116": {
+   "count": 1,
+   "tier": "weak",
+   "title": "메모리 고점 마이크론 6% 빠졌지만…한투證·SK證 반도체 여전히 매력적",
+   "alerted": "",
+   "digested": "2026-12-19",
+   "held": false,
+   "reported": false,
+   "source": "아주경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zYzRQYlRSVkNEZ0d5ZmJGOUtTaG1BUk5lN254LTNxaE1QTjNGYnZvM1NrSm1kbWVnUVFMbkZSbERja19INEY0U2dtMG9QUElJLWV1UjRVZVpTQdIBWEFVX3lxTFA3UFp2WGoxR3hYRWp2amltQWltUnhuX0ZtUE54TEFaWi1LWHpaemY0azJnTi1WbmUzVF9QSTNjOGlfUDYxSE9ZQ0lScEVOT1NsM2RZWU82MVA?oc=5",
+   "published": "2026-12-18T08:21:12+00:00",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "117": {
+   "count": 1,
+   "tier": "weak",
+   "title": "마이크론이 불붙인 메모리 '정점론'···변수는 HBM",
+   "alerted": "",
+   "digested": "2026-12-19",
+   "held": false,
+   "reported": false,
+   "source": "현대경제신문",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40Q2FkWC1ZRHRaZDNXNWpNM09PbXdvcUVZYWNPamYtaEt5S0Y2M0lsWGdQZi01MkJxU2RMUHptUFhsbUNaVy05d21qNk1EZ0NpaWUxNnUxbllvaEVpLWcyV2EtWVI3OXZY0gFrQVVfeXFMTzJvdHhNLWptUm5LUGUwS2hxYXZsZVhTT0NFQTliRm5EQUliX1hrSE1xMWlkU0hZdUhScG9EREU0ZEp3eUhWV2haUXBmMEN6WU5McnVvYTdxUURNYTgzeW42cDdRTDR0SWFseWM?oc=5",
+   "published": "2026-12-18T08:31:58+00:00",
+   "signals": [],
+   "items": [
+    "메모리 > HBM",
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자",
+    "한미반도체"
+   ]
+  },
+  "118": {
+   "count": 1,
+   "tier": "weak",
+   "title": "中 메모리 장기계약 물량 축소?… 삼전하닉 미국 의존도 높아질라",
+   "alerted": "",
+   "digested": "2026-12-19",
+   "held": false,
+   "reported": false,
+   "source": "한국일보",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tUDA1aUVuenBYQmVPYmUyQm1yM0NRTlMwRTJzckNuVXVWVUZEQThySzFnWXRfYl92bWJpNFNxcjZ3N0UyUmktdm83bDlYcWNFMmd5YjBNNHQxTDZ5b1RuVXd1cWpUZzBHNl95TXBB0gFzQVVfeXFMUFhRNWVkemxsUHJGWndxWWc0UjVwb3g1dFlpUnJ0QmVKRkloUXpQeVdYeDdSc0cxYnhPTlNBanZ6eXdOcVFyZjB6a1hqMTRLWUxuMFY3TE1CVF9DcGZDbG1FRUN0a2ZhZ3lxbHJ1dUllQWVncw?oc=5",
+   "published": "2026-12-18T09:15:00+00:00",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "119": {
+   "count": 2,
+   "tier": "digest",
+   "title": "iPhone to become even more expensive next year due to DRAM price hikes! No sign of relief until 2028",
+   "alerted": "",
+   "digested": "2026-12-19",
+   "held": false,
+   "reported": false,
+   "source": "TechPana",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWk9PczhzVFQ1YThzWmNnSHF5UGNVTXpwMHA4OVpxci0zc3FXcUMxTEVVQS1DYmRIcUpReW9udUxDcko3ckJCQmlIT0pYM2NoZ2tpQnJtX3RVcGduT25PSE45X3FLOTZqSl9jUGVUYVEtRlZORGdQbnNIYmZiVFQ3Slg1MEkzRV9DeW56aU11dHYwejRkcjhaVDNUSGlmNWt4WHVWanFscw?oc=5",
+   "published": "2026-12-18T21:37:29+00:00",
+   "signals": [
+    "가격 인상"
+   ],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "120": {
+   "count": 1,
+   "tier": "weak",
+   "title": "역대급 실적에 앞다퉈 공장 짓는 메모리 3사…2028년에도 웃을까",
+   "alerted": "",
+   "digested": "2026-12-19",
+   "held": false,
+   "reported": false,
+   "source": "아이뉴스24",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5scWFFYWNJb00xd0xURnFQNUxkRlFQNjVFbkY1OFlMcGloZTlsOVRKT1loUXZ5LXA2S0FOZXo0Yy1GUkNmRUNqTXEzSQ?oc=5",
+   "published": "2026-12-18T22:00:00+00:00",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "121": {
+   "count": 1,
+   "tier": "instant",
+   "title": "32GB Corsair Vengeance DDR5 RAM deal is a great way to beat the memory shortage this holiday season",
+   "alerted": "2026-12-19T01:14:07.899986+00:00",
+   "digested": "",
+   "held": false,
+   "reported": false,
+   "source": "PC Guide",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYzhtX2F2bloxVnh3TzBRLVR6YTBhS1ZaNmx4cXR0Zlp4bEdwUnE4UTIzSkJyZGs0NFd3Tnd5SXl0WVl5NDlsZndPZW01eS1halI0NVVuLVBZOGpHV0NpSzBUNm15NzB4SGFjS0hqb1h2eGJQcHlZbm1hdk5RLUVzcnJnbWY3WHlfTGdaZExNeHFKeUpscVVJMTZXdVAtaXdqVmFoRTgtd25TMEdxYmtHWWlQT3VrYzFwZkl1VG5YeDdnTFVkZGJKNFBn?oc=5",
+   "published": "2026-12-18T22:14:56+00:00",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > DRAM",
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "122": {
+   "count": 1,
+   "tier": "weak",
+   "title": "계약가는 오르는데 현물가는 뚝···D램 시장의 두 얼굴",
+   "alerted": "",
+   "digested": "2026-12-19",
+   "held": false,
+   "reported": false,
+   "source": "서울파이낸스",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qZkkwNjRnSTFPX0dpdEQ1TWhKOXVkMzBZY0tNTzkwel9Zb21kUnFWMHR6M2drenpnakFpXzFYMGVOdm5lWTF3UFVTYThiY0ZpYlBTSkE3U1ZERW5jN1dDQ1Y5WDZrUkhhNWc?oc=5",
+   "published": "2026-12-18T23:00:00+00:00",
+   "signals": [],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "123": {
+   "count": 1,
+   "tier": "weak",
+   "title": "Samsung Galaxy S27 to skip the latest storage and memory chip standards - GSMArena.com news",
+   "alerted": "",
+   "digested": "2026-12-19",
+   "held": false,
+   "reported": false,
+   "source": "GSMArena.com",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZm9GRDJ1cDUzWHYwWUNrMDhjNkVNUmxvTnVxVFJ4akVUMXo4aWNuOHphMDlQUlBQM3RXUmN6OFQyckd5RVpKU09FVGZ4aHY2M3dIZGIxcXMtS0dRYXNiREczcnhJQmdvR1RySDQtZ01sNkJzS3Z0Vkt2SUhTV2pIUkpRWmg1aUlGSmx5dmVnQVBNMkllT24wWFp3NC1xcGFIQlhXRllEbWpadlB1R215ZtIBrAFBVV95cUxOMTRHS1JGS2JPVUNtVHREMEhIc0l3M084TUhueDcyLUF2WnNsRUp3VUZBeEE3U3FERmZGVFdwanl1MGJlUVpXLWxtUmNzSmlLblNFSHBMMmE4OXdGTVlTbzNQVWZva1M2aENQMXV0dkwyV3IzZnVxcERkWmdkb1N4OW5xLXV5SF8zM21oQV9XZ2RodUZIOUw0VW9UNVZWVVVDV0dFbF9ObmJka3pD?oc=5",
+   "published": "2026-12-19T00:11:02+00:00",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "124": {
+   "count": 1,
+   "tier": "weak",
+   "title": "Huawei to capitalize on Nvidia's China troubles with ambitious AI chip push",
+   "alerted": "",
+   "digested": "",
+   "held": false,
+   "reported": false,
+   "source": "The Jerusalem Post",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Qa29EdFRGa1h6Q3pKMndyZFlQaHZob0laTmx5S3JLZVU5dm84eTkwLUxxeS1Sa29XM0xJT0dQcnZleUZ6dkltb0NsUXF0UElmamxrNXJzX0NqU0V4T3dmUlpDTFJNWW1PVkQ2Uw?oc=5",
+   "published": "2026-12-18T07:44:32+00:00",
+   "signals": [],
+   "items": [
+    "비메모리·패키징 > AI 칩"
+   ],
+   "stocks": []
+  },
+  "125": {
+   "count": 1,
+   "tier": "weak",
+   "title": "삼성·SK D램 합산 점유율 66%로 하락…中 CXMT는 9%로 상승",
+   "alerted": "",
+   "digested": "",
+   "held": false,
+   "reported": false,
+   "source": "매일일보",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tU3lwTTl3MnpfcEx5b1c4R3dRV1J0T1I1WUdkNW11MVB0QTBRUFhlMGV4Q3E4V3gzYXR3UkZiWm83blBjM1JZVTNhMEdhTWlwNHlSSFJTcFgwV2F3b1A2VEREdnU?oc=5",
+   "published": "2026-12-18T08:09:32+00:00",
+   "signals": [],
+   "items": [
+    "메모리 > DRAM"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "126": {
+   "count": 1,
+   "tier": "weak",
+   "title": "마이크론 \"싱가포르에 35조원 규모 메모리 공장 설립\"",
+   "alerted": "",
+   "digested": "",
+   "held": false,
+   "reported": false,
+   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yRXJQYWVjRDdXWUU1VWQwZEEwZ0VVQkJMTE0wX2xOemt0MEdjdTNYWG1HTUJXY2lwcUpIeUF3eHhudkk3ZWlxOHVjZmZESTRMdXlpZy0yZkJGd2ZoTmNNRnJCOHV5WGp2?oc=5",
+   "published": "2026-12-18T08:18:16+00:00",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "127": {
+   "count": 2,
+   "tier": "instant",
+   "title": "화웨이, AI칩 출하량 두 배 확대 추진…HBM 부족에 발목",
+   "alerted": "2026-12-19T06:55:59.622016+00:00",
+   "digested": "",
+   "held": false,
+   "reported": false,
+   "source": "서울경제TV",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nWmhfSFZiTHBrWTE1RzhQNGxBT25uTFJiR29jb2RZZ3k4SWNNbDdqYl9TWFVPSkRncG9xczNlQ0pvU3JIaGRZd2MxSFF5dDI2SktadmJsLXNwT19DQWxxX0lTdFE?oc=5",
+   "published": "2026-12-19T02:34:17+00:00",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자",
+    "한미반도체"
+   ]
+  },
+  "128": {
+   "count": 1,
+   "tier": "weak",
+   "title": "좋지 않다: 중국의 클라우드 대기업들이 메모리 주문을 줄이려 한다는 보도. SK하이닉스의 장기 계약이 첫 시험대에",
+   "alerted": "",
+   "digested": "",
+   "held": false,
+   "reported": false,
+   "source": "TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSHh0ZHE3WWFkdXZKeGxUYU13WW45VlliN2tUNTQzVlhESG9HTVZ4SHhnYXZGSVU1WkE1SHdCSHFKZDNObzlLcGxiRU0yQ29KOXI2UmZESDVuSFlCNVNiaWJKaFJtU3NDUVRseGtmTHY3MHplbTY4NGduQTRCYW1OeGJaeUl4ZjRGZ2tESE12WXZXbzhrN3VxNEVhOURKeWwtbUllNGx5UmFWcHVQbDdCaDlhY2Z0WHJBMGMwaHh5QUNKZXNOU3h6X09wQzZvaXRka0cwWWluUXJUazA?oc=5",
+   "published": "2026-12-19T03:31:29+00:00",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "129": {
+   "count": 1,
+   "tier": "weak",
+   "title": "RAMageddon relief in sight? Falling DDR5 RAM and enterprise SSD prices hint that the memory crisis could start easing in 2027",
+   "alerted": "",
+   "digested": "",
+   "held": false,
+   "reported": false,
+   "source": "Tom's Guide",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQV3BSZDdJeW9TVDZJR3NUZkNhYjhFaEI0TzB2U1hxU3RQY1RLSUZiQWVjY2lqcUYyVm5BN1J2dnE3LXl0bFRsdUl4Vm5uQ194UTNJSXprOS1yYU1wMFdiOVQtNkJ2ZmRGX2ZhZ3JhR1R4RjRMVEVEWHJ3Nk8tZUY1eHBhbElTcTF0LUdram1uQVpCcmhST2puX3FlVDBzcWlVRE5VUHZUR1BXanhiU2FwTmFxSnZqZmdVLWRjemlXNmF3OUxiTVduZWd1c3hzZ3o3S280bGhQV1FFTXlkNkF0aS1QcTU0TjBzbnhGR25hUlN5UQ?oc=5",
+   "published": "2026-12-18T20:23:14+00:00",
+   "signals": [],
+   "items": [
+    "메모리 > DRAM",
+    "메모리 > NAND"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "130": {
+   "count": 1,
+   "tier": "weak",
+   "title": "Key facts: SK hynix margin tops 80%, capacity virtually sold out to 2029; falls over 5%",
+   "alerted": "",
+   "digested": "",
+   "held": false,
+   "reported": false,
+   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxON0Y2cWExUXhxWEJQWUZKcHZZUm8xNDhIcHItNVVWdEtOdEJvQ2lwMnZCQVFHdjVkdHp4aTdJMVNlbGc2dFljaHJIX2lfeW80ZjVuekNvc1ZSNVZmdExsZ3ZzM04xNS1qM2VLR0lmaTNkUE9nRElaZzdIVTJRdWktdEFYRkJVVnQzNjFnM2pNMm4ySURtU3pZREVhWXVmM2tFaE4tU1ItWjNaZ2w3Ym5keEZKcktpelBLZVhpNVNvSU53U1RuRUhkS2I4d1hrX0dNQVZfQWN4UGZVUDRV?oc=5",
+   "published": "2026-12-19T00:00:00+00:00",
+   "signals": [
+    "품절"
+   ],
+   "items": [],
+   "stocks": []
+  },
+  "131": {
+   "count": 1,
+   "tier": "weak",
+   "title": "[집중분석] 전대미문의 실적 써가는 삼성전자…메모리 슈퍼사이클 그 이후의 승부수",
+   "alerted": "",
+   "digested": "",
+   "held": false,
+   "reported": false,
+   "source": "더퍼블릭",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10emYzZkE1M1htQXNXR1pXM3JQYmNiSGNkQ2tYcV9OWndsaTRSRmpleWU5OUYxWXBBRjRBRFJ6aHVkdlU1RGdEN2FGeERrd0xzcjJKQkdPdVQ0U0l2cWR0VEExbjJvV09obkNN0gFvQVVfeXFMTktsUkpGc3UxeEhoZy1rYndqSW1tMlFZRE9JUHJ4TVdFVVlvVjR3UmYtZUZNQV9mdDZXZUp1NzgyZmhlcFdDeXJITm5taGJON2Q1QUU3SEItdEN2RnluU3VwMGFYRjI2Vm5RelBKNFln?oc=5",
+   "published": "2026-12-19T00:05:08+00:00",
+   "signals": [],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "132": {
+   "count": 1,
+   "tier": "weak",
+   "title": "A Sudden Memory Crisis Threatens to Delay the iPhone 18 Pro Launch and Cause Shipment Shortages",
+   "alerted": "",
+   "digested": "",
+   "held": false,
+   "reported": false,
+   "source": "آي-فون إسلام",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdXhIcV9fQnJJY2tfWV9JNjBRRGREd1BnMl9YZmVfM3N5VUZ2Z2tJbURFblB6QkRUbElTamV5Y0NTQlBqcEZleDExTkRHRjRiNVktUGhQX3puQzhPcnRnWUFoUE1rcnRNWmMwaTRNT3ZzalF3RnJoUWRqZmZRbHdqZkRTMkJkQVUzcGRSZFhpT1ZNUFViN295Uk84YTZpSXZEYkViazBZbEhuZDFpM2EtYUstR2JNYk5tbTVhdGxVS2ljSHJrd3k0Zk5kX3dWU2xwYWd4bERZcE92WWY4NHpB?oc=5",
+   "published": "2026-12-19T08:10:23+00:00",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [],
+   "stocks": []
+  },
+  "133": {
+   "count": 1,
+   "tier": "digest",
+   "title": "AI 수요 분화로 메모리 칩 가격 상승세 점차 둔화",
+   "alerted": "",
+   "digested": "",
+   "held": false,
+   "reported": false,
+   "source": "Laodong.vn",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU2N5ZXhtMHV6T0hYNEV0UVNxQ0JWVzU2TGJRN0dXMkN1SFN4bGx1ZHd1UVlMbVJZODVUZE16bDNVLU9UTG9ibVBtMkVGMTdkQ2ZWRjFMaHQwSlBQVXhCZlRoaTJIZU4xS0FVQ284N0xtZ3FsXzFaNjRYellyVk5xOFlSWjJFdFhXS0dEMExZWmVtalF3X0ZWTTJXZTJvUQ?oc=5",
+   "published": "2026-12-19T08:39:07+00:00",
+   "signals": [
+    "가격 인상"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "134": {
+   "count": 1,
+   "tier": "digest",
+   "title": "Price increases in memory chips gradually decrease as AI demand differentiates",
+   "alerted": "",
+   "digested": "",
+   "held": false,
+   "reported": false,
+   "source": "Laodong.vn",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb2ZSZTF4SzVlSUZ4R1ZSY3lYMDh6N1c0Wk42bldycUJlbHpIaGJCZGdLNHhuTFVORU1tOG1UWU9GMC1STXFTMFM0dmhfMmJKUXdSXzBYc1YzbkdXdE0wc3FEYm0wTFdvZVczX3U2NzZ1dWdERUxvZXFGU0lmUjFTZFNaU2d3T2tBNnRlUHd1YkY2OWFJRkMxakJJajNWcW0z?oc=5",
+   "published": "2026-12-19T08:39:07+00:00",
+   "signals": [
+    "가격 인상"
+   ],
+   "items": [
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  },
+  "135": {
+   "count": 1,
+   "tier": "weak",
+   "title": "How to Sell Ordinary Memory More Profitably Than HBM: Proven Success Strategies",
+   "alerted": "",
+   "digested": "",
+   "held": false,
+   "reported": false,
+   "source": "36Kr",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1pUEx1Z3hRMFdFWkRYbEs4eS1QMXZRbHBtVHpVTWZTaWdGWFN5Q2RqR3JHaVc1X1VLMndrSlVXUmluZEtueU5OQm5lQllzTkRrbkI0?oc=5",
+   "published": "2026-12-19T09:41:00+00:00",
+   "signals": [],
+   "items": [
+    "메모리 > HBM"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자",
+    "한미반도체"
+   ]
+  },
+  "136": {
+   "count": 1,
+   "tier": "instant",
+   "title": "Memory shortage pushes brand-new gaming PCs to ship with used RAM — Unitcom pairs a single refurbished 16GB DDR4 stick with Ryzen chip starting at $1,112",
+   "alerted": "2026-12-19T17:52:50.125501+00:00",
+   "digested": "",
+   "held": false,
+   "reported": false,
+   "source": "Tom's Hardware",
+   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPWmNiNGtORnV3R1dzMWIxR0FwRVZjWWJsb3NNRk1fWXlnY203Q0Z1OXNaME1ycU9aWV9va1ZNYXJ3T1JBS3NWNUpwLUdwckVkMU9VZmJFM1BzV2pTQVE3Z3JiUUNKMVhSZDJtVWZlandEazNNSTRRQXZsdWQxTnJZR0hXd1VFUjl2QVQxWFUxS3VTTXUtUXlVWGZ6ZVVISnJhcW9MQUVXQlZRSngtazVFbVJYZXdUMzBfSzFtZmt0THB5ZGpFTG9STmg2azVEZlFkVjlKTzRCYmJxYkk5ek0zc1k4cVlmd0E1SnhPSTdoNWdrSEhydmViWWZZMmlfNElyc0s4bHRSQ19QN1h0b25IZU83TnF0ZDVJOUt2OFpvbmFCbndHeGxF?oc=5",
+   "published": "2026-12-19T16:20:00+00:00",
+   "signals": [
+    "공급 부족"
+   ],
+   "items": [
+    "메모리 > DRAM",
+    "메모리 > 메모리 전반"
+   ],
+   "stocks": [
+    "SK하이닉스",
+    "삼성전자"
+   ]
+  }
+ },
+ "next_group": 137,
+ "outbox": [],
+ "rejected": [],
+ "instant_day": "2026-12-20",
+ "instant_count": 1,
+ "last_digest": "2026-12-19",
+ "fetch_failures": 0,
+ "config_error": ""
+}

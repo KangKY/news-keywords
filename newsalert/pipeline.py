@@ -49,6 +49,7 @@ def collect(state: dict, config: Config, articles: list[Article], judge: Judge, 
     for article in articles:
         kept = merged.setdefault(article_key(article), article)
         kept.from_signal_query |= article.from_signal_query
+        kept.section = kept.section or article.section
 
     companies = company_finder(config)
     cutoff = (now - TOPIC_WINDOW).isoformat()
@@ -103,7 +104,7 @@ def collect(state: dict, config: Config, articles: list[Article], judge: Judge, 
             group.update(
                 tier=verdict.tier, title=article.title, source=article.source, link=article.link,
                 published=article.published.isoformat(), signals=verdict.signals,
-                items=verdict.items, stocks=verdict.stocks, digested="",
+                items=verdict.items, stocks=verdict.stocks, digested="", section=verdict.section,
             )
         record["group"] = group_id
         known.append((feats, signals, items, firms, True, group_id))
@@ -151,7 +152,9 @@ def queue_digest(state: dict, config: Config, now: datetime) -> None:
     ]
     alerted.sort(key=lambda g: g["count"], reverse=True)
     watched = [g for g in fresh if g.get("watch")]
-    others = [g for g in fresh if not g.get("watch")]
+    # 소비재는 기사가 많아 신호어+품목어가 함께 있는 사건만 싣는다
+    consumer = [g for g in fresh if not g.get("watch") and g.get("section") and g["tier"] != WEAK]
+    others = [g for g in fresh if not g.get("watch") and not g.get("section")]
     parts = render.digest(
         local,
         [g for g in others if g["tier"] != WEAK],
@@ -161,6 +164,8 @@ def queue_digest(state: dict, config: Config, now: datetime) -> None:
         config.settings["digest_max_weak"],
         watched,
         config.settings["digest_max_watch"],
+        consumer,
+        config.settings["digest_max_consumer"],
     )
     for part in parts:
         enqueue(state, part)

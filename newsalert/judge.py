@@ -32,6 +32,9 @@ class RuleJudge:
             list(dict.fromkeys(stock for i in items for stock in i.stocks)),
             [w.name for w in self.config.watch if w.pattern.search(title)],
         )
+        # 품목이 모두 같은 칸(소비재 등)이면 그 칸으로, 품목이 없으면 검색한 품목군의 칸으로
+        sections = {i.section for i in items}
+        verdict.section = sections.pop() if len(sections) == 1 else ("" if items else article.section)
         source = article.source.casefold()
         if source in self.blocked:
             verdict.reason = "차단 매체"

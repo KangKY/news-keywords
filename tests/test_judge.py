@@ -50,3 +50,31 @@ def test_item_only_search_needs_a_signal_in_title(config):
     assert verdict.tier == "instant"
     assert verdict.items == ["소재 > 펠리클"]
     assert "에프에스티" in verdict.stocks
+
+
+@pytest.mark.parametrize("title,signal,section", [
+    ("올리브영서 선크림 판매 1위", "순위·입점", "소비재"),
+    ("불닭 美 코스트코 입점", "순위·입점", "소비재"),
+    ("리쥬란 품절 대란에 파마리서치 증설", "흥행", "소비재"),
+    ("Buldak ramen goes viral in Europe", "흥행", "소비재"),
+    ("휴젤 톡신 FDA 허가", "수출·허가", "소비재"),
+    ("D램 업황 회복세 뚜렷", "반등", ""),
+    ("NAND prices rebound as inventory clears", "반등", ""),
+])
+def test_consumer_and_rebound_signals_go_to_digest(config, title, signal, section):
+    verdict = RuleJudge(config).judge(make(title))
+    assert verdict.tier == "digest"
+    assert signal in verdict.signals
+    assert verdict.section == section
+
+
+def test_consumer_query_keeps_its_section_without_item_in_title(config):
+    article = make("신규 브랜드, 올리브영 입점")
+    article.section = "소비재"
+    verdict = RuleJudge(config).judge(article)
+    assert verdict.tier == "weak" and verdict.section == "소비재"
+
+
+@pytest.mark.parametrize("title", ["오픈소스 AI 모델 공개", "울타리 공사 완판", "낫포유, 신라면세점 입점"])
+def test_consumer_terms_do_not_hit_unrelated_words(config, title):
+    assert RuleJudge(config).judge(make(title)).section == ""

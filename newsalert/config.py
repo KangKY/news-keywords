@@ -2,7 +2,7 @@
 from __future__ import annotations
 
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
 from urllib.parse import urlencode
 
@@ -26,6 +26,7 @@ SETTINGS = {
     "digest_max_strong": 25,
     "digest_max_weak": 10,
     "digest_max_watch": 15,
+    "digest_max_consumer": 15,
 }
 FILTERS = ("ignore_phrases", "exclude", "digest_only_phrases", "block_sources", "digest_only_sources", "companies")
 
@@ -78,6 +79,7 @@ class Item:
     ko: list[str]
     en: list[str]
     stocks: list[str]
+    section: str = ""
 
     def __post_init__(self):
         self.pattern = compile_terms(self.ko + self.en)
@@ -105,19 +107,25 @@ class Config:
     group_search: dict[str, str]
     filters: dict[str, list[str]]
     watch: list[Watch]
+    group_signals: dict[str, list[str]] = field(default_factory=dict)  # 품목군별 검색 신호어(없으면 search: true 전부)
+    group_section: dict[str, str] = field(default_factory=dict)
 
     def build_queries(self) -> list[Query]:
         queries = []
         for lang in LOCALES:
-            signal_terms = [t for s in self.signals if s.search for t in getattr(s, lang)[:SEARCH_TERMS]]
-            signal_chunks = _chunk(signal_terms, SIGNAL_WORDS)
             for group, mode in self.group_search.items():
+                names = self.group_signals.get(group)
+                chosen = [s for s in self.signals if (s.name in names if names else s.search)]
+                signal_chunks = _chunk([t for s in chosen for t in getattr(s, lang)[:SEARCH_TERMS]], SIGNAL_WORDS)
+                section = self.group_section.get(group, "")
                 terms = [t for i in self.items if i.group == group for t in getattr(i, lang)[:SEARCH_TERMS]]
                 for chunk in _chunk(terms, ITEM_WORDS):
                     if mode == "item":
-                        queries.append(_query(_any(chunk), lang, False))
+                        queries.append(_query(_any(chunk), lang, False, section))
                     else:
-                        queries += [_query(f"{_any(signals)} {_any(chunk)}", lang, True) for signals in signal_chunks]
+                        queries += [
+                            _query(f"{_any(signals)} {_any(chunk)}", lang, True, section) for signals in signal_chunks
+                        ]
             for company in self.watch:
                 if getattr(company, lang):
                     queries.append(_query(_any(getattr(company, lang)[:SEARCH_TERMS]), lang, False))
@@ -145,9 +153,9 @@ def _any(terms: list[str]) -> str:
     return "(" + " OR ".join(f'"{t}"' if _words(t) > 1 else t for t in terms) + ")"
 
 
-def _query(text: str, lang: str, has_signal: bool) -> Query:
+def _query(text: str, lang: str, has_signal: bool, section: str = "") -> Query:
     params = urlencode({"q": f"{text} when:1d", **LOCALES[lang]})
-    return Query(f"https://news.google.com/rss/search?{params}", has_signal)
+    return Query(f"https://news.google.com/rss/search?{params}", has_signal, section)
 
 
 def _strings(raw, where: str) -> list[str]:
@@ -213,7 +221,8 @@ def parse_config(raw) -> Config:
             Signal(str(entry["name"]), _flag(entry, "instant", where), _flag(entry, "search", where), ko, en)
         )
 
-    items, group_search = [], {}
+    items, group_search, group_signals, group_section = [], {}, {}, {}
+    signal_names = {s.name for s in signals}
     for group in _entries(raw.get("groups"), "groups"):
         name, where = str(group["name"]), f"품목군 '{group['name']}'"
         if name in group_search:
@@ -222,11 +231,23 @@ def parse_config(raw) -> Config:
             raise ConfigError(f"{where}: search는 signal 또는 item여야 합니다")
         group_search[name] = group["search"]
         instant = _flag(group, "instant", where)
+        if "search_signals" in group:
+            chosen = _strings(group["search_signals"], f"{where} search_signals")
+            unknown = [n for n in chosen if n not in signal_names]
+            if unknown or not chosen:
+                raise ConfigError(f"{where} search_signals: 없는 신호어입니다 ({', '.join(unknown) or '비어 있음'})")
+            if group["search"] != "signal":
+                raise ConfigError(f"{where}: search_signals는 search: signal 품목군에만 씁니다")
+            group_signals[name] = chosen
+        section = group.get("section") or ""
+        if not isinstance(section, str):
+            raise ConfigError(f"{where}: section은 글자여야 합니다")
+        group_section[name] = section.strip()
         for entry in _entries(group.get("items"), where):
             spot = f"{where} 품목 '{entry['name']}'"
             ko, en = _terms(entry, spot)
             stocks = _strings(entry.get("stocks"), f"{spot} stocks")
-            items.append(Item(str(entry["name"]), name, instant, ko, en, stocks))
+            items.append(Item(str(entry["name"]), name, instant, ko, en, stocks, group_section[name]))
 
     raw_filters = _section(raw, "filters", FILTERS)
     filters = {key: _strings(raw_filters.get(key), f"filters {key}") for key in FILTERS}
@@ -238,7 +259,7 @@ def parse_config(raw) -> Config:
         ko, en = _terms(entry, f"관심 기업 '{entry['name']}'")
         watch.append(Watch(str(entry["name"]), ko, en))
 
-    config = Config(settings, signals, items, group_search, filters, watch)
+    config = Config(settings, signals, items, group_search, filters, watch, group_signals, group_section)
     count = len(config.build_queries())
     if count > MAX_QUERIES:
         raise ConfigError(

@@ -37,13 +37,18 @@ def instant(group: dict) -> str:
 
 def digest(
     day: datetime, strong: list[dict], weak: list[dict], alerted: list[dict], max_strong: int, max_weak: int,
-    watched: list[dict] = (), max_watch: int = 15,
+    watched: list[dict] = (), max_watch: int = 15, consumer: list[dict] = (), max_consumer: int = 15,
 ) -> list[str]:
     lines = [
         f"🗞 <b>아침 묶음 알림 {day:%m/%d}</b>",
-        f"어제까지 즉시 알림 {len(alerted)}건 / 이번 묶음 {len(strong) + len(weak) + len(watched)}건",
+        f"어제까지 즉시 알림 {len(alerted)}건 / 이번 묶음 {len(strong) + len(weak) + len(watched) + len(consumer)}건",
     ]
-    sections = (("🏢 관심 기업", watched, max_watch), ("📌 신호어+품목어", strong, max_strong), ("🔎 참고", weak, max_weak))
+    sections = (
+        ("🏢 관심 기업", watched, max_watch),
+        ("📌 신호어+품목어", strong, max_strong),
+        ("🛍 소비재", consumer, max_consumer),
+        ("🔎 참고", weak, max_weak),
+    )
     for head, groups, cap in sections:
         if not groups:
             continue
@@ -57,7 +62,7 @@ def digest(
     if alerted:
         lines += ["", "<b>📈 즉시 알림 보낸 사건의 누적 기사 수</b>"]
         lines += [f"• {_link(group)} — {group['count']}건" for group in alerted]
-    if not (strong or weak or alerted or watched):
+    if not (strong or weak or alerted or watched or consumer):
         lines += ["", "새로 잡힌 기사가 없습니다."]
     return split(lines)
 

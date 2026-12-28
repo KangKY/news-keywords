@@ -16,6 +16,7 @@ settings:
   digest_max_strong: 25     # 묶음 알림: 제목에 신호어+품목어가 다 있는 사건 수
   digest_max_weak: 10       # 묶음 알림: 둘 중 하나만 있는 사건 수
   digest_max_watch: 15      # 묶음 알림: 관심 기업 사건 수
+  digest_max_consumer: 15   # 묶음 알림: 소비재 사건 수
 
 # 신호어. search: true 이면 ko, en 각각 앞의 두 단어를 구글 검색어로 씁니다.
 # 제목 판정에는 모든 단어를 씁니다.
@@ -60,6 +61,28 @@ signals:
     search: false
     ko: [급증, 폭증]
     en: [surge, surging, spike, soar, soaring]
+  - name: 반등
+    instant: false
+    search: false
+    ko: [반등, 턴어라운드, 바닥 탈출, 바닥 통과, 바닥 찍, 회복세, 업황 회복, 흑자 전환]
+    en: [rebound, rebounds, turnaround, recovery, bottoming, bottomed out, upturn]
+
+  # 아래 셋은 소비재 품목군 검색에만 씁니다(search: false + 품목군의 search_signals)
+  - name: 흥행
+    instant: false
+    search: false
+    ko: [품절 대란, 오픈런, 완판 행진, 없어서 못 판, 역대 최대 매출, 매출 * 급증, 판매 호조, 돌풍, 열풍]
+    en: [viral, record sales, flying off shelves, sales * surge, sales * soar, craze]
+  - name: 순위·입점
+    instant: false
+    search: false
+    ko: [입점, 판매 1위, 올리브영 * 1위, 아마존 * 1위, 랭킹 1위, 세포라, 코스트코]
+    en: [Sephora, best seller, bestseller, best-selling, Ulta, Costco, Amazon * No. 1, top seller]
+  - name: 수출·허가
+    instant: false
+    search: false
+    ko: [수출 급증, FDA, 수출 * 증가, 수출 * 최대, 수출 * 늘, 품목허가, 허가 획득]
+    en: [FDA approval, export surge, exports surge, exports * jump, exports * rise, FDA clearance, FDA approves]
 
 # 품목어. stocks(관련 종목)는 참고용 예시이니 직접 확인하고 고쳐 쓰세요.
 # 구글 검색에는 품목마다 ko, en 각각 앞의 두 단어만 쓰니 대표 단어를 앞에 두세요(제목 판정에는 전부 사용).
@@ -146,6 +169,39 @@ groups:
       - {name: 음극재, ko: [음극재], en: [anode material], stocks: [포스코퓨처엠]}
       - {name: LFP 배터리, ko: [LFP 배터리, 리튬인산철], en: [LFP battery, lithium iron phosphate]}
 
+  # ── 소비재: 뜨는 제품을 일찍 찾기. 아침 묶음 알림의 "소비재" 칸에 따로 모읍니다.
+  # 소비재 칸에는 제목에 신호어와 품목어가 함께 있는 기사만 싣습니다(하나만 있는 기사는 뺌).
+  # section: 소비재 → 묶음 알림에서 따로 모을 칸
+  # search_signals → 이 품목군을 검색할 때 쓸 신호어(위 signals의 name)
+  - name: 뷰티
+    instant: false
+    search: signal
+    section: 소비재
+    search_signals: [품절, 흥행, 순위·입점, 수출·허가]
+    items:
+      - {name: 화장품, ko: [K뷰티, 화장품, 스킨케어, 선크림, 마스크팩, 쿠션, 앰플], en: [K-beauty, Korean skincare, Korean cosmetics, Korean beauty], stocks: [에이피알, 실리콘투, 브이티, 코스맥스, 한국콜마, 아모레퍼시픽, 달바글로벌]}
+      - {name: 뷰티 디바이스, ko: [뷰티 디바이스, 홈 뷰티, 미용기기, 부스터프로, 에이지알], en: [beauty device, AGE-R], stocks: [에이피알]}
+
+  - name: 미용·의료기기
+    instant: false
+    search: signal
+    section: 소비재
+    search_signals: [품절, 흥행, 순위·입점, 수출·허가]
+    items:
+      - {name: 스킨부스터, ko: [스킨부스터, 리쥬란, 리투오, 쥬베룩, 연어주사], en: [skin booster, Rejuran], stocks: [파마리서치, 엘앤씨바이오, 바이오플러스]}
+      - {name: 필러·톡신, ko: [필러, 톡신, 보툴리눔, 보톡스], en: [dermal filler, botulinum toxin, Botox], stocks: [휴젤, 메디톡스, 대웅제약, 휴메딕스]}
+      - {name: 시술 장비, ko: [리프팅 장비, 피부미용 장비, 울쎄라, 슈링크, 써마지, 올리지오], en: [aesthetic device, HIFU], stocks: [클래시스, 원텍, 제이시스메디칼]}
+      - {name: 헬스케어 기기, ko: [인바디, 체성분], en: [InBody, body composition analyzer], stocks: [인바디]}
+
+  - name: 식품
+    instant: false
+    search: signal
+    section: 소비재
+    search_signals: [품절, 흥행, 순위·입점, 수출·허가]
+    items:
+      - {name: 라면·스낵, ko: [라면, 불닭, 과자, 김스낵], en: [ramen, Buldak, instant noodles], stocks: [삼양식품, 농심, 오리온]}
+      - {name: K푸드, ko: [K푸드, 김밥, 냉동김밥, 떡볶이, 김치], en: [K-food, Korean food, gochujang], stocks: [CJ제일제당, 대상, 빙그레, 풀무원]}
+
 # 관심 기업. 신호어가 없어도 제목에 이름이 나온 기사를 아침 묶음 알림의 "관심 기업" 칸에 모읍니다.
 # 제목에 신호어+품목어까지 있으면 평소처럼 바로 알립니다. 기업마다 검색 요청이 1~2건 늘어납니다.
 # ko, en 각각 앞의 두 이름으로 검색합니다(옛 사명도 함께 적어 두면 좋습니다).
@@ -156,7 +212,7 @@ filters:
   # 제목의 회사가 서로 다르면 다른 사건으로 봅니다(위의 stocks는 자동으로 포함)
   companies: [마이크론, 엔비디아, 인텔, 키옥시아, 샌디스크, TSMC, AMD, CXMT, YMTC, 화웨이, Samsung, SK hynix, Micron, Nvidia, Intel, Kioxia, SanDisk, Huawei, 에릭슨, Ericsson, 노키아, Nokia, 브로드컴]
   # 제목에서 이 문구만 못 본 척합니다 ("인력 부족"의 부족은 신호로 안 침)
-  ignore_phrases: [인력 부족, 인력난, 데이터 부족, 정보 부족, 인재 부족, 전력 부족, 전력난, 자금 부족, 유동성 부족, 예산 부족, 경험 부족, 역량 부족, 준비 부족, 시간 부족, 의지 부족, 과잉 규제, 과잉 진료, 과잉 대응, labor shortage, labour shortage, data shortage, talent shortage, worker shortage, staff shortage, engineer shortage, power shortage, skills shortage]
+  ignore_phrases: [면세점, 인력 부족, 인력난, 데이터 부족, 정보 부족, 인재 부족, 전력 부족, 전력난, 자금 부족, 유동성 부족, 예산 부족, 경험 부족, 역량 부족, 준비 부족, 시간 부족, 의지 부족, 과잉 규제, 과잉 진료, 과잉 대응, labor shortage, labour shortage, data shortage, talent shortage, worker shortage, staff shortage, engineer shortage, power shortage, skills shortage]
   # 제목에 있으면 기사를 통째로 버립니다
   exclude: [주차장, 이벤트, 할인, 쿠폰, 부고, 헌혈, 혈액, 의약품, coupon, black friday, cyber monday]
   # 제목에 있으면 바로 알리지 않고 묶음 알림으로 보냅니다 (주가 해설·리포트류)

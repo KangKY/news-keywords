@@ -218,3 +218,16 @@ def test_watched_company_gets_its_own_digest_section(config):
     alerts, [digest] = step(state, config, news, morning)
     assert alerts == []
     assert digest.index("관심 기업") < digest.index("지구홀딩스, 운영형") < digest.index("신호어+품목어") < digest.index("D램 가격")
+
+
+def test_consumer_stories_get_their_own_digest_section(config):
+    state = store.empty()
+    morning = NOW - timedelta(hours=4)  # 08:00 KST
+    news = [make("리쥬란 품절 대란", published=morning), make("D램 가격 하락 전망", published=morning),
+            make("옴디아, D램 시장 전망 보고서", published=morning), make("신규 브랜드 입점", published=morning)]
+    news[-1].section = "소비재"  # 소비재 검색에서 온 기사
+    alerts, [digest] = step(state, config, news, morning)
+    assert alerts == []
+    assert digest.index("신호어+품목어") < digest.index("D램 가격") < digest.index("소비재") < digest.index("리쥬란")
+    assert digest.index("리쥬란") < digest.index("참고") < digest.index("옴디아")
+    assert "신규 브랜드" not in digest  # 소비재는 신호어만 있는 기사를 싣지 않는다

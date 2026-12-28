@@ -43,3 +43,29 @@ def test_bad_config_is_explained(tmp_path, body, expect):
     path.write_text(body, encoding="utf-8")
     with pytest.raises(ConfigError, match=expect):
         load_config(path)
+
+
+def test_consumer_groups_search_only_their_own_signals(config):
+    queries = config.build_queries()
+    text = lambda q: parse_qs(urlparse(q.url).query)["q"][0]
+    consumer = [q for q in queries if q.section == "소비재"]
+    assert consumer and all(q.has_signal for q in consumer)
+    assert all("입점" not in text(q) and "Sephora" not in text(q) for q in queries if not q.section)
+    assert any("입점" in text(q) for q in consumer)
+    assert all("쇼티지" not in text(q) for q in consumer)
+
+
+@pytest.mark.parametrize("extra,expect", [
+    ("search_signals: [없는신호]", "없는 신호어"),
+    ("section: [소비재]", "section"),
+])
+def test_bad_group_options(tmp_path, extra, expect):
+    body = (
+        "signals:\n  - {name: 품절, instant: true, search: true, ko: [품절]}\n"
+        f"groups:\n  - name: 뷰티\n    instant: false\n    search: signal\n    {extra}\n"
+        "    items:\n      - {name: 화장품, ko: [화장품]}\n"
+    )
+    path = tmp_path / "k.yaml"
+    path.write_text(body, encoding="utf-8")
+    with pytest.raises(ConfigError, match=expect):
+        load_config(path)

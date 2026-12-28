@@ -15,6 +15,7 @@ DROP = "drop"  # 보내지 않음
 class Query:
     url: str
     has_signal: bool  # 신호어까지 넣어 검색했는가
+    section: str = ""  # 묶음 알림에서 따로 모을 칸 (소비재 등)
 
 
 @dataclass
@@ -24,6 +25,7 @@ class Article:
     link: str
     published: datetime
     from_signal_query: bool
+    section: str = ""
 
 
 @dataclass
@@ -33,4 +35,5 @@ class Verdict:
     items: list[str] = field(default_factory=list)  # "기판 > CCL"
     stocks: list[str] = field(default_factory=list)
     watch: list[str] = field(default_factory=list)  # 제목에 나온 관심 기업
+    section: str = ""  # 묶음 알림에서 따로 모을 칸 (소비재 등)
     reason: str = ""

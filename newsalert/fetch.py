@@ -37,7 +37,7 @@ def parse_feed(body: bytes, query: Query, now: datetime) -> list[Article]:
             published = published.replace(tzinfo=timezone.utc)
         if not title or not link.startswith("https://") or now - published > MAX_AGE:
             continue
-        articles.append(Article(title, source, link, published, query.has_signal))
+        articles.append(Article(title, source, link, published, query.has_signal, query.section))
     return articles
 
 

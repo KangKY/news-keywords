@@ -73,6 +73,11 @@ signals:
     search: false
     ko: [품절 대란, 오픈런, 완판 행진, 없어서 못 판, 역대 최대 매출, 매출 * 급증, 판매 호조, 돌풍, 열풍]
     en: [viral, record sales, flying off shelves, sales * surge, sales * soar, craze]
+  - name: 다이소 신상
+    instant: false
+    search: false
+    ko: [다이소 * 출시, 다이소 * 신상, 다이소 * 신제품, 다이소 * 대란, 다이소 * 재입고, 다이소 * 불티, 다이소서 * 팔린, 다이소서 뜬]
+    en: []
   - name: 순위·입점
     instant: false
     search: false
@@ -202,11 +207,20 @@ groups:
       - {name: 라면·스낵, ko: [라면, 불닭, 과자, 김스낵], en: [ramen, Buldak, instant noodles], stocks: [삼양식품, 농심, 오리온]}
       - {name: K푸드, ko: [K푸드, 김밥, 냉동김밥, 떡볶이, 김치], en: [K-food, Korean food, gochujang], stocks: [CJ제일제당, 대상, 빙그레, 풀무원]}
 
+  - name: 다이소
+    instant: false
+    search: item      # "다이소" 기사를 모두 받아 제목에 신호어가 있는 것만 남긴다
+    section: 소비재
+    items:
+      - {name: 다이소 제품, ko: [다이소]}
+
 # 관심 기업. 신호어가 없어도 제목에 이름이 나온 기사를 아침 묶음 알림의 "관심 기업" 칸에 모읍니다.
 # 제목에 신호어+품목어까지 있으면 평소처럼 바로 알립니다. 기업마다 검색 요청이 1~2건 늘어납니다.
 # ko, en 각각 앞의 두 이름으로 검색합니다(옛 사명도 함께 적어 두면 좋습니다).
 watch:
   - {name: 지구홀딩스, ko: [지구홀딩스, 유투바이오]}
+  # "노을"만 쓰면 해넘이·가수 기사가 섞여서, 제품 이름으로 검색하고 제목은 회사 얘기일 때만 잡는다
+  - {name: 노을, ko: [마이랩, miLab, 노을 * AI, 노을 * 진단, 노을 * 자궁경부암, 노을 * 말라리아, 노을 * 공급, 노을 * 수출, 노을 * 계약, 노을 * 허가, 노을 * 인증, 노을 * 유상증자, 노을 * 유증, 노을 * 최대주주, 노을 * 주가, 노을 * 상한가, 노을 * 실적, 노을 * 매출]}
 
 filters:
   # 제목의 회사가 서로 다르면 다른 사건으로 봅니다(위의 stocks는 자동으로 포함)

@@ -78,3 +78,25 @@ def test_consumer_query_keeps_its_section_without_item_in_title(config):
 @pytest.mark.parametrize("title", ["오픈소스 AI 모델 공개", "울타리 공사 완판", "낫포유, 신라면세점 입점"])
 def test_consumer_terms_do_not_hit_unrelated_words(config, title):
     assert RuleJudge(config).judge(make(title)).section == ""
+
+
+@pytest.mark.parametrize("title,watched", [
+    ("노을, 아프리카 첫 자궁경부암 진단 솔루션 공급 계약 체결", True),
+    ("[더벨]노을, 한-멕시코 민관협력사절단서 AI 진단 플랫폼 발표", True),
+    ("노을, 27억5000만원 유상증자 완료", True),
+    ("노을, 연말 콘서트 '노을산장' 성료…미공개 신곡 공개", False),
+    ("“서울 노을은 어디서 볼까?” 한강·캠핑장 곁 노을공원", False),
+])
+def test_noul_means_the_company_not_the_sunset(config, title, watched):
+    verdict = RuleJudge(config).judge(make(title, signal_query=False))
+    assert ("노을" in verdict.watch) is watched
+
+
+@pytest.mark.parametrize("title,tier", [
+    ("대원제약, 다이소에 대원헬스 건기식 14종 출시", "digest"),
+    ("다이소 5000원 조끼 6일 만에 완판", "digest"),
+    ("다이소, 물류에 1조 베팅", "drop"),
+])
+def test_daiso_products_only(config, title, tier):
+    verdict = RuleJudge(config).judge(make(title, signal_query=False))
+    assert verdict.tier == tier and verdict.section == "소비재"

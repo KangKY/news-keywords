@@ -49,7 +49,8 @@ def test_consumer_groups_search_only_their_own_signals(config):
     queries = config.build_queries()
     text = lambda q: parse_qs(urlparse(q.url).query)["q"][0]
     consumer = [q for q in queries if q.section == "소비재"]
-    assert consumer and all(q.has_signal for q in consumer)
+    # 다이소만 품목어로 검색하고(제목에서 신호어 확인) 나머지는 신호어를 함께 넣는다
+    assert consumer and [text(q) for q in consumer if not q.has_signal] == ["(다이소) when:1d"]
     assert all("입점" not in text(q) and "Sephora" not in text(q) for q in queries if not q.section)
     assert any("입점" in text(q) for q in consumer)
     assert all("쇼티지" not in text(q) for q in consumer)

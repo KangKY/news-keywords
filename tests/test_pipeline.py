@@ -209,3 +209,12 @@ def test_prune_keeps_seven_days(state, config):
     assert state["articles"] and state["groups"]
     store.prune(state, NOW + timedelta(days=8))
     assert not state["articles"] and not state["groups"]
+
+
+def test_watched_company_gets_its_own_digest_section(config):
+    state = store.empty()
+    morning = NOW - timedelta(hours=4)  # 08:00 KST
+    news = [make("지구홀딩스, 운영형 지주사 전환", signal_query=False, published=morning), make("D램 가격 하락 전망", published=morning)]
+    alerts, [digest] = step(state, config, news, morning)
+    assert alerts == []
+    assert digest.index("관심 기업") < digest.index("지구홀딩스, 운영형") < digest.index("신호어+품목어") < digest.index("D램 가격")

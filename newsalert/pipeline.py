@@ -11,14 +11,14 @@ from . import render
 from .config import Config
 from .grouping import features, normalize, same_story
 from .judge import Judge
-from .models import DIGEST, DROP, INSTANT, WEAK, Article
+from .models import DIGEST, DROP, INSTANT, WATCH, WEAK, Article
 from .telegram import BadMessage, TelegramError
 
 log = logging.getLogger(__name__)
 TOPIC_WINDOW = timedelta(hours=72)  # 신호어+품목어가 같을 때 느슨하게 묶는 기간
 FAILURES_BEFORE_NOTICE = 3
 LATE = timedelta(hours=6)  # 이보다 오래 못 보낸 즉시 알림은 하나로 묶어 보낸다
-RANK = {WEAK: 0, DIGEST: 1, INSTANT: 2}
+RANK = {WEAK: 0, WATCH: 1, DIGEST: 2, INSTANT: 3}
 
 
 def article_key(article: Article) -> str:
@@ -30,7 +30,11 @@ def enqueue(state: dict, text: str, instant_at: datetime | None = None) -> None:
 
 
 def company_finder(config: Config) -> Callable[[str], set[str]]:
-    names = {*config.filters["companies"], *(stock for item in config.items for stock in item.stocks)}
+    names = {
+        *config.filters["companies"],
+        *(stock for item in config.items for stock in item.stocks),
+        *(term for company in config.watch for term in company.ko + company.en),
+    }
     pattern = re.compile("|".join(sorted(map(re.escape, names), key=len, reverse=True)) or r"(?!)", re.IGNORECASE)
     return lambda title: {name.casefold() for name in pattern.findall(title)}
 
@@ -89,10 +93,11 @@ def collect(state: dict, config: Config, articles: list[Article], judge: Judge, 
             state["next_group"] += 1
             state["groups"][group_id] = {
                 "count": 0, "tier": WEAK, "title": "",
-                "alerted": "", "digested": "", "held": False, "reported": False,
+                "alerted": "", "digested": "", "held": False, "reported": False, "watch": [],
             }
         group = state["groups"][group_id]
         group["count"] += 1
+        group["watch"] = sorted({*group.get("watch", []), *verdict.watch})
         if not group["title"] or RANK[verdict.tier] > RANK[group["tier"]]:
             # 더 강한 기사가 오면 대표로 삼고, 묶음에 이미 실렸더라도 다시 알릴 수 있게 한다
             group.update(
@@ -145,13 +150,17 @@ def queue_digest(state: dict, config: Config, now: datetime) -> None:
         and datetime.fromisoformat(g["alerted"]).astimezone(render.KST).date() < local.date()
     ]
     alerted.sort(key=lambda g: g["count"], reverse=True)
+    watched = [g for g in fresh if g.get("watch")]
+    others = [g for g in fresh if not g.get("watch")]
     parts = render.digest(
         local,
-        [g for g in fresh if g["tier"] != WEAK],
-        [g for g in fresh if g["tier"] == WEAK],
+        [g for g in others if g["tier"] != WEAK],
+        [g for g in others if g["tier"] == WEAK],
         alerted,
         max(config.settings["digest_max_strong"], sum(g["held"] for g in fresh)),  # 상한에 밀린 사건은 생략하지 않는다
         config.settings["digest_max_weak"],
+        watched,
+        config.settings["digest_max_watch"],
     )
     for part in parts:
         enqueue(state, part)

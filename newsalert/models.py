@@ -6,6 +6,7 @@ from datetime import datetime
 
 INSTANT = "instant"  # 바로 알림
 DIGEST = "digest"  # 묶음 알림 (제목에 신호어+품목어)
+WATCH = "watch"  # 묶음 알림 (관심 기업)
 WEAK = "weak"  # 묶음 알림 (제목에 하나만)
 DROP = "drop"  # 보내지 않음
 
@@ -31,4 +32,5 @@ class Verdict:
     signals: list[str] = field(default_factory=list)
     items: list[str] = field(default_factory=list)  # "기판 > CCL"
     stocks: list[str] = field(default_factory=list)
+    watch: list[str] = field(default_factory=list)  # 제목에 나온 관심 기업
     reason: str = ""

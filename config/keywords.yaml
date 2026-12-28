@@ -15,6 +15,7 @@ settings:
   digest_hour: 8            # 묶음 알림 시각(한국 시간)
   digest_max_strong: 25     # 묶음 알림: 제목에 신호어+품목어가 다 있는 사건 수
   digest_max_weak: 10       # 묶음 알림: 둘 중 하나만 있는 사건 수
+  digest_max_watch: 15      # 묶음 알림: 관심 기업 사건 수
 
 # 신호어. search: true 이면 ko, en 각각 앞의 두 단어를 구글 검색어로 씁니다.
 # 제목 판정에는 모든 단어를 씁니다.
@@ -144,6 +145,12 @@ groups:
       - {name: 양극재, ko: [양극재], en: [cathode material], stocks: [에코프로비엠, 엘앤에프, 포스코퓨처엠]}
       - {name: 음극재, ko: [음극재], en: [anode material], stocks: [포스코퓨처엠]}
       - {name: LFP 배터리, ko: [LFP 배터리, 리튬인산철], en: [LFP battery, lithium iron phosphate]}
+
+# 관심 기업. 신호어가 없어도 제목에 이름이 나온 기사를 아침 묶음 알림의 "관심 기업" 칸에 모읍니다.
+# 제목에 신호어+품목어까지 있으면 평소처럼 바로 알립니다. 기업마다 검색 요청이 1~2건 늘어납니다.
+# ko, en 각각 앞의 두 이름으로 검색합니다(옛 사명도 함께 적어 두면 좋습니다).
+watch:
+  - {name: 지구홀딩스, ko: [지구홀딩스, 유투바이오]}
 
 filters:
   # 제목의 회사가 서로 다르면 다른 사건으로 봅니다(위의 stocks는 자동으로 포함)

@@ -29,6 +29,9 @@ from newsalert.judge import RuleJudge
     ("반도체 업계 파운드리 인력 부족 호소", "weak"),
     ("HBM 품절 기념 할인 이벤트", "drop"),
     ("오늘의 날씨", "drop"),
+    ("유투바이오부터 헬로우봇까지…지구홀딩스, 4개 자회사 승부수", "watch"),
+    ("유투바이오, 사명 지구홀딩스로 변경", "watch"),
+    ("[특징주] 지구홀딩스 HBM 쇼티지 수혜", "watch"),
 ])
 def test_tiers(config, title, tier):
     assert RuleJudge(config).judge(make(title)).tier == tier

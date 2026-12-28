@@ -25,6 +25,7 @@ SETTINGS = {
     "digest_hour": 8,
     "digest_max_strong": 25,
     "digest_max_weak": 10,
+    "digest_max_watch": 15,
 }
 FILTERS = ("ignore_phrases", "exclude", "digest_only_phrases", "block_sources", "digest_only_sources", "companies")
 
@@ -87,12 +88,23 @@ class Item:
 
 
 @dataclass
+class Watch:
+    name: str
+    ko: list[str]
+    en: list[str]
+
+    def __post_init__(self):
+        self.pattern = compile_terms(self.ko + self.en)
+
+
+@dataclass
 class Config:
     settings: dict[str, int]
     signals: list[Signal]
     items: list[Item]
     group_search: dict[str, str]
     filters: dict[str, list[str]]
+    watch: list[Watch]
 
     def build_queries(self) -> list[Query]:
         queries = []
@@ -106,6 +118,9 @@ class Config:
                         queries.append(_query(_any(chunk), lang, False))
                     else:
                         queries += [_query(f"{_any(signals)} {_any(chunk)}", lang, True) for signals in signal_chunks]
+            for company in self.watch:
+                if getattr(company, lang):
+                    queries.append(_query(_any(getattr(company, lang)[:SEARCH_TERMS]), lang, False))
         return queries
 
 
@@ -216,7 +231,14 @@ def parse_config(raw) -> Config:
     raw_filters = _section(raw, "filters", FILTERS)
     filters = {key: _strings(raw_filters.get(key), f"filters {key}") for key in FILTERS}
 
-    config = Config(settings, signals, items, group_search, filters)
+    watch = []
+    for entry in raw.get("watch") or []:
+        if not isinstance(entry, dict) or not entry.get("name"):
+            raise ConfigError("watch: name이 없는 항목이 있습니다")
+        ko, en = _terms(entry, f"관심 기업 '{entry['name']}'")
+        watch.append(Watch(str(entry["name"]), ko, en))
+
+    config = Config(settings, signals, items, group_search, filters, watch)
     count = len(config.build_queries())
     if count > MAX_QUERIES:
         raise ConfigError(

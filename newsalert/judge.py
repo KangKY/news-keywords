@@ -4,7 +4,7 @@ from __future__ import annotations
 from typing import Protocol
 
 from .config import Config, compile_terms
-from .models import DIGEST, DROP, INSTANT, WEAK, Article, Verdict
+from .models import DIGEST, DROP, INSTANT, WATCH, WEAK, Article, Verdict
 
 
 class Judge(Protocol):
@@ -30,13 +30,16 @@ class RuleJudge:
             [s.name for s in signals],
             [i.label for i in items],
             list(dict.fromkeys(stock for i in items for stock in i.stocks)),
+            [w.name for w in self.config.watch if w.pattern.search(title)],
         )
         source = article.source.casefold()
         if source in self.blocked:
             verdict.reason = "차단 매체"
-        elif self.exclude and self.exclude.search(title):
+            return verdict
+        if self.exclude and self.exclude.search(title):
             verdict.reason = "제외어"
-        elif signals and items:
+            return verdict
+        if signals and items:
             verdict.tier = DIGEST
             # 묶음 전용 품목이 섞이면 신호가 어느 품목 얘기인지 모호하다 ("배터리 감산에 삼성, HBM 투자")
             if not any(s.instant for s in signals) or not all(i.instant for i in items):
@@ -49,4 +52,7 @@ class RuleJudge:
             verdict.tier, verdict.reason = WEAK, "검색에만 걸림"
         else:
             verdict.reason = "신호 없음"
+        if verdict.watch and verdict.tier != INSTANT:
+            # 관심 기업 기사는 신호어가 없어도 묶음 알림의 관심 기업 칸으로 모은다
+            verdict.tier, verdict.reason = WATCH, "관심 기업"
         return verdict

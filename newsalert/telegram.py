@@ -30,11 +30,14 @@ class Telegram:
         self._base = f"https://api.telegram.org/bot{self._token}"
         self._session = session or requests.Session()
 
-    def _call(self, method: str, payload: dict):
+    def _call(self, method: str, payload: dict, files: dict | None = None):
         for attempt in range(3):
             problem = None
             try:
-                response = self._session.post(f"{self._base}/{method}", json=payload, timeout=20)
+                if files:
+                    response = self._session.post(f"{self._base}/{method}", data=payload, files=files, timeout=60)
+                else:
+                    response = self._session.post(f"{self._base}/{method}", json=payload, timeout=20)
                 data = response.json()
             except (requests.RequestException, ValueError) as e:
                 problem = type(e).__name__
@@ -62,6 +65,10 @@ class Telegram:
             plain = unescape(re.sub(r"<[^>]+>", "", text))[:4000] or "(빈 메시지)"
             self._call("sendMessage", {**payload, "text": plain})
         time.sleep(1)  # 같은 채팅방은 초당 1건 권장
+
+    def send_photo(self, image: bytes, caption: str = "") -> None:
+        self._call("sendPhoto", {"chat_id": self._chat_id, "caption": caption[:1000]}, {"photo": ("chart.png", image, "image/png")})
+        time.sleep(1)
 
     def chats(self) -> dict[int, str]:
         found = {}

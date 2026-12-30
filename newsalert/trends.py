@@ -286,7 +286,8 @@ def chart(rows: list[Row], weeks: int) -> bytes:
         ax.spines["bottom"].set_color(grid)
         ax.xaxis.set_major_formatter(matplotlib.dates.DateFormatter("%m/%d"))
         ax.xaxis.set_major_locator(matplotlib.dates.MonthLocator(interval=2))
-    fig.suptitle(f"네이버 주간 검색량 (최근 {weeks}주, 이름마다 1년 최고 = 100)", x=0.01, ha="left", fontsize=12, color=muted)
+    note = f"네이버 주간 검색량 (최근 {weeks}주, 이름마다 1년 최고 = 100)"
+    fig.suptitle(note, x=0.01, ha="left", fontsize=12 if cols > 1 else 9, color=muted)
     fig.tight_layout()
     buffer = io.BytesIO()
     fig.savefig(buffer, format="png", dpi=150, facecolor="white")

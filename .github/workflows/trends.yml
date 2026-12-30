@@ -1,4 +1,4 @@
-name: 주간 소비재 검색량
+name: 새로 뜨는 소비재 후보
 
 on:
   schedule:
@@ -21,6 +21,8 @@ jobs:
       - name: 한글 글꼴
         run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends fonts-nanum > /dev/null
       - run: pip install --quiet -r requirements-trends.txt
+      - name: 최근 7일 기사 불러오기
+        run: bash scripts/state.sh pull
       - run: python -m newsalert trends
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}

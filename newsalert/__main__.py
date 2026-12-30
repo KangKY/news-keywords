@@ -55,8 +55,8 @@ def collect(config_path: Path, state: dict, now: datetime) -> None:
     log.info("보낼 메시지 %d건", len(state["outbox"]))
 
 
-def trends(path: Path, dry_run: bool) -> int:
-    """주간 소비재 검색량 보고. 실패하면 텔레그램으로 한 줄 알린다."""
+def trends(path: Path, config_path: Path, state_path: Path, dry_run: bool) -> int:
+    """새로 뜨는 소비재 후보 보고(최근 7일 기사 + 네이버 검색량). 실패하면 텔레그램으로 한 줄 알린다."""
     from . import trends as weekly
 
     weekly.load_env(ROOT / ".env")
@@ -66,20 +66,25 @@ def trends(path: Path, dry_run: bool) -> int:
         if not key_id or not key:
             raise weekly.TrendError("환경변수 NAVER_API_KEY_ID, NAVER_API_KEY가 없습니다")
         today = datetime.now(timezone(timedelta(hours=9))).date()
-        text, image = weekly.build(path, weekly.Naver(key_id, key), today)
-    except weekly.TrendError as e:
+        text, image = weekly.build(
+            path, load_config(config_path), store.load(state_path), weekly.Naver(key_id, key), today
+        )
+    except (weekly.TrendError, ConfigError) as e:
         log.error("%s", e)
         if bot:
-            bot.send(f"⚠️ 주간 소비재 검색량 보고 실패: {escape(str(e))}")
+            bot.send(f"⚠️ 새로 뜨는 소비재 후보 보고 실패: {escape(str(e))}")
         return 1
     if bot:
         bot.send(text)
-        bot.send_photo(image)
+        if image:
+            bot.send_photo(image)
     else:
-        out = ROOT / "state" / "trends.png"
-        out.parent.mkdir(exist_ok=True)
-        out.write_bytes(image)
-        print(f"{text}\n(차트: {out})")
+        print(text)
+        if image:
+            out = ROOT / "state" / "trends.png"
+            out.parent.mkdir(exist_ok=True)
+            out.write_bytes(image)
+            print(f"(차트: {out})")
     return 0
 
 
@@ -116,9 +121,9 @@ def main() -> int:
     commands.add_parser("check", help="설정 파일 검사")
     commands.add_parser("chat-id", help="봇에게 말을 건 채팅방 ID 보기")
     commands.add_parser("test", help="시험 메시지 보내기")
-    trends_command = commands.add_parser("trends", help="주간 소비재 검색량 보고")
+    trends_command = commands.add_parser("trends", help="새로 뜨는 소비재 후보 보고")
     trends_command.add_argument("--dry-run", action="store_true", help="보내지 않고 화면과 state/trends.png에만")
-    trends_command.add_argument("--products", type=Path, default=ROOT / "config" / "trends.yaml")
+    trends_command.add_argument("--trends-config", type=Path, default=ROOT / "config" / "trends.yaml")
     args = parser.parse_args()
     try:
         if args.command == "run":
@@ -130,7 +135,7 @@ def main() -> int:
         if args.command == "send":
             return run(args.config, args.state, telegram().send, collecting=False)
         if args.command == "trends":
-            return trends(args.products, args.dry_run)
+            return trends(args.trends_config, args.config, args.state, args.dry_run)
         if args.command == "check":
             print(f"설정 정상. 실행당 검색 요청 {len(load_config(args.config).build_queries())}건")
         elif args.command == "chat-id":
